@@ -29,7 +29,7 @@
 <p align="center">
   <b>Languages:</b>
   <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
+  <a href="README.pt-BR.md">Português (BR)</a> ·
   <a href="README.de.md">Deutsch</a> ·
   <a href="README.fr.md">Français</a> ·
   <a href="README.it.md">Italiano</a> ·
@@ -46,7 +46,21 @@
   <a href="README.ko.md">한국어</a> ·
   <a href="README.id.md">Bahasa Indonesia</a> ·
   <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
+  <a href="README.th.md">ภาษาไทย</a> ·
+  <a href="README.bn.md">বাংলা</a> ·
+  <a href="README.ca.md">Català</a> ·
+  <a href="README.da.md">Dansk</a> ·
+  <a href="README.el.md">Ελληνικά</a> ·
+  <a href="README.fi.md">Suomi</a> ·
+  <a href="README.gu.md">ગુજરાતી</a> ·
+  <a href="README.he.md">עברית</a> ·
+  <a href="README.hr.md">Hrvatski</a> ·
+  <a href="README.hu.md">Magyar</a> ·
+  <a href="README.kn.md">ಕನ್ನಡ</a> ·
+  <a href="README.ml.md">മലയാളം</a> ·
+  <a href="README.mr.md">मराठी</a> ·
+  <a href="README.ms.md">Bahasa Melayu</a> ·
+  <a href="README.nb.md">Norsk bokmål</a>
 </p>
 
 ---
