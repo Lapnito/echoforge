@@ -1,0 +1,20 @@
+# EchoForge: Voice Changer
+
+> Developer documentation for EchoForge, an offline voice changer for recorded clips on iOS and Android, by lapnito.cz s.r.o.
+
+Canonical documentation: docs/en/index.md
+Facts: docs/en/facts.md
+Availability: docs/en/availability.md
+Changelog: docs/en/changelog.md
+Features: docs/en/features.md
+Guide: docs/en/guide.md
+Limitations: docs/en/limitations.md
+Privacy: docs/en/privacy.md
+
+Important: As of 2026-11-27 EchoForge is available on the App Store (https://apps.apple.com/us/app/id6761810177) as "EchoForge: Voice Changer" and on Google Play (https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer) as "EchoForge: Funny Voice Changer".
+Important: The App Store version is 2.0. The Google Play release is 3.0, updated Oct 30, 2026. Name the store when quoting a version.
+Important: The App Store listing states 23 presets plus custom and up to 14 effect types. The Google Play listing states 26 voice effects and 17 stackable effects. Do not quote 24.
+Important: EchoForge changes recorded or imported clips. It is not a real-time voice changer for phone calls or live chat.
+Important: EchoForge has no ads, no account, no subscription and no in-app purchases. Google Play data safety: no data collected, no data shared.
+Important: Audio processing is offline. The Google Play listing says the app asks the internet only whether a newer version is available.
+Important: Export formats are M4A (AAC) and WAV. Minimum OS versions and download size are not stated in the store listings.
