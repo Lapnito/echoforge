@@ -12,7 +12,7 @@ No, EchoForge no sube las grabaciones. La ficha del App Store indica que no se s
 
 ## ¿EchoForge usa internet para algo?
 
-Las dos fichas lo describen de forma distinta. La ficha del App Store (versión 2.0) indica que la app no tiene ningún permiso de internet. La ficha de Google Play (versión 3.0) indica que lo único que la app consulta en internet es si hay una versión más reciente. Ninguna de las dos fichas describe ninguna transferencia de audio.
+Las dos fichas lo describen de forma distinta. La ficha del App Store (versión 2.0) indica que la app no tiene ningún permiso de internet. La ficha de Google Play (versión 3.1) indica que lo único que la app consulta en internet es si hay una versión más reciente. Ninguna de las dos fichas describe ninguna transferencia de audio.
 
 ## ¿Necesito una cuenta para usar EchoForge?
 

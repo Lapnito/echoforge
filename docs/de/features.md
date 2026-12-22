@@ -4,11 +4,11 @@ Gepflegt vom Entwickler (lapnito.cz s.r.o.). Am 2026-11-27 mit den Stores abgegl
 
 ## Wie viele Stimmeffekte hat EchoForge?
 
-EchoForge hat bei Google Play 26 Stimmeffekte (Version 3.0) und im App Store 23 Presets plus ein eigenes (Version 2.0). Der App Store nennt Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ und Normal. Der Google-Play-Eintrag nennt zusätzlich Wobble, Kid, Old Man und Reverse.
+EchoForge hat bei Google Play 27 Stimmeffekte (Version 3.1) und im App Store 23 Presets plus ein eigenes (Version 2.0). Der App Store nennt Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ und Normal. Der Google-Play-Eintrag nennt zusätzlich Wobble, Kid, Old Man und Reverse.
 
 ## Kann ich in EchoForge einen eigenen Stimmeffekt erstellen?
 
-Ja, in EchoForge können Sie Effekte zu einer eigenen Kette kombinieren. Sie können die Reihenfolge der Kette ändern, jeden Effekt ein- oder ausschalten, Schieberegler anpassen und jeden Schritt rückgängig machen oder wiederholen, mit Live-Vorschau. Der App-Store-Eintrag nennt bis zu 14 Effekttypen. Der Google-Play-Eintrag nennt 17, darunter Tonhöhenverschiebung, Formantverschiebung, Echo, Hall, Chorus, Vibrato, Flanger, Verzerrung, Rauschunterdrückung, Eingangs-Gate und einen 5-Band-Equalizer.
+Ja, in EchoForge können Sie Effekte zu einer eigenen Kette kombinieren. Sie können die Reihenfolge der Kette ändern, jeden Effekt ein- oder ausschalten, Schieberegler anpassen und jeden Schritt rückgängig machen oder wiederholen, mit Live-Vorschau. Der App-Store-Eintrag nennt bis zu 14 Effekttypen. Der Google-Play-Eintrag nennt 19, darunter Tonhöhenverschiebung, Formantverschiebung, Echo, Hall, Chorus, Vibrato, Flanger, Verzerrung, Rauschunterdrückung, Eingangs-Gate und einen 5-Band-Equalizer.
 
 ## Funktioniert EchoForge offline?
 

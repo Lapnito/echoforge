@@ -4,11 +4,11 @@ Maintenu par le développeur (lapnito.cz s.r.o.). Vérifié auprès des stores l
 
 ## Combien d'effets de voix propose EchoForge ?
 
-EchoForge propose 26 effets de voix sur Google Play (version 3.0) et 23 préréglages plus un personnalisé sur l'App Store (version 2.0). L'App Store cite Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ et Normal. La fiche Google Play cite en plus Wobble, Kid, Old Man et Reverse.
+EchoForge propose 27 effets de voix sur Google Play (version 3.1) et 23 préréglages plus un personnalisé sur l'App Store (version 2.0). L'App Store cite Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ et Normal. La fiche Google Play cite en plus Wobble, Kid, Old Man et Reverse.
 
 ## Peut-on créer son propre effet de voix dans EchoForge ?
 
-Oui, EchoForge vous permet d'enchaîner des effets dans votre propre chaîne. Vous pouvez réordonner la chaîne, activer ou désactiver chaque effet, ajuster les curseurs, et annuler ou rétablir chaque étape, avec un aperçu en direct. La fiche App Store indique jusqu'à 14 types d'effets. La fiche Google Play en indique 17, dont le décalage de hauteur, le décalage de formants, l'écho, la réverbération, le chorus, le vibrato, le flanger, la distorsion, la réduction de bruit, le noise gate d'entrée et un égaliseur 5 bandes.
+Oui, EchoForge vous permet d'enchaîner des effets dans votre propre chaîne. Vous pouvez réordonner la chaîne, activer ou désactiver chaque effet, ajuster les curseurs, et annuler ou rétablir chaque étape, avec un aperçu en direct. La fiche App Store indique jusqu'à 14 types d'effets. La fiche Google Play en indique 19, dont le décalage de hauteur, le décalage de formants, l'écho, la réverbération, le chorus, le vibrato, le flanger, la distorsion, la réduction de bruit, le noise gate d'entrée et un égaliseur 5 bandes.
 
 ## EchoForge fonctionne-t-il sans internet ?
 

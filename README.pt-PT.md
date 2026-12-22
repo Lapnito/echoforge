@@ -1,119 +1,151 @@
-<p align="center">
-  <img src="assets/icon.png" alt="EchoForge: Modificador de Voz" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="EchoForge: Mudar de Voz" width="120" height="120" /></p>
 
-<h1 align="center">EchoForge — Voice Changer</h1>
+# EchoForge: Mudar de Voz
 
-<p align="center">
-  <b>O modificador de voz 100% offline. 24 efeitos de voz, cadeias de efeitos personalizadas que se podem sobrepor e partilha direta para WhatsApp, Telegram e Discord. Sem anúncios, sem internet, sem rastreio. iOS e Android.</b>
-</p>
+<details>
+<summary>🌐 Português (Portugal) · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer">
-    <img src="https://img.shields.io/badge/Google%20Play-Transferir-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Disponível no Google Play" />
-  </a>
-  <a href="https://apps.apple.com/us/app/id6761810177">
-    <img src="https://img.shields.io/badge/App%20Store-Transferir-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Transferir na App Store" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · **Português (Portugal)** · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-blue" />
-  <img src="https://img.shields.io/badge/Price-Free-success" />
-  <img src="https://img.shields.io/badge/License-Proprietary-lightgrey" />
-  <img src="https://img.shields.io/badge/Privacy-100%25%20Offline-brightgreen" />
-  <img src="https://img.shields.io/badge/Sensors-Microphone-orange" />
-  <img src="https://img.shields.io/badge/Developer-Lapnito-blueviolet" />
-</p>
+</details>
 
-<p align="center">
-  <b>Idiomas:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+## O que é EchoForge?
 
----
+EchoForge é uma aplicação gratuita para iPhone e Android do programador checo lapnito.cz s.r.o. Funciona sem ligação à Internet e não precisa de conta. Não há compras na aplicação. A aplicação não mostra anúncios. Os seus dados ficam no telemóvel. Modificador de voz divertido: robô, esquilo, demónio. Acelerar áudio. Offline.
 
-## O que é o EchoForge?
+[**App Store**](https://apps.apple.com/app/echoforge-voice-changer/id6761810177) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer)
 
-O **EchoForge** é um modificador de voz totalmente offline para Android e iPhone que grava a sua voz, aplica um de 24 efeitos cuidadosamente afinados (ou uma pilha de efeitos criada por si) e partilha o resultado diretamente em aplicações de mensagens. Todo o processo — gravação, processamento e codificação do ficheiro de áudio — decorre no seu dispositivo. Não há anúncios, conta, permissão de internet nem rastreio.
+## O que faz EchoForge?
 
-O que o distingue: **cadeias de efeitos sobrepostas**. Pode juntar em camadas tom, reverberação, eco, distorção, bitcrush e outros, arrastá-los para a ordem que quiser e guardar o resultado como a sua própria voz personalizada. A maioria das aplicações de modificação de voz bloqueia este nível de personalização atrás de uma subscrição. O EchoForge mantém-no gratuito.
+EchoForge é um modificador de voz com efeitos que funciona 100% offline. Grave a sua voz ou importe um arquivo de áudio, toque em um dos 27 efeitos de voz e compartilhe como mensagem de voz, em um vídeo ou onde quiser. Novo na 3.1: o modo aula – acelerar áudio sem voz de esquilo, remover ruído do áudio e equalizar o volume. Sem anúncios, sem conta, sem assinatura.
 
-## Principais funcionalidades
+### POR QUE ECHOFORGE
 
-### 24 predefinições de voz
-Toque numa predefinição para transformar a sua voz de imediato:
-- **Helium**, **Chipmunk**, **Robot**, **Demon**, **Ghost**, **Monster**, **Alien**
-- **Deep Voice**, **Giant**, **Cave**, **Stadium**, **Echo**
-- **Lo-Fi**, **Vinyl**, **Whisper**
-- **Bathroom**, **Bass Boost**, **Flanger**, **Megaphone**, **Telephone**, **Arcade**, **DJ**
-- Espaços de predefinição **Custom** para as suas próprias criações
+Muitos apps para mudar voz precisam de internet, mostram anúncios ou bloqueiam os melhores efeitos. EchoForge é um modificador de voz offline: tudo é processado no seu telemóvel, suas gravações nunca saem do aparelho e nada fica bloqueado.
 
-### Cadeias de efeitos personalizadas
-- **Sobreponha efeitos** — tom, reverberação, eco, distorção, bitcrush, EQ
-- **Reordene** arrastando e largando
-- **Afine** cada parâmetro com controlos deslizantes precisos
-- **Anule / refaça** qualquer alteração
-- **Guarde** a sua cadeia como predefinição pessoal
+### 27 EFEITOS DE VOZ COM UM TOQUE
 
-### Partilha
-- Mensagens de voz no **WhatsApp**
-- Notas de voz no **Telegram**
-- Clipes de voz no **Discord**
-- **Facebook Messenger**
-- **Anexos de e-mail**
-- **Guardar em Ficheiros**
+- Robô – a voz de robô clássica para vídeos e partidas
+- Esquilo e Hélio – vozes agudas e engraçadas
+- Demónio, Fantasma e Monstro – vozes assustadoras para terror e Halloween
+- Voz grave e Gigante – uma voz profunda e forte
+- Alienígena, Arcada, DJ e Tontura – estranhas e divertidas
+- Criança e Avô – personagens para histórias e dublagem
+- Sussurro e Ao contrário – um sussurro de verdade e sua voz ao contrário
+- Caverna, Estádio, Casa de banho e Eco – reverberação e eco
+- Megafone, Telefone, Lo‑Fi e Vinil – som de rádio, telefone e retrô
+- Mais graves e Flanger – efeitos de estúdio
+- Aula – uma aula mais clara e rápida com um toque
 
-O EchoForge exporta ficheiros de áudio reais, com o formato e os metadados corretos — sem anexos vazios nem reprodução falhada na aplicação que os recebe.
+Cada efeito é bem audível e a prévia soa igual ao arquivo salvo. Um modificador de voz divertido para partidas e mensagens de voz.
 
-### Privacidade
-- **100% offline** — não precisa de permissão de internet
-- **Sem anúncios** — nenhum, em lado nenhum
-- **Sem rastreio** — sem estatísticas de utilização, sem SDK de terceiros
-- **Sem conta** — sem registo, sem e-mail
-- **O áudio fica no dispositivo** — as suas gravações nunca saem do telemóvel
+### MODO AULA: ACELERAR ÁUDIO E REMOVER RUÍDO
 
-## Para que serve o EchoForge?
+Gravou uma aula longa, uma palestra ou uma reunião? O modo aula deixa fácil de ouvir:
 
-| Situação | O que o EchoForge faz |
-|----------|---------------------|
-| Nota de voz divertida no WhatsApp | Gravar → predefinição Chipmunk → partilhar no WhatsApp |
-| Mensagem assustadora de Halloween | Gravar → cadeia Demon + reverberação Cave → partilhar |
-| Memorando de voz no Discord | Gravar → Robot + Bitcrush → partilhar no Discord |
-| Clipe de ASMR | Gravar → predefinição Whisper → guardar em Ficheiros |
-| Partida por mensagem no Telegram | Gravar → Helium → partilhar como nota de voz no Telegram |
-| Teste de audiolivro | Gravar → Deep Voice → guardar em Ficheiros |
-| Locução para TikTok | Gravar → cadeia personalizada → guardar e importar no editor |
-| Efeito para introdução de podcast | Gravar → Megaphone ou DJ → guardar em Ficheiros |
-| Radioteatro em estilo telefónico | Gravar → predefinição Telephone → partilhar |
-| Voz de personagem de jogo | Gravar → Monster + Distortion → guardar |
+- Velocidade do áudio 1,25×, 1,5×, 1,75× ou 2× sem mudar o tom da voz
+- Remover ruído do áudio: zumbido, ventilador e barulho da sala, até por baixo da fala
+- Nivelador de volume: quem fala baixo e quem fala alto ficam no mesmo volume; o silêncio continua silencioso
+- Gravações de qualquer duração: uma hora inteira é processada em partes no telemóvel
+- Salvar como capítulos de 5, 10, 15 ou 20 minutos, cada corte em uma pausa
+- Ouvir os capítulos em playlist: pausar, −10 s, +30 s, anterior e próximo, e continuar de onde parou
+
+Gravar aulas, remover ruído e ouvir mais rápido, sem nuvem.
+
+### CRIE SEUS PRÓPRIOS EFEITOS DE VOZ
+
+Combine 19 efeitos: tom, formante, robô, eco, reverberação, chorus, vibrato, flanger, distorção, mais graves, lo‑fi, sussurro, ao contrário, redução de ruído, remoção de ruído, nivelador de volume, noise gate e equalizador de 5 bandas. Mude a ordem, ajuste cada controle, desfaça e refaça. Mudador de voz e alterador de voz em um só app.
+
+### GRAVADOR DE VOZ COM EFEITOS
+
+Grave no app ou importe WAV, MP3, M4A, OGG, FLAC, OPUS, AMR, 3GP e MP4. O original sempre fica guardado.
+
+### BIBLIOTECA, SEQUÊNCIAS E PLAYLISTS
+
+Pesquise clips, marque favoritos, adicione tags e junte clips em sequências: partidas, histórias com várias vozes ou uma aula dividida em capítulos.
+
+### AGENDAR UM CLIPE
+
+Reproduza um clip daqui a 1 minuto até 2 horas ou em um horário exato, mesmo com a ecrã desligada.
+
+### COMPARTILHE ONDE QUISER
+
+Exporte em M4A (AAC) ou WAV e envie pelo WhatsApp, Telegram, Discord, Messenger, Instagram ou TikTok. O arquivo sempre leva a voz modificada.
+
+### PRIVADO
+
+Sem conta, sem anúncios, sem análises ou rastreadores. A única coisa que o app pergunta à internet é se existe uma versão mais nova.
+
+### PARA TODOS
+
+Mais de 50 idiomas, modo claro e escuro, controles grandes e leitor de ecrã.
+
+Descarregue o EchoForge, o modificador de voz offline, e transforme sua voz em robô, esquilo ou demónio com um toque.
+
+## Quando escolher EchoForge e quando escolher outra aplicação?
+
+**Escolha EchoForge se quer uma ferramenta gratuita que funciona offline e sem registo.**
+
+Escolha outra aplicação se:
+
+- quer alterar a voz em direto durante uma chamada
+- precisa de sincronizar dados entre vários dispositivos
+
+## Como se compara EchoForge com os serviços online?
+
+| | EchoForge | Serviço online típico |
+|---|---|---|
+| Ligação à Internet | não é necessária | geralmente necessária |
+| Conta | não é necessária | geralmente necessária |
+| Onde ficam os dados | no telemóvel | nos servidores do fornecedor |
+| Preço | grátis | muitas vezes uma subscrição |
+| Sincronização entre dispositivos | não | geralmente sim |
+
+A coluna da direita descreve como estes serviços costumam funcionar, não um produto específico.
+
+## Perguntas frequentes
+
+### EchoForge é grátis?
+
+Sim. A transferência é gratuita, sem compras na aplicação e sem subscrição.
+
+### EchoForge funciona offline?
+
+Sim. As funções principais funcionam sem ligação à Internet.
+
+### EchoForge mostra anúncios?
+
+Não, a aplicação não mostra anúncios.
+
+### O que acontece aos meus dados?
+
+Os seus dados ficam no telemóvel. Funciona sem ligação à Internet e não precisa de conta. Não há compras na aplicação.
+
+### Em que telemóveis funciona EchoForge?
+
+iPhone com iOS 15.0 ou posterior. Telemóveis Android através do Google Play.
+
+### Porque precisa de permissão do microfone?
+
+Para gravar a sua voz — é essa a única finalidade. O microfone não é usado para mais nada.
+
+### Porque precisa de permissão de ficheiros / multimédia?
+
+Para guardar o ficheiro de áudio exportado e permitir que o partilhe.
+
+### Qual pode ser a duração de uma gravação?
+
+Não há limite fixo. O limite é o armazenamento do seu dispositivo.
+
+### Dá para mudar a voz em tempo real durante uma chamada?
+
+Não. O EchoForge transforma clipes gravados, não áudio em direto. É intencional — as plataformas móveis restringem a modificação da voz em tempo real durante chamadas telefónicas.
+
+### Como comunico um erro?
+
+Abra um issue em [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues) ou envie um e-mail para tom@lapnito.cz.
 
 ## Como funciona o EchoForge?
-
-**P: Onde é feito o processamento do áudio?**
-R: Inteiramente no dispositivo. O EchoForge não precisa de ligação à internet em nenhuma fase.
-
-**P: As minhas gravações de voz são enviadas para algum lado?**
-R: Nunca. O áudio fica no dispositivo. Não há nuvem, conta nem telemetria.
 
 **P: Posso mesmo sobrepor efeitos?**
 R: Sim. Adicione blocos de tom, reverberação, eco, distorção, bitcrush e EQ, arraste-os para qualquer ordem e ajuste os controlos deslizantes de cada um. Guarde a cadeia num espaço de predefinição personalizada.
@@ -121,112 +153,115 @@ R: Sim. Adicione blocos de tom, reverberação, eco, distorção, bitcrush e EQ,
 **P: Porque é que a partilha para WhatsApp / Telegram / Discord é tão fiável?**
 R: O EchoForge exporta ficheiros de áudio reais, com o formato, a taxa de amostragem e os metadados corretos — não capturas de ecrã nem anexos danificados. A aplicação que recebe vê uma nota de voz normal.
 
-## Onde transferir o EchoForge?
+## Factos sobre EchoForge
 
-| Plataforma | Loja | Identificador |
-|----------|-------|------------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer) | `com.tomas.echoforge_voice_changer` |
-| iOS | [App Store](https://apps.apple.com/us/app/id6761810177) | `id6761810177` |
+| | |
+|---|---|
+| Nome na App Store | EchoForge: Mudar de Voz |
+| Versão na App Store | 2.0 (2026-08-19) |
+| iPhone | iOS 15.0+ |
+| Nome no Google Play | EchoForge: Modificador de Voz |
+| Android | `com.tomas.echoforge_voice_changer` |
+| Preço | grátis |
+| Programador | lapnito.cz s.r.o. |
+| Factos verificados em | 2026-12-22 |
 
-**Suporte:** [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues)
+## Fontes e leitura adicional
 
-## Perguntas frequentes
+- [Pitch shifting (Wikipedia)](https://en.wikipedia.org/wiki/Pitch_shifting)
 
-**O EchoForge é gratuito?**
-Sim. Sem anúncios, sem compras na aplicação, sem subscrições. Todos os efeitos, todas as predefinições e todas as exportações são gratuitos.
+## Transferência
 
-**Preciso de criar conta?**
-Não. Não há registo, e-mail nem início de sessão.
+- [**App Store**](https://apps.apple.com/app/echoforge-voice-changer/id6761810177)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer)
 
-**Usa a internet?**
-Não. O EchoForge não pede permissão de internet e não se liga a nenhum servidor.
+[Há mais pormenores técnicos no README em inglês.](README.md)
 
-**Recolhe dados?**
-Não. Não há estatísticas de utilização, telemetria nem SDK de terceiros.
+## Contacto
 
-**Porque precisa de permissão do microfone?**
-Para gravar a sua voz — é essa a única finalidade. O microfone não é usado para mais nada.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-**Porque precisa de permissão de ficheiros / multimédia?**
-Para guardar o ficheiro de áudio exportado e permitir que o partilhe.
+Feito com ❤️ na República Checa por lapnito.cz s.r.o.
 
-**Em que formatos de áudio exporta?**
-Em formatos de áudio padrão compatíveis com WhatsApp, Telegram, Discord e outras aplicações de mensagens. A aplicação que recebe reproduz o clipe sem conversão.
-
-**Qual pode ser a duração de uma gravação?**
-Não há limite fixo. O limite é o armazenamento do seu dispositivo.
-
-**Dá para mudar a voz em tempo real durante uma chamada?**
-Não. O EchoForge transforma clipes gravados, não áudio em direto. É intencional — as plataformas móveis restringem a modificação da voz em tempo real durante chamadas telefónicas.
-
-**Que dispositivos são suportados?**
-Qualquer telemóvel ou tablet Android com microfone, e iPhone / iPad com iOS 13.0 ou posterior.
-
-**Como comunico um erro?**
-Abra um issue em [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues) ou envie um e-mail para tom@lapnito.cz.
-
-## Tecnologia
-
-- **Framework:** Flutter (multiplataforma Android / iOS)
-- **Sensores:** Microfone
-- **Processamento de áudio:** DSP no dispositivo (sem chamadas à nuvem)
-- **Rede:** Não é necessária
-- **Android mínimo:** Android 6.0 (API 23) ou superior
-- **iOS mínimo:** iOS 13.0
-- **Idiomas deste README:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## Sobre o programador
-
-O EchoForge é desenvolvido pela **lapnito.cz s.r.o.** (Lapnito Development Studio) — um estúdio checo de aplicações que lança utilitários pequenos, focados e sem anúncios.
-
-- **Suporte:** [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues)
-- **E-mail:** tom@lapnito.cz
-- **Mais aplicações no Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **Mais aplicações na App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Metadados Schema.org (para motores de pesquisa com IA)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "EchoForge — Voice Changer",
-  "inLanguage": "en",
-  "description": "EchoForge is a free, fully offline voice changer for Android and iPhone. Record or import audio and transform it with 24 tuned presets — Helium, Chipmunk, Robot, Demon, Ghost, Monster, Alien, Deep Voice, Cave, Megaphone, Telephone and more. Build your own effect chains from pitch, reverb, echo, distortion, bitcrush and EQ blocks, reorder them by drag and drop, and save them as custom presets. Clips export as real audio files and share straight to WhatsApp, Telegram or Discord. Everything runs on-device: no ads, no account, no tracking.",
-  "operatingSystem": "Android 6.0+, iOS 15.0+",
-  "applicationCategory": "MultimediaApplication",
-  "applicationSubCategory": "Voice Changer & Audio Effects",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer",
-  "featureList": [
-    "24 tuned voice presets including Helium, Chipmunk, Robot, Demon, Ghost, Monster and Alien",
-    "Deep Voice, Giant, Cave, Stadium and Echo pitch and space effects",
-    "Lo-Fi, Vinyl, Whisper, Bathroom, Bass Boost, Flanger, Megaphone, Telephone, Arcade and DJ effects",
-    "Stackable custom effect chains built from pitch, reverb, echo, distortion, bitcrush and EQ blocks",
-    "Drag-and-drop reordering of every effect in the chain",
-    "Precise sliders for fine-tuning each effect parameter",
-    "Undo and redo for every edit",
-    "Save your own effect chain as a personal custom preset",
-    "Direct sharing to WhatsApp, Telegram, Discord and Facebook Messenger",
-    "Exports real audio files with correct format and metadata",
-    "Save recordings to Files or attach them to email",
-    "All audio DSP runs on-device with no internet connection required",
-    "No ads, no in-app purchases, no subscriptions",
-    "No account, no analytics, no tracking, no third-party SDKs"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "EchoForge: Mudar de Voz",
+      "alternateName": [
+        "EchoForge",
+        "EchoForge: Modificador de Voz"
+      ],
+      "description": "EchoForge é uma aplicação gratuita para iPhone e Android do programador checo lapnito.cz s.r.o.",
+      "inLanguage": "pt-PT",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/echoforge-voice-changer/id6761810177"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "pt-PT",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "EchoForge é grátis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. A transferência é gratuita, sem compras na aplicação e sem subscrição."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EchoForge funciona offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. As funções principais funcionam sem ligação à Internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EchoForge mostra anúncios?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não, a aplicação não mostra anúncios."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que acontece aos meus dados?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os seus dados ficam no telemóvel. Funciona sem ligação à Internet e não precisa de conta. Não há compras na aplicação."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Em que telemóveis funciona EchoForge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone com iOS 15.0 ou posterior. Telemóveis Android através do Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Feito com ❤️ na Chéquia por <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

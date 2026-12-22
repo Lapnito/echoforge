@@ -4,11 +4,11 @@
 
 ## كم عدد المؤثرات الصوتية في EchoForge؟
 
-يضم EchoForge ‏26 مؤثرًا صوتيًا على Google Play (الإصدار 3.0) و23 إعدادًا مسبقًا إضافة إلى إعداد مخصص على App Store (الإصدار 2.0). يذكر App Store الأسماء التالية: Helium وChipmunk وGiant وDeep Voice وRobot وCave وStadium وBathroom وEcho وLo-Fi وVinyl وBass Boost وFlanger وAlien وDemon وGhost وMonster وWhisper وMegaphone وTelephone وArcade وDJ وNormal. وتذكر صفحة Google Play أيضًا Wobble وKid وOld Man وReverse.
+يضم EchoForge ‏27 مؤثرًا صوتيًا على Google Play (الإصدار 3.1) و23 إعدادًا مسبقًا إضافة إلى إعداد مخصص على App Store (الإصدار 2.0). يذكر App Store الأسماء التالية: Helium وChipmunk وGiant وDeep Voice وRobot وCave وStadium وBathroom وEcho وLo-Fi وVinyl وBass Boost وFlanger وAlien وDemon وGhost وMonster وWhisper وMegaphone وTelephone وArcade وDJ وNormal. وتذكر صفحة Google Play أيضًا Wobble وKid وOld Man وReverse.
 
 ## هل يمكنني إنشاء مؤثر صوتي خاص بي في EchoForge؟
 
-نعم، يتيح لك EchoForge تجميع المؤثرات في سلسلة خاصة بك. يمكنك تغيير ترتيب السلسلة، وتشغيل كل مؤثر أو إيقافه، وضبط أشرطة التمرير، والتراجع عن كل خطوة أو إعادتها، مع معاينة حية. تذكر صفحة App Store حتى 14 نوعًا من المؤثرات. وتذكر صفحة Google Play ‏17 نوعًا، منها إزاحة طبقة الصوت، وإزاحة الترددات المميزة (formant)، والصدى، والتردد (reverb)، والكورس، والاهتزاز (vibrato)، والفلانجر، والتشويه، وتقليل الضوضاء، وبوابة الإدخال (gate)، ومعادل صوت من 5 نطاقات.
+نعم، يتيح لك EchoForge تجميع المؤثرات في سلسلة خاصة بك. يمكنك تغيير ترتيب السلسلة، وتشغيل كل مؤثر أو إيقافه، وضبط أشرطة التمرير، والتراجع عن كل خطوة أو إعادتها، مع معاينة حية. تذكر صفحة App Store حتى 14 نوعًا من المؤثرات. وتذكر صفحة Google Play ‏19 نوعًا، منها إزاحة طبقة الصوت، وإزاحة الترددات المميزة (formant)، والصدى، والتردد (reverb)، والكورس، والاهتزاز (vibrato)، والفلانجر، والتشويه، وتقليل الضوضاء، وبوابة الإدخال (gate)، ومعادل صوت من 5 نطاقات.
 
 ## هل يعمل EchoForge دون إنترنت؟
 

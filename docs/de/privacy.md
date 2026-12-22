@@ -12,7 +12,7 @@ Nein, EchoForge lädt keine Aufnahmen hoch. Der App-Store-Eintrag gibt an, dass 
 
 ## Nutzt EchoForge überhaupt das Internet?
 
-Die beiden Store-Einträge beschreiben das unterschiedlich. Der App-Store-Eintrag (Version 2.0) gibt an, dass die App überhaupt keine Internetberechtigung hat. Der Google-Play-Eintrag (Version 3.0) gibt an, dass die App im Internet nur abfragt, ob eine neuere Version verfügbar ist. Keiner der beiden Einträge beschreibt eine Übertragung von Audio.
+Die beiden Store-Einträge beschreiben das unterschiedlich. Der App-Store-Eintrag (Version 2.0) gibt an, dass die App überhaupt keine Internetberechtigung hat. Der Google-Play-Eintrag (Version 3.1) gibt an, dass die App im Internet nur abfragt, ob eine neuere Version verfügbar ist. Keiner der beiden Einträge beschreibt eine Übertragung von Audio.
 
 ## Brauche ich ein Konto für EchoForge?
 

@@ -13,14 +13,14 @@ EchoForge je k dispozici v App Store jako "EchoForge: Voice Changer", verze 2.0.
 - Kategorie: Zábava (vedlejší: Utility)
 - Věkové hodnocení: 4+
 - Nákupy v aplikaci: žádné
-- Minimální verze iOS: na stránce v obchodě neuvedeno
+- Minimální verze iOS: iOS 15.0+
 
 ## Dá se EchoForge nainstalovat na Android?
 
-EchoForge je k dispozici na Google Play jako "EchoForge: Funny Voice Changer", vydání 3.0.
+EchoForge je k dispozici na Google Play jako "EchoForge: Funny Voice Changer", vydání 3.1.
 
 - Odkaz: https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer
-- Vydání: 3.0, aktualizováno "Oct 30, 2026"
+- Vydání: 3.1 (2026-11-26)
 - Hodnocení obsahu: Everyone (pro všechny)
 - Reklamy: žádné. Nákupy v aplikaci: žádné
 - Minimální verze Androidu: na stránce v obchodě neuvedeno
@@ -28,7 +28,7 @@ EchoForge je k dispozici na Google Play jako "EchoForge: Funny Voice Changer", v
 
 ## Je EchoForge v obou obchodech stejná?
 
-Ne, EchoForge nemá v obou obchodech stejnou verzi. V App Store je verze 2.0 a na Google Play vydání 3.0. Stránka v App Store popisuje 23 předvoleb plus vlastní. Stránka na Google Play popisuje 26 hlasových efektů, import zvukových souborů a plánování přehrání klipů. Viz [changelog.md](changelog.md) a [features.md](features.md).
+Ne, EchoForge nemá v obou obchodech stejnou verzi. V App Store je verze 2.0 a na Google Play vydání 3.1. Stránka v App Store popisuje 23 předvoleb plus vlastní. Stránka na Google Play popisuje 27 hlasových efektů, import zvukových souborů a plánování přehrání klipů. Viz [changelog.md](changelog.md) a [features.md](features.md).
 
 ## V kolika jazycích je stránka EchoForge v obchodě?
 

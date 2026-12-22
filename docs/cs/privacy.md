@@ -12,7 +12,7 @@ Ne, EchoForge nahrávky nikam neodesílá. Stránka v App Store uvádí, že se 
 
 ## Používá EchoForge vůbec internet?
 
-Obě stránky v obchodech to popisují různě. Stránka v App Store (verze 2.0) uvádí, že aplikace nemá žádné oprávnění k internetu. Stránka na Google Play (vydání 3.0) uvádí, že jediné, na co se aplikace internetu kdy ptá, je, zda je k dispozici novější verze. Ani jedna stránka nepopisuje žádný přenos zvuku.
+Obě stránky v obchodech to popisují různě. Stránka v App Store (verze 2.0) uvádí, že aplikace nemá žádné oprávnění k internetu. Stránka na Google Play (vydání 3.1) uvádí, že jediné, na co se aplikace internetu kdy ptá, je, zda je k dispozici novější verze. Ani jedna stránka nepopisuje žádný přenos zvuku.
 
 ## Potřebuju k EchoForge účet?
 

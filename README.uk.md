@@ -1,207 +1,241 @@
-<p align="center">
-  <img src="assets/icon.png" alt="EchoForge: Voice Changer" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="EchoForge: Зміна Голосу" width="120" height="120" /></p>
 
-<h1 align="center">EchoForge — Зміна голосу</h1>
+# EchoForge: Зміна Голосу
 
-<p align="center">
-  <b>На 100% офлайн зміна голосу. 24 ефекти, налаштовувані ланцюги ефектів і прямий обмін у WhatsApp, Telegram, Discord. Без реклами, без Інтернету, без стеження. iOS і Android.</b>
-</p>
+<details>
+<summary>🌐 Українська · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer">
-    <img src="https://img.shields.io/badge/Google%20Play-Завантажити-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Завантажити в Google Play" />
-  </a>
-  <a href="https://apps.apple.com/us/app/id6761810177">
-    <img src="https://img.shields.io/badge/App%20Store-Завантажити-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Завантажити в App Store" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · **Українська** · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Платформа-Android%20%7C%20iOS-blue" />
-  <img src="https://img.shields.io/badge/Ціна-Безкоштовно-success" />
-  <img src="https://img.shields.io/badge/Ліцензія-Власницька-lightgrey" />
-  <img src="https://img.shields.io/badge/Конфіденційність-100%25%20Офлайн-brightgreen" />
-  <img src="https://img.shields.io/badge/Сенсори-Мікрофон-orange" />
-  <img src="https://img.shields.io/badge/Розробник-Lapnito-blueviolet" />
-</p>
-
-<p align="center">
-  <b>Мови:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
+</details>
 
 ## Що таке EchoForge?
 
-**EchoForge** — повністю офлайн зміна голосу для Android та iPhone. Запишіть голос, застосуйте один із 24 ретельно налаштованих ефектів (або складіть свій ланцюг) і одразу поділіться результатом у месенджерах. Запис, обробка та кодування файлу — усе на пристрої. Без реклами, облікового запису, дозволу на Інтернет та стеження.
+EchoForge — це безкоштовний застосунок для iPhone та Android від чеського розробника lapnito.cz s.r.o. Він працює без інтернету й не потребує облікового запису. Покупок у застосунку немає. Застосунок не показує реклами. Ваші дані залишаються на телефоні. Голосові ефекти: робот, бурундук, демон. Прискорити аудіо, видалити шум.
 
-Особливість: **ланцюги ефектів, що складаються в стек**. Pitch, реверб, ехо, дисторшн, бітхрашер та інше комбінуйте перетягуванням і зберігайте як свій голос. Більшість додатків ховають це за підпискою. EchoForge залишає безкоштовним.
+[**App Store**](https://apps.apple.com/app/echoforge-voice-changer/id6761810177) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer)
 
-## Основні можливості
+## Що вміє EchoForge?
 
-### 24 пресети голосу
-- **Гелій**, **Бурундук**, **Робот**, **Демон**, **Привид**, **Монстр**, **Чужий**
-- **Глибокий голос**, **Велетень**, **Печера**, **Стадіон**, **Ехо**
-- **Lo-Fi**, **Вініл**, **Шепіт**
-- **Ванна**, **Bass Boost**, **Flanger**, **Мегафон**, **Телефон**, **Аркада**, **DJ**
-- **Custom** для ваших творінь
+EchoForge – змінювач голосу з ефектами, що працює на 100 % офлайн. Запишіть голос або імпортуйте аудіофайл, торкніться одного з 27 голосових ефектів і поділіться результатом у голосовому повідомленні, у відео чи деінде. Нове у 3.1: режим лекції – прискорити аудіо без «голосу бурундука», видалити шум і вирівняти гучність. Без реклами, без акаунта, без підписки.
 
-### Налаштовувані ланцюги
-- **Стек** — pitch, реверб, ехо, дисторшн, бітхрашер, EQ
-- **Сортування** перетягуванням
-- **Точне налаштування** повзунками
-- **Скасувати / повторити**
-- **Збереження** як власний пресет
+### ЧОМУ ECHOFORGE
 
-### Поділитися
-- **WhatsApp**, **Telegram**, **Discord**, **Messenger**, **E-mail**, **Файли**
+Багато застосунків, щоб змінити голос, потребують інтернету, показують рекламу або ховають найкращі ефекти за оплатою. EchoForge обробляє все на телефоні: записи не залишають пристрій, нічого не заблоковано.
 
-EchoForge експортує справжні аудіофайли з правильним форматом і метаданими.
+### 27 ГОЛОСОВИХ ЕФЕКТІВ ОДНИМ ДОТИКОМ
 
-### Конфіденційність
-- **100% офлайн**
-- **Без реклами**
-- **Без стеження**
-- **Без облікового запису**
-- **Аудіо лишається на пристрої**
+- Робот – класичний голос робота для відео й розіграшів
+- Бурундук і Гелій – високий смішний голос
+- Демон, Привид і Монстр – страшні голоси для хорорів і Гелловіну
+- Низький голос і Велетень – глибокий потужний голос
+- Прибулець, Аркада, DJ і Хитання – дивні й грайливі
+- Дитина і Дідусь – персонажі для історій та озвучення
+- Шепіт і Навпаки – справжній шепіт і голос задом наперед
+- Печера, Стадіон, Ванна і Ехо – реверберація й луна
+- Мегафон, Телефон, Lo‑Fi і Вініл – радіо, телефон і ретро
+- Потужний бас і Фленджер – студійні ефекти
+- Лекція – чіткіша і швидша лекція одним дотиком
 
-## Сценарії
+Кожен ефект добре чути, а попереднє прослуховування звучить як збережений файл. Смішний голос для розіграшів і голосових повідомлень.
 
-| Ситуація | Що робить EchoForge |
-|----------|----------------------|
-| Кумедне голосове у WhatsApp | Запис → Бурундук → поділитися |
-| Хелловінське повідомлення | Запис → Демон + Печера → поділитися |
-| Голосове в Discord | Запис → Робот + Bitcrush → Discord |
-| ASMR-кліп | Запис → Шепіт → зберегти |
-| Жарт у Telegram | Запис → Гелій → голосове |
-| Тест аудіокниги | Запис → Глибокий голос → зберегти |
-| Озвучка для TikTok | Запис → власний ланцюг → зберегти |
-| Заставка подкасту | Запис → Мегафон / DJ → зберегти |
-| Сцена «по телефону» | Запис → Телефон → поділитися |
-| Голос персонажа | Запис → Монстр + Distortion → зберегти |
+### РЕЖИМ ЛЕКЦІЇ: ПРИСКОРИТИ АУДІО Й ВИДАЛИТИ ШУМ
 
-## Як це працює
+Записали довгу лекцію, доповідь чи нараду? Режим лекції зробить запис зручним:
 
-**Де відбувається обробка?**
-Повністю на пристрої.
+- Швидкість 1,25×, 1,5×, 1,75× або 2× без зміни висоти голосу
+- Видалення шуму – гул, вентилятор і шум зали, навіть під мовленням
+- Вирівнювання гучності – тихий і гучний мовець звучать однаково, тиша лишається тишею
+- Записи будь-якої довжини – година обробляється частинами на телефоні
+- Збереження розділами по 5, 10, 15 або 20 хвилин, кожен розріз у паузі
+- Плейлист розділів: пауза, −10 с, +30 с, назад, далі й продовження з місця, де ви зупинилися
 
-**Чи завантажуються мої записи?**
-Ніколи.
+Запис лекцій, видалення шуму і швидке прослуховування – без хмари.
 
-**Ефекти справді складаються?**
-Так.
+### ВЛАСНІ ГОЛОСОВІ ЕФЕКТИ
 
-**Чому поширення працює надійно?**
-Тому що EchoForge експортує справжні аудіофайли з правильним форматом, частотою дискретизації та метаданими.
+Поєднуйте 19 ефектів: висота тону, формант, робот, луна, реверберація, хорус, вібрато, фленджер, спотворення, потужний бас, lo‑fi, шепіт, реверс, шумозаглушення, видалення шуму, вирівнювання гучності, шумовий гейт і 5-смуговий еквалайзер. Змінюйте порядок, налаштовуйте повзунки, скасовуйте й повторюйте.
+
+### ДИКТОФОН З ЕФЕКТАМИ
+
+Записуйте в застосунку або імпортуйте WAV, MP3, M4A, OGG, FLAC, OPUS, AMR, 3GP і MP4. Оригінал завжди зберігається.
+
+### БІБЛІОТЕКА, ПОСЛІДОВНОСТІ Й ПЛЕЙЛИСТИ
+
+Пошук, обране, теги та об'єднання кліпів у послідовності – для розіграшів, історій з різними голосами чи лекції, поділеної на розділи.
+
+### ЗАПЛАНОВАНЕ ВІДТВОРЕННЯ
+
+Увімкніть кліп через 1 хвилину – 2 години або в точний час, навіть з вимкненим екраном.
+
+### ДІЛІТЬСЯ БУДЬ-ДЕ
+
+Експорт у M4A (AAC) або WAV, надсилання у WhatsApp, Telegram, Discord, Messenger, Instagram чи TikTok. У файлі завжди оброблений голос.
+
+### ПРИВАТНІСТЬ
+
+Без акаунта, реклами, аналітики й трекерів. Єдине, що застосунок питає в інтернету, – чи є новіша версія.
+
+### ДЛЯ ВСІХ
+
+Понад 50 мов, світла й темна тема, великі кнопки, підтримка програм читання з екрана.
+
+Завантажте EchoForge – змінювач голосу без інтернету – і перетворіть свій голос на робота, бурундука чи демона.
+
+## Коли обрати EchoForge, а коли інший застосунок?
+
+**Оберіть EchoForge, якщо вам потрібен безкоштовний інструмент, що працює офлайн і без реєстрації.**
+
+Оберіть інший застосунок, якщо:
+
+- ви хочете змінювати голос наживо під час дзвінка
+- вам треба синхронізувати дані між кількома пристроями
+
+## Чим EchoForge відрізняється від онлайн-сервісів?
+
+| | EchoForge | Типовий онлайн-сервіс |
+|---|---|---|
+| Підключення до інтернету | не потрібно | зазвичай потрібно |
+| Обліковий запис | не потрібно | зазвичай потрібно |
+| Де зберігаються дані | на телефоні | на серверах постачальника |
+| Ціна | безкоштовно | часто підписка |
+| Синхронізація між пристроями | ні | зазвичай так |
+
+Правий стовпець описує, як зазвичай працюють такі сервіси, а не один конкретний продукт.
+
+## Поширені запитання
+
+### Чи безкоштовний EchoForge?
+
+Так. Завантаження безкоштовне, без покупок у застосунку й без підписки.
+
+### Чи працює EchoForge офлайн?
+
+Так. Основні функції працюють без інтернету.
+
+### Чи показує EchoForge рекламу?
+
+Ні, застосунок не показує реклами.
+
+### Що відбувається з моїми даними?
+
+Ваші дані залишаються на телефоні. Він працює без інтернету й не потребує облікового запису. Покупок у застосунку немає.
+
+### На яких телефонах працює EchoForge?
+
+iPhone з iOS 15.0 або новішою. Телефони Android через Google Play.
+
+## Факти про EchoForge
+
+| | |
+|---|---|
+| Назва в App Store | EchoForge: Зміна Голосу |
+| Версія в App Store | 2.0 (2026-08-19) |
+| iPhone | iOS 15.0+ |
+| Назва в Google Play | EchoForge: Змінювач Голосу |
+| Android | `com.tomas.echoforge_voice_changer` |
+| Ціна | безкоштовно |
+| Розробник | lapnito.cz s.r.o. |
+| Факти перевірено | 2026-12-22 |
+
+[EchoForge: Voice Changer](docs/uk/index.md)
+
+## Джерела та додаткові матеріали
+
+- [Pitch shifting (Wikipedia)](https://en.wikipedia.org/wiki/Pitch_shifting)
 
 ## Завантаження
 
-| Платформа | Магазин | Ідентифікатор |
-|-----------|---------|---------------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer) | `com.tomas.echoforge_voice_changer` |
-| iOS | [App Store](https://apps.apple.com/us/app/id6761810177) | `id6761810177` |
+- [**App Store**](https://apps.apple.com/app/echoforge-voice-changer/id6761810177)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer)
 
-**Підтримка:** [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues)
+[Більше технічних подробиць — в англійському README.](README.md)
 
-## Часті запитання
+## Контакт
 
-**Справді безкоштовно?**
-Так.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-**Чи потрібен обліковий запис?**
-Ні.
+Зроблено з ❤️ у Чехії, lapnito.cz s.r.o.
 
-**Чи використовує Інтернет?**
-Ні.
-
-**Чи збирає дані?**
-Ні.
-
-**Навіщо мікрофон?**
-Щоб записати голос.
-
-**Навіщо доступ до файлів/медіа?**
-Щоб зберегти експортований файл і поділитися.
-
-**Які формати експортує?**
-Стандартні, сумісні з WhatsApp, Telegram, Discord тощо.
-
-**Максимальна тривалість запису?**
-Жорсткого обмеження немає.
-
-**Зміна голосу в реальному часі під час дзвінка?**
-Ні. EchoForge обробляє записані кліпи.
-
-**Які пристрої підтримуються?**
-Android із мікрофоном, iPhone / iPad з iOS 13.0 і новіше.
-
-**Як повідомити про помилку?**
-Issue на [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues) або tom@lapnito.cz.
-
-## Технології
-
-- **Фреймворк:** Flutter (Android та iOS)
-- **Сенсори:** Мікрофон
-- **Обробка:** DSP на пристрої (без хмарних викликів)
-- **Мережа:** Не потрібна
-- **Мінімальний Android:** Android 6.0 (API 23) або новіший
-- **Мінімальний iOS:** iOS 13.0
-- **Мови цього README:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## Про розробника
-
-EchoForge створює **lapnito.cz s.r.o.** (Lapnito Development Studio) — чеська студія, яка випускає невеликі, сфокусовані утиліти без реклами.
-
-- **Підтримка:** [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues)
-- **E-mail:** tom@lapnito.cz
-- **Більше додатків у Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **Більше додатків в App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Метадані Schema.org (для ШІ-пошукових систем)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "EchoForge — Voice Changer",
-  "inLanguage": "uk",
-  "description": "EchoForge — безкоштовний, повністю офлайновий змінювач голосу для Android та iPhone. Запишіть або імпортуйте аудіо й перетворіть його одним із 24 налаштованих ефектів: Гелій, Бурундук, Робот, Демон, Привид, Монстр, Прибулець, Низький голос, Печера, Мегафон, Телефон та інші. Власні ланцюжки ефектів збираються з блоків висоти тону, реверберації, відлуння, спотворення, бітокрашера та еквалайзера, їх можна перетягувати й зберігати як власні пресети. Кліпи експортуються як справжні аудіофайли та надсилаються прямо у WhatsApp, Telegram чи Discord. Усе обробляється на пристрої: без реклами, без акаунта, без стеження.",
-  "operatingSystem": "Android 6.0+, iOS 15.0+",
-  "applicationCategory": "MultimediaApplication",
-  "applicationSubCategory": "Voice Changer & Audio Effects",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer",
-  "featureList": [
-    "24 tuned voice presets including Helium, Chipmunk, Robot, Demon, Ghost, Monster and Alien",
-    "Deep Voice, Giant, Cave, Stadium and Echo pitch and space effects",
-    "Lo-Fi, Vinyl, Whisper, Bathroom, Bass Boost, Flanger, Megaphone, Telephone, Arcade and DJ effects",
-    "Stackable custom effect chains built from pitch, reverb, echo, distortion, bitcrush and EQ blocks",
-    "Drag-and-drop reordering of every effect in the chain",
-    "Precise sliders for fine-tuning each effect parameter",
-    "Undo and redo for every edit",
-    "Save your own effect chain as a personal custom preset",
-    "Direct sharing to WhatsApp, Telegram, Discord and Facebook Messenger",
-    "Exports real audio files with correct format and metadata",
-    "Save recordings to Files or attach them to email",
-    "All audio DSP runs on-device with no internet connection required",
-    "No ads, no in-app purchases, no subscriptions",
-    "No account, no analytics, no tracking, no third-party SDKs"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "EchoForge: Зміна Голосу",
+      "alternateName": [
+        "EchoForge",
+        "EchoForge: Змінювач Голосу"
+      ],
+      "description": "EchoForge — це безкоштовний застосунок для iPhone та Android від чеського розробника lapnito.cz s.r.o.",
+      "inLanguage": "uk",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/echoforge-voice-changer/id6761810177"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "uk",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чи безкоштовний EchoForge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Завантаження безкоштовне, без покупок у застосунку й без підписки."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи працює EchoForge офлайн?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Основні функції працюють без інтернету."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи показує EchoForge рекламу?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні, застосунок не показує реклами."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Що відбувається з моїми даними?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ваші дані залишаються на телефоні. Він працює без інтернету й не потребує облікового запису. Покупок у застосунку немає."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "На яких телефонах працює EchoForge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone з iOS 15.0 або новішою. Телефони Android через Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Зроблено з ❤️ у Чехії — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

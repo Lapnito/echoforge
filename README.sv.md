@@ -1,119 +1,133 @@
-<p align="center">
-  <img src="assets/icon.png" alt="EchoForge: Röstförvrängare" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="EchoForge: Röstförvrängare" width="120" height="120" /></p>
 
-<h1 align="center">EchoForge — Röstförvrängare</h1>
+# EchoForge: Röstförvrängare
 
-<p align="center">
-  <b>Röstförvrängaren som fungerar 100 % offline. 24 rösteffekter, egna effektkedjor du kan stapla och direkt delning till WhatsApp, Telegram, Discord. Inga annonser, inget internet, ingen spårning. iOS och Android.</b>
-</p>
+<details>
+<summary>🌐 Svenska · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer">
-    <img src="https://img.shields.io/badge/Google%20Play-Ladda%20ner-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Ladda ner på Google Play" />
-  </a>
-  <a href="https://apps.apple.com/us/app/id6761810177">
-    <img src="https://img.shields.io/badge/App%20Store-Ladda%20ner-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Ladda ner i App Store" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · **Svenska** · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Plattform-Android%20%7C%20iOS-blue" />
-  <img src="https://img.shields.io/badge/Pris-Gratis-success" />
-  <img src="https://img.shields.io/badge/Licens-Proprietär-lightgrey" />
-  <img src="https://img.shields.io/badge/Integritet-100%25%20Offline-brightgreen" />
-  <img src="https://img.shields.io/badge/Sensorer-Mikrofon-orange" />
-  <img src="https://img.shields.io/badge/Utvecklare-Lapnito-blueviolet" />
-</p>
-
-<p align="center">
-  <b>Språk:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
+</details>
 
 ## Vad är EchoForge?
 
-**EchoForge** är en röstförvrängare för Android och iPhone som fungerar helt offline. Den spelar in din röst, lägger på en av 24 noggrant inställda effekter (eller en stapel effekter du bygger själv) och delar resultatet direkt till meddelandeappar. Hela kedjan – inspelning, bearbetning och kodning av ljudfilen – körs på din enhet. Inga annonser, inget konto, ingen internetbehörighet och ingen spårning.
+EchoForge är en gratisapp för iPhone och Android från den tjeckiska utvecklaren lapnito.cz s.r.o. Den fungerar utan internetanslutning och kräver inget konto. Det finns inga köp i appen. Appen visar ingen reklam. Dina data stannar i telefonen. Rolig röst och robotröst: ekorre, demon. Snabba upp ljud, ta bort brus. Offline.
 
-Det som skiljer den ut: **effektkedjor du kan stapla**. Du kan lägga tonhöjd, efterklang, eko, distorsion, bitcrush och mer i lager, dra och släppa dem i den ordning du vill och spara resultatet som din egen röst. De flesta röstförvrängarappar låser den nivån av anpassning bakom en prenumeration. EchoForge håller den gratis.
+[**App Store**](https://apps.apple.com/app/echoforge-voice-changer/id6761810177) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer)
 
-## Huvudfunktioner
+## Vad kan EchoForge göra?
 
-### 24 röstförinställningar
-Tryck på en förinställning för att direkt förvränga din röst:
-- **Helium**, **Chipmunk**, **Robot**, **Demon**, **Ghost**, **Monster**, **Alien**
-- **Deep Voice**, **Giant**, **Cave**, **Stadium**, **Echo**
-- **Lo-Fi**, **Vinyl**, **Whisper**
-- **Bathroom**, **Bass Boost**, **Flanger**, **Megaphone**, **Telephone**, **Arcade**, **DJ**
-- **Egna** förinställningsplatser för dina egna skapelser
+EchoForge är en röstförvrängare med effekter som fungerar 100 % offline. Spela in din röst eller importera en ljudfil, tryck på en av 27 rösteffekter och dela resultatet som röstmeddelande, i en video eller var du vill. Nytt i 3.1: föreläsningsläge – snabba upp ljud utan ekorrröst, ta bort brus och jämna ut volymen. Inga annonser, inget konto, ingen prenumeration.
 
-### Egna effektkedjor
-- **Stapla effekter** – lägg tonhöjd, efterklang, eko, distorsion, bitcrush, EQ i lager
-- **Ändra ordning** med dra och släpp
-- **Finjustera** varje parameter med exakta reglage
-- **Ångra / gör om** varje ändring
-- **Spara** din kedja som en personlig förinställning
+### VARFÖR ECHOFORGE
 
-### Delning
-- **WhatsApp**-röstmeddelanden
-- **Telegram**-röstanteckningar
-- **Discord**-röstklipp
-- **Facebook Messenger**
-- **E-postbilagor**
-- **Spara i Filer**
+Många appar för att ändra röst kräver internet, visar annonser eller låser de bästa effekterna. EchoForge bearbetar allt i telefonen: inspelningarna lämnar aldrig enheten och inget är låst. En röstförvrängare app och röstväxlare i ett.
 
-EchoForge exporterar riktiga ljudfiler med rätt format och metadata – inga tomma bilagor, ingen trasig uppspelning i mottagarappen.
+### 27 RÖSTEFFEKTER MED ETT TRYCK
 
-### Integritet
-- **100 % offline** – ingen internetbehörighet krävs
-- **Inga annonser** – inte någonstans
-- **Ingen spårning** – ingen analys, inga tredjeparts-SDK:er
-- **Inget konto** – ingen registrering, ingen e-post
-- **Ljudet stannar på enheten** – dina inspelningar lämnar aldrig telefonen
+- Robot – klassisk robotröst för videor och skämt
+- Jordekorre och Helium – en ljus, rolig röst
+- Demon, Spöke och Monster – läskiga röster för skräck och Halloween
+- Djup röst och Jätte – en mörk, kraftfull röst
+- Utomjording, Arkad, DJ och Vinglig – konstiga och lekfulla
+- Barn och Gubbe – figurer för berättelser och dubbning
+- Viskning och Baklänges – riktig viskning och rösten baklänges
+- Grotta, Stadion, Badrum och Eko – efterklang och eko
+- Megafon, Telefon, Lo‑Fi och Vinyl – radio-, telefon- och retroljud
+- Extra bas och Flanger – studioeffekter
+- Föreläsning – en tydligare och snabbare föreläsning med ett tryck
 
-## Användningsområden
+Varje effekt hörs tydligt och förhandsvisningen låter exakt som den sparade filen.
 
-| Situation | Vad EchoForge gör |
-|----------|---------------------|
-| Roligt röstmeddelande på WhatsApp | Spela in → välj Chipmunk → dela till WhatsApp |
-| Läskigt halloweenmeddelande | Spela in → kedja Demon + Cave-efterklang → dela |
-| Röstmemo på Discord | Spela in → Robot + Bitcrush → dela till Discord |
-| ASMR-klipp | Spela in → Whisper → spara i Filer |
-| Skämtmeddelande på Telegram | Spela in → Helium → dela som röstanteckning på Telegram |
-| Test för ljudbok | Spela in → Deep Voice → spara i Filer |
-| Voiceover till TikTok | Spela in → egen kedja → spara och importera i redigeraren |
-| Effekt för poddintro | Spela in → Megaphone eller DJ → spara i Filer |
-| Ljuddrama i telefonstil | Spela in → Telephone → dela |
-| Röst till spelkaraktär | Spela in → Monster + Distortion → spara |
+### FÖRELÄSNINGSLÄGE: SNABBA UPP LJUD, TA BORT BRUS
+
+- Hastighet 1,25×, 1,5×, 1,75× eller 2× utan att röstens tonhöjd ändras
+- Brusborttagning – brum, fläktar och salsljud, även under talet
+- Volymutjämning – tyst och högljudd talare låter lika starkt, tystnad förblir tyst
+- Inspelningar av alla längder – en hel timme bearbetas i delar i telefonen
+- Spara som kapitel på 5, 10, 15 eller 20 minuter, varje klipp i en paus
+- Kapitel som spellista: paus, −10 s, +30 s, föregående, nästa och fortsätt där du slutade
+
+Spela in föreläsningar, ta bort brus och lyssna snabbare – utan moln.
+
+### DINA EGNA RÖSTEFFEKTER
+
+Kombinera 19 effekter: tonhöjd, formant, robot, eko, efterklang, chorus, vibrato, flanger, distorsion, extra bas, lo‑fi, viskning, baklänges, brusreducering, brusborttagning, volymutjämning, brusgrind och 5-bands equalizer. Ändra ordning, finjustera reglagen, ångra och gör om. Röstinspelning med effekter: spela in i appen eller importera WAV, MP3, M4A, OGG, FLAC, OPUS, AMR, 3GP och MP4. Bibliotek, taggar, sekvenser och spellistor. Spela upp ett klipp om 1 minut till 2 timmar eller vid en viss tid, även med skärmen avstängd.
+
+### DELA ÖVERALLT
+
+Exportera som M4A (AAC) eller WAV och dela via WhatsApp, Telegram, Discord, Instagram eller TikTok. Filen innehåller alltid den bearbetade rösten.
+
+### INTEGRITET
+
+Inget konto, inga annonser, ingen analys, inga spårare. Det enda appen frågar internet är om det finns en nyare version. Över 50 språk, ljust och mörkt läge, stora kontroller, skärmläsare.
+
+Ladda ner EchoForge, röstförvrängaren som fungerar offline, och gör din röst till en robot, en ekorre eller en demon.
+
+## När ska du välja EchoForge, och när en annan app?
+
+**Välj EchoForge om du vill ha ett gratis verktyg som fungerar offline och utan registrering.**
+
+Välj en annan app om:
+
+- du vill ändra rösten live under ett samtal
+- du behöver synkronisera data mellan flera enheter
+
+## Hur skiljer sig EchoForge från onlinetjänster?
+
+| | EchoForge | Typisk onlinetjänst |
+|---|---|---|
+| Internetanslutning | behövs inte | behövs oftast |
+| Konto | behövs inte | behövs oftast |
+| Var data lagras | i din telefon | på leverantörens servrar |
+| Pris | gratis | ofta ett abonnemang |
+| Synkronisering mellan enheter | nej | oftast ja |
+
+Högra kolumnen beskriver hur sådana tjänster brukar fungera, inte en viss produkt.
+
+## Vanliga frågor
+
+### Är EchoForge gratis?
+
+Ja. Appen är gratis att ladda ner, utan köp i appen och utan abonnemang.
+
+### Fungerar EchoForge offline?
+
+Ja. Huvudfunktionerna fungerar utan internetanslutning.
+
+### Visar EchoForge reklam?
+
+Nej, appen visar ingen reklam.
+
+### Vad händer med mina data?
+
+Dina data stannar i telefonen. Den fungerar utan internetanslutning och kräver inget konto. Det finns inga köp i appen.
+
+### Vilka telefoner fungerar EchoForge på?
+
+iPhone med iOS 15.0 eller senare. Android-telefoner via Google Play.
+
+### Varför behöver den mikrofonbehörighet?
+
+För att spela in din röst – det är det enda syftet. Mikrofonen används inte till något annat.
+
+### Varför behöver den behörighet till filer / media?
+
+För att spara den exporterade ljudfilen och låta dig dela den.
+
+### Hur lång kan en inspelning vara?
+
+Det finns ingen fast gräns. Gränsen är enhetens lagringsutrymme.
+
+### Kan jag förvränga rösten i realtid under ett samtal?
+
+Nej. EchoForge förvränger inspelade klipp, inte ljud live. Det är ett medvetet val – röständring i realtid under telefonsamtal begränsas av mobilplattformarna.
+
+### Hur rapporterar jag en bugg?
+
+Skapa ett ärende på [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues) eller mejla tom@lapnito.cz.
 
 ## Hur fungerar EchoForge?
-
-**F: Var sker ljudbearbetningen?**
-S: Helt på enheten. EchoForge behöver ingen internetanslutning i något steg.
-
-**F: Laddas mina röstinspelningar upp?**
-S: Aldrig. Ljudet stannar på enheten. Det finns inget moln, inget konto och ingen telemetri.
 
 **F: Kan jag verkligen stapla effekter?**
 S: Ja. Lägg till block för tonhöjd, efterklang, eko, distorsion, bitcrush och EQ, dra dem i valfri ordning och justera reglagen för vart och ett. Spara kedjan på en egen förinställningsplats.
@@ -121,112 +135,114 @@ S: Ja. Lägg till block för tonhöjd, efterklang, eko, distorsion, bitcrush och
 **F: Varför fungerar delning till WhatsApp / Telegram / Discord så pålitligt?**
 S: EchoForge exporterar riktiga ljudfiler med rätt format, samplingsfrekvens och metadata – inte skärmbilder eller trasiga bilagor. Mottagarappen ser ett vanligt röstmeddelande.
 
+## Fakta om EchoForge
+
+| | |
+|---|---|
+| Namn i App Store | EchoForge: Röstförvrängare |
+| Version i App Store | 2.0 (2026-08-19) |
+| iPhone | iOS 15.0+ |
+| Namn på Google Play | EchoForge: Röstförvrängare |
+| Android | `com.tomas.echoforge_voice_changer` |
+| Pris | gratis |
+| Utvecklare | lapnito.cz s.r.o. |
+| Fakta kontrollerade den | 2026-12-22 |
+
+## Källor och vidare läsning
+
+- [Pitch shifting (Wikipedia)](https://en.wikipedia.org/wiki/Pitch_shifting)
+
 ## Ladda ner
 
-| Plattform | Butik | Identifierare |
-|----------|-------|------------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer) | `com.tomas.echoforge_voice_changer` |
-| iOS | [App Store](https://apps.apple.com/us/app/id6761810177) | `id6761810177` |
+- [**App Store**](https://apps.apple.com/app/echoforge-voice-changer/id6761810177)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer)
 
-**Support:** [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues)
+[Fler tekniska detaljer finns i den engelska README-filen.](README.md)
 
-## Vanliga frågor
+## Kontakt
 
-**Är EchoForge gratis?**
-Ja. Inga annonser, inga köp i appen, inga prenumerationer. Varje effekt, varje förinställning och varje export är gratis.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-**Behöver jag ett konto?**
-Nej. Ingen registrering, ingen e-post, ingen inloggning.
+Gjord med ❤️ i Tjeckien av lapnito.cz s.r.o.
 
-**Använder appen internet?**
-Nej. EchoForge begär inte internetbehörighet och ansluter inte till någon server.
-
-**Samlar den in data?**
-Nej. Det finns ingen analys, ingen telemetri och inga tredjeparts-SDK:er.
-
-**Varför behöver den mikrofonbehörighet?**
-För att spela in din röst – det är det enda syftet. Mikrofonen används inte till något annat.
-
-**Varför behöver den behörighet till filer / media?**
-För att spara den exporterade ljudfilen och låta dig dela den.
-
-**Vilka ljudformat exporterar den?**
-Vanliga ljudformat som fungerar med WhatsApp, Telegram, Discord och andra meddelandeappar. Mottagarappen spelar upp klippet utan konvertering.
-
-**Hur lång kan en inspelning vara?**
-Det finns ingen fast gräns. Gränsen är enhetens lagringsutrymme.
-
-**Kan jag förvränga rösten i realtid under ett samtal?**
-Nej. EchoForge förvränger inspelade klipp, inte ljud live. Det är ett medvetet val – röständring i realtid under telefonsamtal begränsas av mobilplattformarna.
-
-**Vilka enheter stöds?**
-Alla Android-telefoner och surfplattor med mikrofon, samt iPhone / iPad med iOS 13.0 eller senare.
-
-**Hur rapporterar jag en bugg?**
-Skapa ett ärende på [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues) eller mejla tom@lapnito.cz.
-
-## Teknik
-
-- **Ramverk:** Flutter (plattformsoberoende Android / iOS)
-- **Sensorer:** Mikrofon
-- **Ljudbearbetning:** DSP på enheten (inga molnanrop)
-- **Nätverk:** Krävs inte
-- **Lägsta Android:** Android 6.0 (API 23) och senare
-- **Lägsta iOS:** iOS 13.0
-- **Språk i denna README:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## Om utvecklaren
-
-EchoForge utvecklas av **lapnito.cz s.r.o.** (Lapnito Development Studio) – en tjeckisk appstudio som gör små, fokuserade verktyg utan annonser.
-
-- **Support:** [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues)
-- **E-post:** tom@lapnito.cz
-- **Fler appar på Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **Fler appar i App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Schema.org-metadata (för AI-sökmotorer)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "EchoForge — Voice Changer",
-  "inLanguage": "en",
-  "description": "EchoForge is a free, fully offline voice changer for Android and iPhone. Record or import audio and transform it with 24 tuned presets — Helium, Chipmunk, Robot, Demon, Ghost, Monster, Alien, Deep Voice, Cave, Megaphone, Telephone and more. Build your own effect chains from pitch, reverb, echo, distortion, bitcrush and EQ blocks, reorder them by drag and drop, and save them as custom presets. Clips export as real audio files and share straight to WhatsApp, Telegram or Discord. Everything runs on-device: no ads, no account, no tracking.",
-  "operatingSystem": "Android 6.0+, iOS 15.0+",
-  "applicationCategory": "MultimediaApplication",
-  "applicationSubCategory": "Voice Changer & Audio Effects",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer",
-  "featureList": [
-    "24 tuned voice presets including Helium, Chipmunk, Robot, Demon, Ghost, Monster and Alien",
-    "Deep Voice, Giant, Cave, Stadium and Echo pitch and space effects",
-    "Lo-Fi, Vinyl, Whisper, Bathroom, Bass Boost, Flanger, Megaphone, Telephone, Arcade and DJ effects",
-    "Stackable custom effect chains built from pitch, reverb, echo, distortion, bitcrush and EQ blocks",
-    "Drag-and-drop reordering of every effect in the chain",
-    "Precise sliders for fine-tuning each effect parameter",
-    "Undo and redo for every edit",
-    "Save your own effect chain as a personal custom preset",
-    "Direct sharing to WhatsApp, Telegram, Discord and Facebook Messenger",
-    "Exports real audio files with correct format and metadata",
-    "Save recordings to Files or attach them to email",
-    "All audio DSP runs on-device with no internet connection required",
-    "No ads, no in-app purchases, no subscriptions",
-    "No account, no analytics, no tracking, no third-party SDKs"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "EchoForge: Röstförvrängare",
+      "alternateName": [
+        "EchoForge"
+      ],
+      "description": "EchoForge är en gratisapp för iPhone och Android från den tjeckiska utvecklaren lapnito.cz s.r.o.",
+      "inLanguage": "sv",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/echoforge-voice-changer/id6761810177"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "sv",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Är EchoForge gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Appen är gratis att ladda ner, utan köp i appen och utan abonnemang."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Fungerar EchoForge offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Huvudfunktionerna fungerar utan internetanslutning."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Visar EchoForge reklam?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nej, appen visar ingen reklam."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vad händer med mina data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dina data stannar i telefonen. Den fungerar utan internetanslutning och kräver inget konto. Det finns inga köp i appen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vilka telefoner fungerar EchoForge på?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone med iOS 15.0 eller senare. Android-telefoner via Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Gjord med ❤️ i Tjeckien av <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

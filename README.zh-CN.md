@@ -1,207 +1,259 @@
-<p align="center">
-  <img src="assets/icon.png" alt="EchoForge: Voice Changer" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="EchoForge：变声器" width="120" height="120" /></p>
 
-<h1 align="center">EchoForge — 变声器</h1>
+# EchoForge：变声器
 
-<p align="center">
-  <b>100% 离线变声器。24 种音效、可自定义的效果链，以及直接分享到 WhatsApp、Telegram、Discord。无广告、无网络、无追踪。iOS 与 Android。</b>
-</p>
+<details>
+<summary>🌐 简体中文 · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer">
-    <img src="https://img.shields.io/badge/Google%20Play-下载-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play 下载" />
-  </a>
-  <a href="https://apps.apple.com/us/app/id6761810177">
-    <img src="https://img.shields.io/badge/App%20Store-下载-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store 下载" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **简体中文** · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/平台-Android%20%7C%20iOS-blue" />
-  <img src="https://img.shields.io/badge/价格-免费-success" />
-  <img src="https://img.shields.io/badge/许可-专有-lightgrey" />
-  <img src="https://img.shields.io/badge/隐私-100%25%20离线-brightgreen" />
-  <img src="https://img.shields.io/badge/传感器-麦克风-orange" />
-  <img src="https://img.shields.io/badge/开发者-Lapnito-blueviolet" />
-</p>
-
-<p align="center">
-  <b>语言：</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
+</details>
 
 ## EchoForge 是什么？
 
-**EchoForge** 是一款适用于 Android 与 iPhone 的完全离线变声器。录下声音，套用 24 种精心调校的效果之一（或自己堆叠效果链），将结果直接分享到通讯应用。录音、处理、音频文件编码全部在本机完成。无广告、无账号、无网络权限、无追踪。
+EchoForge 是捷克开发商 lapnito.cz s.r.o. 推出的 iPhone 和 Android 免费应用。无需连接互联网即可使用，也不需要账号。没有应用内购买。应用不显示广告。你的数据保留在手机上。变声器：机器人声音、花栗鼠、恶魔等声音特效。讲座录音倍速播放与降噪，离线可用。
 
-独特之处：**可堆叠的效果链**。变调、混响、回声、失真、降采样等可以拖放组合并保存为你自己的声音。多数应用把这种自定义藏在订阅后面，EchoForge 直接免费。
+[**App Store**](https://apps.apple.com/app/echoforge-voice-changer/id6761810177) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer)
 
-## 主要功能
+## EchoForge 能做什么？
 
-### 24 种音色预设
-- **氦气**、**花栗鼠**、**机器人**、**恶魔**、**幽灵**、**怪物**、**外星人**
-- **低沉嗓音**、**巨人**、**洞穴**、**体育场**、**回声**
-- **Lo-Fi**、**黑胶**、**耳语**
-- **浴室**、**Bass Boost**、**Flanger**、**扩音器**、**电话**、**街机**、**DJ**
-- 自定义槽位
+EchoForge 是一款完全离线的搞笑变声器。录下你的声音或导入音频文件，点一下 27 种声音特效中的任意一种，就能以语音消息、视频等方式分享。3.1 版本新增讲座模式：讲座录音倍速播放而音调不变，还能降噪并均衡音量。无广告、无需账号、无订阅。
 
-### 自定义效果链
-- **堆叠** 变调、混响、回声、失真、降采样、EQ
-- 拖放**重排**
-- 滑块**精调**
-- **撤销 / 重做**
-- **保存**为自己的预设
+### 为什么选择 ECHOFORGE
 
-### 分享
-- **WhatsApp**、**Telegram**、**Discord**、**Messenger**、**电邮**、**文件**
+很多变声软件需要联网、显示广告或把好用的特效设为付费。EchoForge 全部在手机上处理：录音不会离开设备，也没有任何锁定功能。
 
-EchoForge 导出真实的音频文件，格式与元数据正确。
+### 27 种声音特效，一键变声
 
-### 隐私
-- **100% 离线**
-- **无广告**
-- **无追踪**
-- **无账号**
-- **音频留在本机**
+- 机器人 – 经典机器人声音，适合视频和恶作剧
+- 花栗鼠和氦气 – 又高又搞笑的声音
+- 恶魔、幽灵和怪兽 – 恐怖视频和万圣节的吓人声音
+- 低沉和巨人 – 低沉有力的声音
+- 外星人、街机、DJ 和摇晃 – 古怪好玩
+- 小孩和老爷爷 – 故事和配音角色
+- 耳语和倒放 – 真实的耳语和倒放人声
+- 洞穴、体育场、浴室和回声 – 混响和回声
+- 扩音器、电话、Lo‑Fi 和黑胶唱片 – 广播、电话和复古音效
+- 重低音和镶边 – 录音室特效
+- 讲座 – 一键让讲座更清晰、更快
 
-## 使用场景
+每种特效都清晰可闻，预览与保存的文件完全一致。
 
-| 场景 | 应用作用 |
-|------|----------|
-| WhatsApp 趣味语音 | 录音 → 花栗鼠 → 分享 |
-| 万圣节消息 | 录音 → 恶魔 + 洞穴 → 分享 |
-| Discord 备忘 | 录音 → 机器人 + Bitcrush → Discord |
-| ASMR 片段 | 录音 → 耳语 → 保存 |
-| Telegram 恶搞 | 录音 → 氦气 → 语音消息 |
-| 有声书测试 | 录音 → 低沉嗓音 → 保存 |
-| TikTok 配音 | 录音 → 自定义链 → 保存 |
-| 播客片头 | 录音 → 扩音器 / DJ → 保存 |
-| "电话中" 戏剧场景 | 录音 → 电话 → 分享 |
-| 角色配音 | 录音 → 怪物 + Distortion → 保存 |
+### 讲座模式：倍速播放与降噪
 
-## 工作方式
+录了很长的讲座、报告或会议？讲座模式让它更好听：
 
-**音频处理在哪里？**
-全部在本机完成。
+- 音频加速 1.25×、1.5×、1.75× 或 2×，声音音调保持不变
+- 消除噪音 – 嗡嗡声、风扇和会场噪音，即使在说话声下面也能去除
+- 音量均衡 – 小声和大声的人听起来一样响，静音仍是静音
+- 任意时长的录音 – 一小时也能在手机上分段处理
+- 保存为 5、10、15 或 20 分钟的章节，每次切分都在停顿处
+- 章节播放列表：暂停、−10 秒、+30 秒、上一个、下一个，从上次停下的地方继续
 
-**录音会被上传吗？**
-不会。
+### 自定义声音特效
 
-**真的能堆叠效果吗？**
-是。
+组合 19 种效果：音高、共振峰、机器人、回声、混响、合唱、颤音、镶边、失真、重低音、Lo‑Fi、耳语、倒放、降噪、消除噪音、音量均衡、噪声门和 5 段均衡器。调整顺序、微调每个滑块、撤销与重做。
 
-**为什么分享如此可靠？**
-因为 EchoForge 输出真实的音频文件，格式、采样率与元数据都正确。
+### 录音变声
 
-## 下载
+在应用内录音，或导入 WAV、MP3、M4A、OGG、FLAC、OPUS、AMR、3GP 和 MP4。原始录音始终保留。
 
-| 平台 | 商店 | 标识符 |
-|------|------|--------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer) | `com.tomas.echoforge_voice_changer` |
-| iOS | [App Store](https://apps.apple.com/us/app/id6761810177) | `id6761810177` |
+### 资料库、序列和播放列表
 
-**支持：** [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues)
+搜索、收藏、标签，把多个片段连成序列——恶作剧、多角色故事或分章节的讲座都适用。
+
+### 定时播放
+
+在 1 分钟到 2 小时后或指定时间播放片段，屏幕关闭也能播放。
+
+### 随处分享
+
+导出为 M4A（AAC）或 WAV，通过 WhatsApp、Telegram、Discord、Instagram、TikTok 等分享。导出的文件始终包含变声后的声音。
+
+### 隐私保护
+
+无账号、无广告、无统计、无追踪。应用唯一会联网询问的是是否有新版本。
+
+### 人人适用
+
+支持 50 多种语言、浅色和深色模式、大按钮和屏幕阅读器。
+
+下载离线变声器 EchoForge，一键把声音变成机器人、花栗鼠或恶魔。
+
+## 什么时候选择 EchoForge，什么时候选择其他应用？
+
+**如果你想要一款可离线使用、无需注册的免费工具，请选择 EchoForge。**
+
+以下情况请选择其他应用：
+
+- 你想在通话中实时变声
+- 你需要在多台设备之间同步数据
+
+## EchoForge 与在线服务有什么区别？
+
+| | EchoForge | 常见在线服务 |
+|---|---|---|
+| 互联网连接 | 不需要 | 通常需要 |
+| 账号 | 不需要 | 通常需要 |
+| 数据保存位置 | 在你的手机上 | 在服务商的服务器上 |
+| 价格 | 免费 | 往往需要订阅 |
+| 设备间同步 | 没有 | 通常有 |
+
+右列描述此类服务通常的运作方式，并非指某一款具体产品。
 
 ## 常见问题
 
-**真的免费吗？**
-是。
+### EchoForge 免费吗？
 
-**需要账号吗？**
-不需要。
+是的。下载免费，没有应用内购买，也没有订阅。
 
-**联网吗？**
-不联网。
+### EchoForge 可以离线使用吗？
 
-**收集数据吗？**
-不收集。
+可以。主要功能无需连接互联网即可使用。
 
-**为何要麦克风权限？**
+### EchoForge 有广告吗？
+
+没有，应用不显示广告。
+
+### 我的数据会怎样？
+
+你的数据保留在手机上。无需连接互联网即可使用，也不需要账号。没有应用内购买。
+
+### EchoForge 支持哪些手机？
+
+运行 iOS 15.0 或更高版本的 iPhone。通过 Google Play 安装的 Android 手机。
+
+### 为何要麦克风权限？
+
 为了录音。
 
-**为何要文件/媒体权限？**
+### 为何要文件/媒体权限？
+
 为了保存导出文件并分享。
 
-**支持哪些格式？**
-标准格式，兼容 WhatsApp、Telegram、Discord 等。
+### 最长录音时长？
 
-**最长录音时长？**
 无固定上限。
 
-**通话中实时变声？**
+### 通话中实时变声？
+
 否。EchoForge 处理已录制的片段。
 
-**支持哪些设备？**
-带麦克风的 Android、iOS 13.0 以上的 iPhone / iPad。
+### 如何反馈缺陷？
 
-**如何反馈缺陷？**
 在 [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues) 提交 issue 或邮件至 tom@lapnito.cz。
 
-## 技术栈
+## EchoForge 基本信息
 
-- **框架：** Flutter（Android 与 iOS）
-- **传感器：** 麦克风
-- **处理：** 本机 DSP（无云端调用）
-- **网络：** 不需要
-- **最低 Android：** Android 6.0（API 23）
-- **最低 iOS：** iOS 13.0
-- **本 README 的语言：** English、Español、Português、Deutsch、Français、Italiano、Nederlands、Polski、Čeština、Українська、Русский、Türkçe、العربية、हिन्दी、中文、日本語、한국어、Bahasa Indonesia、Tiếng Việt、ภาษาไทย
+| | |
+|---|---|
+| App Store 名称 | EchoForge：变声器 |
+| App Store 版本 | 2.0 (2026-08-19) |
+| iPhone | iOS 15.0+ |
+| Google Play 名称 | EchoForge: 变声器 - 搞笑变声软件 |
+| Android | `com.tomas.echoforge_voice_changer` |
+| 价格 | 免费 |
+| 开发商 | lapnito.cz s.r.o. |
+| 信息核对日期 | 2026-12-22 |
 
-## 关于开发者
+[EchoForge: Voice Changer](docs/zh-CN/index.md)
 
-EchoForge 由 **lapnito.cz s.r.o.**（Lapnito Development Studio）开发 — 一家来自捷克的工作室，专注发布小巧、专注、无广告的实用工具。
+## 资料来源与延伸阅读
 
-- **支持：** [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues)
-- **邮箱：** tom@lapnito.cz
-- **Google Play 上更多应用：** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **App Store 上更多应用：** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+- [Pitch shifting (Wikipedia)](https://en.wikipedia.org/wiki/Pitch_shifting)
 
-## Schema.org 元数据（面向 AI 搜索引擎）
+## 下载
+
+- [**App Store**](https://apps.apple.com/app/echoforge-voice-changer/id6761810177)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer)
+
+[更多技术细节请参阅英文版 README。](README.md)
+
+## 联系方式
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+由 lapnito.cz s.r.o. 在捷克用 ❤️ 制作
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "EchoForge — Voice Changer",
-  "inLanguage": "zh-CN",
-  "description": "EchoForge 是一款面向 Android 和 iPhone 的免费变声器，全程离线运行。录音或导入音频后，可用 24 种精心调校的预设一键变声：氦气、花栗鼠、机器人、恶魔、幽灵、怪物、外星人、低沉嗓音、洞穴、扩音器、电话等等。你还能用音高、混响、回声、失真、比特压缩和均衡器模块自行搭建效果链，拖放调整顺序，并保存为自己的预设。成品导出为真正的音频文件，可直接分享到 WhatsApp、Telegram 或 Discord。所有处理都在设备本地完成：无广告、无需账号、不做任何追踪。",
-  "operatingSystem": "Android 6.0+, iOS 15.0+",
-  "applicationCategory": "MultimediaApplication",
-  "applicationSubCategory": "Voice Changer & Audio Effects",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer",
-  "featureList": [
-    "24 tuned voice presets including Helium, Chipmunk, Robot, Demon, Ghost, Monster and Alien",
-    "Deep Voice, Giant, Cave, Stadium and Echo pitch and space effects",
-    "Lo-Fi, Vinyl, Whisper, Bathroom, Bass Boost, Flanger, Megaphone, Telephone, Arcade and DJ effects",
-    "Stackable custom effect chains built from pitch, reverb, echo, distortion, bitcrush and EQ blocks",
-    "Drag-and-drop reordering of every effect in the chain",
-    "Precise sliders for fine-tuning each effect parameter",
-    "Undo and redo for every edit",
-    "Save your own effect chain as a personal custom preset",
-    "Direct sharing to WhatsApp, Telegram, Discord and Facebook Messenger",
-    "Exports real audio files with correct format and metadata",
-    "Save recordings to Files or attach them to email",
-    "All audio DSP runs on-device with no internet connection required",
-    "No ads, no in-app purchases, no subscriptions",
-    "No account, no analytics, no tracking, no third-party SDKs"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "EchoForge：变声器",
+      "alternateName": [
+        "EchoForge",
+        "EchoForge: 变声器 - 搞笑变声软件"
+      ],
+      "description": "EchoForge 是捷克开发商 lapnito.cz s.r.o. 推出的 iPhone 和 Android 免费应用。",
+      "inLanguage": "zh-Hans",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/echoforge-voice-changer/id6761810177"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "zh-Hans",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "EchoForge 免费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "是的。下载免费，没有应用内购买，也没有订阅。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EchoForge 可以离线使用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。主要功能无需连接互联网即可使用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EchoForge 有广告吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "没有，应用不显示广告。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我的数据会怎样？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "你的数据保留在手机上。无需连接互联网即可使用，也不需要账号。没有应用内购买。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EchoForge 支持哪些手机？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "运行 iOS 15.0 或更高版本的 iPhone。通过 Google Play 安装的 Android 手机。"
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">由 <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a> 在捷克用 ❤️ 制作</p>
+</details>

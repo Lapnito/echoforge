@@ -12,7 +12,7 @@ No, EchoForge does not upload recordings. The App Store listing states that noth
 
 ## Does EchoForge use the internet at all?
 
-The two store listings describe this differently. The App Store listing (version 2.0) states that the app has no internet permission at all. The Google Play listing (release 3.0) states that the only thing the app ever asks the internet is whether a newer version is available. Neither listing describes any transfer of audio.
+The two store listings describe this differently. The App Store listing (version 2.0) states that the app has no internet permission at all. The Google Play listing (release 3.1) states that the only thing the app ever asks the internet is whether a newer version is available. Neither listing describes any transfer of audio.
 
 ## Do I need an account for EchoForge?
 

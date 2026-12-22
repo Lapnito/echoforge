@@ -4,11 +4,11 @@ Spravuje vývojář (lapnito.cz s.r.o.). Ověřeno v obchodech 2026-11-27.
 
 ## Kolik hlasových efektů má EchoForge?
 
-EchoForge má na Google Play 26 hlasových efektů (vydání 3.0) a v App Store 23 předvoleb plus vlastní (verze 2.0). App Store uvádí Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ a Normal. Stránka na Google Play navíc uvádí Wobble, Kid, Old Man a Reverse.
+EchoForge má na Google Play 27 hlasových efektů (vydání 3.1) a v App Store 23 předvoleb plus vlastní (verze 2.0). App Store uvádí Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ a Normal. Stránka na Google Play navíc uvádí Wobble, Kid, Old Man a Reverse.
 
 ## Můžu si v EchoForge vytvořit vlastní hlasový efekt?
 
-Ano, EchoForge umožňuje skládat efekty do vlastního řetězce. Řetězec můžete přeskládat, každý efekt zapnout nebo vypnout, upravovat posuvníky a každý krok vrátit zpět nebo zopakovat, s živým náhledem. Stránka v App Store uvádí až 14 typů efektů. Stránka na Google Play jich uvádí 17, mimo jiné posun výšky tónu, posun formantů, ozvěnu, dozvuk, chorus, vibrato, flanger, zkreslení, potlačení šumu, vstupní šumovou bránu a 5pásmový ekvalizér.
+Ano, EchoForge umožňuje skládat efekty do vlastního řetězce. Řetězec můžete přeskládat, každý efekt zapnout nebo vypnout, upravovat posuvníky a každý krok vrátit zpět nebo zopakovat, s živým náhledem. Stránka v App Store uvádí až 14 typů efektů. Stránka na Google Play jich uvádí 19, mimo jiné posun výšky tónu, posun formantů, ozvěnu, dozvuk, chorus, vibrato, flanger, zkreslení, potlačení šumu, vstupní šumovou bránu a 5pásmový ekvalizér.
 
 ## Funguje EchoForge bez internetu?
 

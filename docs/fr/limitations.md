@@ -8,7 +8,7 @@ Non, EchoForge ne change pas votre voix pendant un appel téléphonique ou un ch
 
 ## EchoForge a-t-il les mêmes effets sur iPhone et sur Android ?
 
-Non, au 2026-11-27. L'App Store propose la version 2.0, avec 23 préréglages plus un personnalisé et jusqu'à 14 types d'effets. Google Play propose la version 3.0, avec 26 effets de voix et 17 effets combinables. Les effets Wobble, Kid, Old Man et Reverse, l'import de fichiers audio et la programmation d'extraits ne sont décrits que dans la fiche Google Play.
+Non, au 2026-12-22. L'App Store propose la version 2.0, avec 23 préréglages plus un personnalisé et jusqu'à 14 types d'effets. Google Play propose la version 3.1, avec 27 effets de voix et 19 effets combinables. Les effets Wobble, Kid, Old Man et Reverse, l'import de fichiers audio et la programmation d'extraits ne sont décrits que dans la fiche Google Play.
 
 ## EchoForge sauvegarde-t-il ou synchronise-t-il mes extraits ?
 
@@ -28,9 +28,9 @@ Les sources ne décrivent pas EchoForge comme un éditeur multipiste. Elles déc
 
 ## Quelles informations ne figurent pas dans les fiches des stores ?
 
-- Les versions minimales d'iOS et d'Android.
+- Version minimale d'Android : non indiquée dans la fiche du store
 - La taille du téléchargement.
-- Le texte des nouveautés de la version 3.0 sur Google Play.
+- Le texte des nouveautés de la version 3.1 sur Google Play.
 - L'export dans d'autres formats que M4A (AAC) et WAV.
 
 ## Où signaler un problème avec EchoForge ?

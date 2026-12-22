@@ -1,119 +1,129 @@
-<p align="center">
-  <img src="assets/icon.png" alt="EchoForge: ਆਵਾਜ਼ ਬਦਲਣ ਵਾਲੀ ਐਪ" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="EchoForge: ਆਵਾਜ਼ ਬਦਲੋ" width="120" height="120" /></p>
 
-<h1 align="center">EchoForge — ਆਵਾਜ਼ ਬਦਲਣ ਵਾਲੀ ਐਪ</h1>
+# EchoForge: ਆਵਾਜ਼ ਬਦਲੋ
 
-<p align="center">
-  <b>100% ਆਫ਼ਲਾਈਨ ਆਵਾਜ਼ ਬਦਲਣ ਵਾਲੀ ਐਪ (voice changer)। 24 ਵੌਇਸ ਇਫੈਕਟ, ਇੱਕ-ਦੂਜੇ ਉੱਤੇ ਜੋੜੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਆਪਣੀਆਂ ਇਫੈਕਟ ਚੇਨਾਂ ਅਤੇ WhatsApp, Telegram, Discord 'ਤੇ ਸਿੱਧਾ ਸਾਂਝਾ ਕਰਨਾ। ਬਿਨਾਂ ਇਸ਼ਤਿਹਾਰ, ਬਿਨਾਂ ਇੰਟਰਨੈੱਟ, ਬਿਨਾਂ ਟ੍ਰੈਕਿੰਗ। iOS ਅਤੇ Android।</b>
-</p>
+<details>
+<summary>🌐 ਪੰਜਾਬੀ · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer">
-    <img src="https://img.shields.io/badge/Google%20Play-Download-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play ਤੋਂ ਡਾਊਨਲੋਡ ਕਰੋ" />
-  </a>
-  <a href="https://apps.apple.com/us/app/id6761810177">
-    <img src="https://img.shields.io/badge/App%20Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store ਤੋਂ ਡਾਊਨਲੋਡ ਕਰੋ" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · **ਪੰਜਾਬੀ** · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-blue" />
-  <img src="https://img.shields.io/badge/Price-Free-success" />
-  <img src="https://img.shields.io/badge/License-Proprietary-lightgrey" />
-  <img src="https://img.shields.io/badge/Privacy-100%25%20Offline-brightgreen" />
-  <img src="https://img.shields.io/badge/Sensors-Microphone-orange" />
-  <img src="https://img.shields.io/badge/Developer-Lapnito-blueviolet" />
-</p>
-
-<p align="center">
-  <b>ਭਾਸ਼ਾਵਾਂ:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
+</details>
 
 ## EchoForge ਕੀ ਹੈ?
 
-**EchoForge** Android ਅਤੇ iPhone ਲਈ ਪੂਰੀ ਤਰ੍ਹਾਂ ਆਫ਼ਲਾਈਨ ਆਵਾਜ਼ ਬਦਲਣ ਵਾਲੀ ਐਪ ਹੈ। ਇਹ ਤੁਹਾਡੀ ਆਵਾਜ਼ ਰਿਕਾਰਡ ਕਰਦੀ ਹੈ, 24 ਧਿਆਨ ਨਾਲ ਤਿਆਰ ਕੀਤੇ ਇਫੈਕਟਾਂ ਵਿੱਚੋਂ ਇੱਕ (ਜਾਂ ਤੁਹਾਡੇ ਆਪਣੇ ਬਣਾਏ ਇਫੈਕਟਾਂ ਦਾ ਸਟੈਕ) ਲਗਾਉਂਦੀ ਹੈ ਅਤੇ ਨਤੀਜਾ ਸਿੱਧਾ ਮੈਸੇਜਿੰਗ ਐਪਾਂ ਵਿੱਚ ਸਾਂਝਾ ਕਰਦੀ ਹੈ। ਸਾਰਾ ਕੰਮ – ਰਿਕਾਰਡਿੰਗ, ਪ੍ਰੋਸੈੱਸਿੰਗ ਅਤੇ ਆਡੀਓ ਫ਼ਾਈਲ ਦੀ ਐਨਕੋਡਿੰਗ – ਤੁਹਾਡੇ ਡਿਵਾਈਸ 'ਤੇ ਹੀ ਹੁੰਦਾ ਹੈ। ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ, ਕੋਈ ਖਾਤਾ ਨਹੀਂ, ਇੰਟਰਨੈੱਟ ਦੀ ਕੋਈ ਇਜਾਜ਼ਤ ਨਹੀਂ ਅਤੇ ਕੋਈ ਟ੍ਰੈਕਿੰਗ ਨਹੀਂ।
+EchoForge ਚੈੱਕ ਡਿਵੈਲਪਰ lapnito.cz s.r.o. ਦੀ iPhone ਅਤੇ Android ਲਈ ਇੱਕ ਮੁਫ਼ਤ ਐਪ ਹੈ। ਇਹ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਤੋਂ ਬਿਨਾਂ ਚੱਲਦੀ ਹੈ ਅਤੇ ਖਾਤੇ ਦੀ ਲੋੜ ਨਹੀਂ। ਐਪ ਵਿੱਚ ਕੋਈ ਖਰੀਦਦਾਰੀ ਨਹੀਂ। ਐਪ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ ਦਿਖਾਉਂਦੀ। ਤੁਹਾਡਾ ਡਾਟਾ ਤੁਹਾਡੇ ਫ਼ੋਨ 'ਤੇ ਹੀ ਰਹਿੰਦਾ ਹੈ। Voice changer: ਰੋਬੋਟ ਆਵਾਜ਼, ਗਾਲ੍ਹੜ, ਸ਼ੈਤਾਨ। ਆਡੀਓ ਸਪੀਡ ਅਤੇ ਸ਼ੋਰ ਹਟਾਓ। ਆਫ਼ਲਾਈਨ।
 
-ਖ਼ਾਸ ਗੱਲ: **ਇੱਕ-ਦੂਜੇ ਉੱਤੇ ਜੋੜੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਇਫੈਕਟ ਚੇਨਾਂ**। ਤੁਸੀਂ ਪਿਚ, ਰਿਵਰਬ, ਗੂੰਜ, ਡਿਸਟੌਰਸ਼ਨ, ਬਿਟਕ੍ਰਸ਼ ਅਤੇ ਹੋਰ ਇਫੈਕਟਾਂ ਦੀਆਂ ਪਰਤਾਂ ਬਣਾ ਸਕਦੇ ਹੋ, ਉਹਨਾਂ ਨੂੰ ਖਿੱਚ ਕੇ ਆਪਣੀ ਮਰਜ਼ੀ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖ ਸਕਦੇ ਹੋ ਅਤੇ ਨਤੀਜੇ ਨੂੰ ਆਪਣੀ ਖ਼ੁਦ ਦੀ ਆਵਾਜ਼ ਵਜੋਂ ਸੇਵ ਕਰ ਸਕਦੇ ਹੋ। ਜ਼ਿਆਦਾਤਰ ਆਵਾਜ਼ ਬਦਲਣ ਵਾਲੀਆਂ ਐਪਾਂ ਇੰਨੀ ਕਸਟਮਾਈਜ਼ੇਸ਼ਨ ਨੂੰ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਪਿੱਛੇ ਰੱਖਦੀਆਂ ਹਨ। EchoForge ਇਸ ਨੂੰ ਮੁਫ਼ਤ ਰੱਖਦੀ ਹੈ।
+[**App Store**](https://apps.apple.com/app/echoforge-voice-changer/id6761810177) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer)
 
-## ਮੁੱਖ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ
+## EchoForge ਕੀ ਕਰ ਸਕਦੀ ਹੈ?
 
-### 24 ਵੌਇਸ ਪ੍ਰੀਸੈੱਟ
-ਕਿਸੇ ਪ੍ਰੀਸੈੱਟ 'ਤੇ ਟੈਪ ਕਰੋ ਅਤੇ ਆਵਾਜ਼ ਤੁਰੰਤ ਬਦਲ ਜਾਂਦੀ ਹੈ:
-- **Helium**, **Chipmunk**, **Robot**, **Demon**, **Ghost**, **Monster**, **Alien**
-- **Deep Voice**, **Giant**, **Cave**, **Stadium**, **Echo**
-- **Lo-Fi**, **Vinyl**, **Whisper**
-- **Bathroom**, **Bass Boost**, **Flanger**, **Megaphone**, **Telephone**, **Arcade**, **DJ**
-- ਤੁਹਾਡੀਆਂ ਆਪਣੀਆਂ ਰਚਨਾਵਾਂ ਲਈ **ਕਸਟਮ** ਪ੍ਰੀਸੈੱਟ ਸਲਾਟ
+EchoForge 100% ਆਫ਼ਲਾਈਨ ਚੱਲਣ ਵਾਲਾ ਆਵਾਜ਼ ਬਦਲਣ ਵਾਲਾ ਐਪ (voice changer, ਵੌਇਸ ਚੇਂਜਰ) ਹੈ। ਆਪਣੀ ਆਵਾਜ਼ ਰਿਕਾਰਡ ਕਰੋ ਜਾਂ ਆਡੀਓ ਫ਼ਾਈਲ ਖੋਲ੍ਹੋ, 27 ਵੌਇਸ ਇਫੈਕਟਾਂ ਵਿੱਚੋਂ ਇੱਕ 'ਤੇ ਟੈਪ ਕਰੋ ਅਤੇ ਵੌਇਸ ਮੈਸੇਜ, ਵੀਡੀਓ ਜਾਂ ਕਿਤੇ ਵੀ ਸਾਂਝਾ ਕਰੋ। ਵਰਜ਼ਨ 3.1 ਵਿੱਚ ਨਵਾਂ: ਲੈਕਚਰ ਮੋਡ – ਆਵਾਜ਼ ਬਦਲੇ ਬਿਨਾਂ ਆਡੀਓ ਦੀ ਸਪੀਡ ਵਧਾਓ, ਸ਼ੋਰ ਹਟਾਓ ਅਤੇ ਆਵਾਜ਼ ਪੱਧਰ ਬਰਾਬਰ ਕਰੋ। ਕੋਈ ਇਸ਼ਤਿਹਾਰ, ਖਾਤਾ ਜਾਂ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਨਹੀਂ।
 
-### ਆਪਣੀਆਂ ਇਫੈਕਟ ਚੇਨਾਂ
-- **ਇਫੈਕਟ ਜੋੜੋ** – ਪਿਚ, ਰਿਵਰਬ, ਗੂੰਜ, ਡਿਸਟੌਰਸ਼ਨ, ਬਿਟਕ੍ਰਸ਼, EQ ਦੀਆਂ ਪਰਤਾਂ
-- **ਕ੍ਰਮ ਬਦਲੋ** ਖਿੱਚ ਕੇ ਛੱਡਣ ਨਾਲ
-- **ਬਾਰੀਕੀ ਨਾਲ ਸੈੱਟ ਕਰੋ** ਹਰ ਪੈਰਾਮੀਟਰ ਸਹੀ ਸਲਾਈਡਰਾਂ ਨਾਲ
-- **ਅਨਡੂ / ਰੀਡੂ** ਹਰ ਬਦਲਾਅ ਲਈ
-- **ਸੇਵ ਕਰੋ** ਆਪਣੀ ਚੇਨ ਨੂੰ ਨਿੱਜੀ ਪ੍ਰੀਸੈੱਟ ਵਜੋਂ
+### ECHOFORGE ਕਿਉਂ
 
-### ਸਾਂਝਾ ਕਰਨਾ
-- **WhatsApp** ਵੌਇਸ ਮੈਸੇਜ
-- **Telegram** ਵੌਇਸ ਨੋਟ
-- **Discord** ਵੌਇਸ ਕਲਿੱਪ
-- **Facebook Messenger**
-- **ਈਮੇਲ ਅਟੈਚਮੈਂਟ**
-- **Files ਵਿੱਚ ਸੇਵ ਕਰੋ**
+ਕਈ ਵੌਇਸ ਚੇਂਜਰ ਐਪ ਇੰਟਰਨੈੱਟ ਮੰਗਦੇ ਹਨ, ਇਸ਼ਤਿਹਾਰ ਦਿਖਾਉਂਦੇ ਹਨ ਜਾਂ ਵਧੀਆ ਇਫੈਕਟ ਪੈਸਿਆਂ ਨਾਲ ਲੌਕ ਕਰਦੇ ਹਨ। EchoForge ਸਭ ਕੁਝ ਤੁਹਾਡੇ ਫ਼ੋਨ 'ਤੇ ਹੀ ਕਰਦਾ ਹੈ; ਕੁਝ ਵੀ ਲੌਕ ਨਹੀਂ।
 
-EchoForge ਸਹੀ ਫ਼ਾਰਮੈਟ ਅਤੇ ਮੈਟਾਡੇਟਾ ਵਾਲੀਆਂ ਅਸਲੀ ਆਡੀਓ ਫ਼ਾਈਲਾਂ ਐਕਸਪੋਰਟ ਕਰਦੀ ਹੈ – ਨਾ ਖ਼ਾਲੀ ਅਟੈਚਮੈਂਟ, ਨਾ ਪ੍ਰਾਪਤ ਕਰਨ ਵਾਲੀ ਐਪ ਵਿੱਚ ਖ਼ਰਾਬ ਪਲੇਬੈਕ।
+### 27 ਵੌਇਸ ਇਫੈਕਟ, ਇੱਕ ਟੈਪ ਵਿੱਚ
 
-### ਪਰਦੇਦਾਰੀ
-- **100% ਆਫ਼ਲਾਈਨ** – ਇੰਟਰਨੈੱਟ ਦੀ ਇਜਾਜ਼ਤ ਦੀ ਲੋੜ ਨਹੀਂ
-- **ਬਿਨਾਂ ਇਸ਼ਤਿਹਾਰ** – ਕਿਤੇ ਵੀ ਨਹੀਂ
-- **ਬਿਨਾਂ ਟ੍ਰੈਕਿੰਗ** – ਕੋਈ ਐਨਾਲਿਟਿਕਸ ਨਹੀਂ, ਕੋਈ ਥਰਡ-ਪਾਰਟੀ SDK ਨਹੀਂ
-- **ਬਿਨਾਂ ਖਾਤੇ** – ਕੋਈ ਸਾਈਨ-ਅੱਪ ਨਹੀਂ, ਕੋਈ ਈਮੇਲ ਨਹੀਂ
-- **ਆਡੀਓ ਡਿਵਾਈਸ 'ਤੇ ਹੀ ਰਹਿੰਦੀ ਹੈ** – ਤੁਹਾਡੀਆਂ ਰਿਕਾਰਡਿੰਗਾਂ ਕਦੇ ਫ਼ੋਨ ਤੋਂ ਬਾਹਰ ਨਹੀਂ ਜਾਂਦੀਆਂ
+- ਰੋਬੋਟ – ਵੀਡੀਓ ਅਤੇ ਮਜ਼ਾਕ ਲਈ ਰੋਬੋਟ ਆਵਾਜ਼
+- ਗਾਲ੍ਹੜ ਅਤੇ ਹੀਲੀਅਮ – ਉੱਚੀ, ਮਜ਼ੇਦਾਰ ਆਵਾਜ਼
+- ਸ਼ੈਤਾਨ, ਭੂਤ ਅਤੇ ਰਾਖਸ਼ – ਡਰਾਉਣੀਆਂ ਆਵਾਜ਼ਾਂ, ਹੈਲੋਵੀਨ ਲਈ ਵੀ
+- ਭਾਰੀ ਆਵਾਜ਼ ਅਤੇ ਦੈਂਤ – ਡੂੰਘੀ, ਤਕੜੀ ਆਵਾਜ਼
+- ਏਲੀਅਨ, ਰੈਟਰੋ ਗੇਮ, DJ ਅਤੇ ਡਗਮਗ – ਅਜੀਬ ਅਤੇ ਮਜ਼ੇਦਾਰ
+- ਬੱਚਾ ਅਤੇ ਬਜ਼ੁਰਗ – ਕਹਾਣੀ ਅਤੇ ਡਬਿੰਗ ਦੇ ਕਿਰਦਾਰ
+- ਘੁਸਰ-ਮੁਸਰ ਅਤੇ ਉਲਟਾ – ਅਸਲੀ ਘੁਸਰ-ਮੁਸਰ ਅਤੇ ਉਲਟੀ ਆਵਾਜ਼
+- ਗੁਫ਼ਾ, ਸਟੇਡੀਅਮ, ਬਾਥਰੂਮ ਅਤੇ ਗੂੰਜ – ਰਿਵਰਬ ਅਤੇ ਈਕੋ
+- ਮੈਗਾਫ਼ੋਨ, ਟੈਲੀਫ਼ੋਨ, Lo‑Fi ਅਤੇ ਗ੍ਰਾਮੋਫ਼ੋਨ – ਰੇਡੀਓ, ਫ਼ੋਨ ਅਤੇ ਰੈਟਰੋ ਸਾਊਂਡ
+- ਬੇਸ ਬੂਸਟ ਅਤੇ ਫਲੈਂਜਰ – ਸਟੂਡੀਓ ਇਫੈਕਟ
+- ਲੈਕਚਰ – ਇੱਕ ਟੈਪ ਵਿੱਚ ਸਾਫ਼ ਅਤੇ ਤੇਜ਼ ਲੈਕਚਰ
 
-## EchoForge ਕਿਸ ਕੰਮ ਆਉਂਦੀ ਹੈ?
+### ਲੈਕਚਰ ਮੋਡ: ਸਪੀਡ ਅਤੇ ਸ਼ੋਰ ਹਟਾਓ
 
-| ਸਥਿਤੀ | EchoForge ਕੀ ਕਰਦੀ ਹੈ |
-|----------|---------------------|
-| WhatsApp 'ਤੇ ਮਜ਼ੇਦਾਰ ਵੌਇਸ ਨੋਟ | ਰਿਕਾਰਡ ਕਰੋ → Chipmunk ਪ੍ਰੀਸੈੱਟ → WhatsApp 'ਤੇ ਸਾਂਝਾ ਕਰੋ |
-| ਡਰਾਉਣਾ Halloween ਮੈਸੇਜ | ਰਿਕਾਰਡ ਕਰੋ → Demon + Cave ਰਿਵਰਬ ਚੇਨ → ਸਾਂਝਾ ਕਰੋ |
-| Discord ਵੌਇਸ ਮੈਮੋ | ਰਿਕਾਰਡ ਕਰੋ → Robot + Bitcrush → Discord 'ਤੇ ਸਾਂਝਾ ਕਰੋ |
-| ASMR ਕਲਿੱਪ | ਰਿਕਾਰਡ ਕਰੋ → Whisper ਪ੍ਰੀਸੈੱਟ → Files ਵਿੱਚ ਸੇਵ ਕਰੋ |
-| Telegram 'ਤੇ ਮਜ਼ਾਕੀਆ ਮੈਸੇਜ | ਰਿਕਾਰਡ ਕਰੋ → Helium → Telegram ਵੌਇਸ ਨੋਟ ਵਜੋਂ ਸਾਂਝਾ ਕਰੋ |
-| ਆਡੀਓਬੁੱਕ ਟੈਸਟ | ਰਿਕਾਰਡ ਕਰੋ → Deep Voice → Files ਵਿੱਚ ਸੇਵ ਕਰੋ |
-| TikTok ਵੌਇਸਓਵਰ | ਰਿਕਾਰਡ ਕਰੋ → ਆਪਣੀ ਚੇਨ → ਸੇਵ ਕਰਕੇ ਐਡੀਟਰ ਵਿੱਚ ਇੰਪੋਰਟ ਕਰੋ |
-| ਪੌਡਕਾਸਟ ਇੰਟਰੋ ਇਫੈਕਟ | ਰਿਕਾਰਡ ਕਰੋ → Megaphone ਜਾਂ DJ → Files ਵਿੱਚ ਸੇਵ ਕਰੋ |
-| ਫ਼ੋਨ ਵਰਗਾ ਆਡੀਓ ਡਰਾਮਾ | ਰਿਕਾਰਡ ਕਰੋ → Telephone ਪ੍ਰੀਸੈੱਟ → ਸਾਂਝਾ ਕਰੋ |
-| ਗੇਮ ਦੇ ਕਿਰਦਾਰ ਦੀ ਆਵਾਜ਼ | ਰਿਕਾਰਡ ਕਰੋ → Monster + Distortion → ਸੇਵ ਕਰੋ |
+- ਸਪੀਡ 1.25×, 1.5×, 1.75× ਜਾਂ 2× – ਆਵਾਜ਼ ਦੀ ਪਿੱਚ ਨਹੀਂ ਬਦਲਦੀ
+- ਸ਼ੋਰ ਹਟਾਓ – ਭਿਣਭਿਣਾਹਟ, ਪੱਖਾ, ਕਮਰੇ ਦਾ ਸ਼ੋਰ, ਬੋਲਣ ਹੇਠੋਂ ਵੀ
+- ਆਵਾਜ਼ ਪੱਧਰ ਬਰਾਬਰੀ – ਹੌਲੀ ਅਤੇ ਉੱਚੀ ਬੋਲਣ ਵਾਲੇ ਇੱਕੋ ਜਿਹੇ
+- ਕਿਸੇ ਵੀ ਲੰਬਾਈ ਦੀ ਰਿਕਾਰਡਿੰਗ – ਪੂਰਾ ਘੰਟਾ ਫ਼ੋਨ 'ਤੇ ਹਿੱਸਿਆਂ ਵਿੱਚ
+- 5, 10, 15 ਜਾਂ 20 ਮਿੰਟ ਦੇ ਅਧਿਆਇ, ਹਰ ਕੱਟ ਵਿਰਾਮ ਵਿੱਚ
+- ਅਧਿਆਇਆਂ ਦੀ ਪਲੇਲਿਸਟ: ਰੋਕੋ, −10 ਸ, +30 ਸ, ਪਿਛਲਾ, ਅਗਲਾ, ਜਿੱਥੇ ਰੁਕੇ ਸੀ ਉੱਥੋਂ ਜਾਰੀ
+
+### ਆਪਣੇ ਇਫੈਕਟ
+
+19 ਇਫੈਕਟ ਜੋੜੋ: ਪਿੱਚ, ਫਾਰਮੈਂਟ, ਰੋਬੋਟ, ਈਕੋ, ਰਿਵਰਬ, ਕੋਰਸ, ਵਾਈਬ੍ਰੇਟੋ, ਫਲੈਂਜਰ, ਡਿਸਟੌਰਸ਼ਨ, ਬੇਸ ਬੂਸਟ, lo‑fi, ਘੁਸਰ-ਮੁਸਰ, ਉਲਟਾ, ਨੌਇਜ਼ ਰਿਡਕਸ਼ਨ, ਸ਼ੋਰ ਹਟਾਓ, ਆਵਾਜ਼ ਪੱਧਰ ਬਰਾਬਰੀ, ਨੌਇਜ਼ ਗੇਟ ਅਤੇ 5-ਬੈਂਡ ਇਕੁਅਲਾਈਜ਼ਰ। ਐਪ ਵਿੱਚ ਰਿਕਾਰਡ ਕਰੋ ਜਾਂ WAV, MP3, M4A, OGG, FLAC, OPUS, AMR, 3GP, MP4 ਖੋਲ੍ਹੋ। ਲਾਇਬ੍ਰੇਰੀ, ਟੈਗ, ਸੀਕੁਐਂਸ ਅਤੇ ਪਲੇਲਿਸਟ। 1 ਮਿੰਟ ਤੋਂ 2 ਘੰਟੇ ਬਾਅਦ ਜਾਂ ਤੈਅ ਸਮੇਂ 'ਤੇ ਕਲਿੱਪ ਚਲਾਓ, ਸਕ੍ਰੀਨ ਬੰਦ ਹੋਣ 'ਤੇ ਵੀ।
+
+### ਕਿਤੇ ਵੀ ਸਾਂਝਾ ਕਰੋ
+
+M4A (AAC) ਜਾਂ WAV ਵਿੱਚ ਐਕਸਪੋਰਟ ਕਰਕੇ WhatsApp, Telegram, Instagram, Discord 'ਤੇ ਸਾਂਝਾ ਕਰੋ। ਫ਼ਾਈਲ ਵਿੱਚ ਹਮੇਸ਼ਾ ਬਦਲੀ ਹੋਈ ਆਵਾਜ਼ ਹੁੰਦੀ ਹੈ।
+
+### ਨਿੱਜਤਾ
+
+ਕੋਈ ਖਾਤਾ, ਇਸ਼ਤਿਹਾਰ, ਐਨਾਲਿਟਿਕਸ ਜਾਂ ਟ੍ਰੈਕਰ ਨਹੀਂ। ਐਪ ਇੰਟਰਨੈੱਟ ਤੋਂ ਸਿਰਫ਼ ਇਹ ਪੁੱਛਦਾ ਹੈ ਕਿ ਨਵਾਂ ਵਰਜ਼ਨ ਹੈ ਜਾਂ ਨਹੀਂ। 50+ ਭਾਸ਼ਾਵਾਂ, ਲਾਈਟ ਅਤੇ ਡਾਰਕ ਮੋਡ।
+
+EchoForge ਡਾਊਨਲੋਡ ਕਰੋ – ਆਫ਼ਲਾਈਨ voice changer – ਅਤੇ ਆਪਣੀ ਆਵਾਜ਼ ਨੂੰ ਰੋਬੋਟ, ਗਾਲ੍ਹੜ ਜਾਂ ਸ਼ੈਤਾਨ ਵਿੱਚ ਬਦਲੋ।
+
+## EchoForge ਕਦੋਂ ਚੁਣੀਏ ਅਤੇ ਕੋਈ ਹੋਰ ਐਪ ਕਦੋਂ?
+
+**ਜੇ ਤੁਹਾਨੂੰ ਆਫ਼ਲਾਈਨ ਅਤੇ ਬਿਨਾਂ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਚੱਲਣ ਵਾਲਾ ਮੁਫ਼ਤ ਟੂਲ ਚਾਹੀਦਾ ਹੈ ਤਾਂ EchoForge ਚੁਣੋ।**
+
+ਹੋਰ ਐਪ ਚੁਣੋ ਜੇ:
+
+- ਤੁਸੀਂ ਕਾਲ ਦੌਰਾਨ ਲਾਈਵ ਆਵਾਜ਼ ਬਦਲਣਾ ਚਾਹੁੰਦੇ ਹੋ
+- ਤੁਹਾਨੂੰ ਕਈ ਡਿਵਾਈਸਾਂ ਵਿਚਕਾਰ ਡਾਟਾ ਸਿੰਕ ਕਰਨਾ ਹੈ
+
+## EchoForge ਆਨਲਾਈਨ ਸੇਵਾਵਾਂ ਤੋਂ ਕਿਵੇਂ ਵੱਖਰੀ ਹੈ?
+
+| | EchoForge | ਆਮ ਆਨਲਾਈਨ ਸੇਵਾ |
+|---|---|---|
+| ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ | ਲੋੜ ਨਹੀਂ | ਆਮ ਤੌਰ 'ਤੇ ਲੋੜੀਂਦਾ |
+| ਖਾਤਾ | ਲੋੜ ਨਹੀਂ | ਆਮ ਤੌਰ 'ਤੇ ਲੋੜੀਂਦਾ |
+| ਡਾਟਾ ਕਿੱਥੇ ਰਹਿੰਦਾ ਹੈ | ਤੁਹਾਡੇ ਫ਼ੋਨ 'ਤੇ | ਸੇਵਾ ਦੇਣ ਵਾਲੇ ਦੇ ਸਰਵਰਾਂ 'ਤੇ |
+| ਕੀਮਤ | ਮੁਫ਼ਤ | ਅਕਸਰ ਸਬਸਕ੍ਰਿਪਸ਼ਨ |
+| ਡਿਵਾਈਸਾਂ ਵਿਚਕਾਰ ਸਿੰਕ | ਨਹੀਂ | ਆਮ ਤੌਰ 'ਤੇ ਹਾਂ |
+
+ਸੱਜਾ ਕਾਲਮ ਦੱਸਦਾ ਹੈ ਕਿ ਅਜਿਹੀਆਂ ਸੇਵਾਵਾਂ ਆਮ ਤੌਰ 'ਤੇ ਕਿਵੇਂ ਚੱਲਦੀਆਂ ਹਨ, ਕਿਸੇ ਇੱਕ ਉਤਪਾਦ ਬਾਰੇ ਨਹੀਂ।
+
+## ਅਕਸਰ ਪੁੱਛੇ ਜਾਂਦੇ ਸਵਾਲ
+
+### ਕੀ EchoForge ਮੁਫ਼ਤ ਹੈ?
+
+ਹਾਂ। ਡਾਊਨਲੋਡ ਮੁਫ਼ਤ ਹੈ, ਐਪ ਵਿੱਚ ਖਰੀਦਦਾਰੀ ਜਾਂ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਨਹੀਂ।
+
+### ਕੀ EchoForge ਆਫ਼ਲਾਈਨ ਚੱਲਦੀ ਹੈ?
+
+ਹਾਂ। ਮੁੱਖ ਸਹੂਲਤਾਂ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਤੋਂ ਬਿਨਾਂ ਚੱਲਦੀਆਂ ਹਨ।
+
+### ਕੀ EchoForge ਇਸ਼ਤਿਹਾਰ ਦਿਖਾਉਂਦੀ ਹੈ?
+
+ਨਹੀਂ, ਐਪ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ ਦਿਖਾਉਂਦੀ।
+
+### ਮੇਰੇ ਡਾਟੇ ਦਾ ਕੀ ਹੁੰਦਾ ਹੈ?
+
+ਤੁਹਾਡਾ ਡਾਟਾ ਤੁਹਾਡੇ ਫ਼ੋਨ 'ਤੇ ਹੀ ਰਹਿੰਦਾ ਹੈ। ਇਹ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਤੋਂ ਬਿਨਾਂ ਚੱਲਦੀ ਹੈ ਅਤੇ ਖਾਤੇ ਦੀ ਲੋੜ ਨਹੀਂ। ਐਪ ਵਿੱਚ ਕੋਈ ਖਰੀਦਦਾਰੀ ਨਹੀਂ।
+
+### EchoForge ਕਿਹੜੇ ਫ਼ੋਨਾਂ 'ਤੇ ਚੱਲਦੀ ਹੈ?
+
+iOS 15.0 ਜਾਂ ਨਵੇਂ ਵਾਲਾ iPhone। Google Play ਰਾਹੀਂ Android ਫ਼ੋਨ।
+
+### ਇਸ ਨੂੰ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਦੀ ਇਜਾਜ਼ਤ ਕਿਉਂ ਚਾਹੀਦੀ ਹੈ?
+
+ਤੁਹਾਡੀ ਆਵਾਜ਼ ਰਿਕਾਰਡ ਕਰਨ ਲਈ – ਇਹੀ ਇੱਕੋ-ਇੱਕ ਮਕਸਦ ਹੈ। ਮਾਈਕ ਹੋਰ ਕਿਸੇ ਕੰਮ ਲਈ ਨਹੀਂ ਵਰਤਿਆ ਜਾਂਦਾ।
+
+### ਇਸ ਨੂੰ ਫ਼ਾਈਲਾਂ / ਮੀਡੀਆ ਦੀ ਇਜਾਜ਼ਤ ਕਿਉਂ ਚਾਹੀਦੀ ਹੈ?
+
+ਐਕਸਪੋਰਟ ਕੀਤੀ ਆਡੀਓ ਫ਼ਾਈਲ ਸੇਵ ਕਰਨ ਅਤੇ ਤੁਹਾਨੂੰ ਉਸ ਨੂੰ ਸਾਂਝਾ ਕਰਨ ਦੇਣ ਲਈ।
+
+### ਰਿਕਾਰਡਿੰਗ ਕਿੰਨੀ ਲੰਬੀ ਹੋ ਸਕਦੀ ਹੈ?
+
+ਕੋਈ ਤੈਅ ਸੀਮਾ ਨਹੀਂ ਹੈ। ਸੀਮਾ ਤੁਹਾਡੇ ਡਿਵਾਈਸ ਦੀ ਸਟੋਰੇਜ ਹੈ।
+
+### ਕੀ ਕਾਲ ਦੌਰਾਨ ਲਾਈਵ ਆਵਾਜ਼ ਬਦਲੀ ਜਾ ਸਕਦੀ ਹੈ?
+
+ਨਹੀਂ। EchoForge ਰਿਕਾਰਡ ਕੀਤੀਆਂ ਕਲਿੱਪਾਂ ਨੂੰ ਬਦਲਦੀ ਹੈ, ਲਾਈਵ ਆਡੀਓ ਨੂੰ ਨਹੀਂ। ਇਹ ਜਾਣ-ਬੁੱਝ ਕੇ ਹੈ – ਫ਼ੋਨ ਕਾਲਾਂ ਦੌਰਾਨ ਰੀਅਲ-ਟਾਈਮ ਆਵਾਜ਼ ਬਦਲਣ 'ਤੇ ਮੋਬਾਈਲ ਪਲੇਟਫ਼ਾਰਮਾਂ ਵੱਲੋਂ ਪਾਬੰਦੀ ਹੈ।
+
+### ਮੈਂ ਬੱਗ ਦੀ ਰਿਪੋਰਟ ਕਿਵੇਂ ਕਰਾਂ?
+
+[github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues) 'ਤੇ issue ਖੋਲ੍ਹੋ ਜਾਂ tom@lapnito.cz 'ਤੇ ਈਮੇਲ ਕਰੋ।
 
 ## EchoForge ਕਿਵੇਂ ਕੰਮ ਕਰਦੀ ਹੈ?
-
-**ਸਵਾਲ: ਆਡੀਓ ਪ੍ਰੋਸੈੱਸਿੰਗ ਕਿੱਥੇ ਹੁੰਦੀ ਹੈ?**
-ਜਵਾਬ: ਪੂਰੀ ਤਰ੍ਹਾਂ ਡਿਵਾਈਸ 'ਤੇ। EchoForge ਨੂੰ ਕਿਸੇ ਵੀ ਪੜਾਅ 'ਤੇ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਦੀ ਲੋੜ ਨਹੀਂ ਹੁੰਦੀ।
-
-**ਸਵਾਲ: ਕੀ ਮੇਰੀਆਂ ਆਵਾਜ਼ ਰਿਕਾਰਡਿੰਗਾਂ ਅੱਪਲੋਡ ਹੁੰਦੀਆਂ ਹਨ?**
-ਜਵਾਬ: ਕਦੇ ਨਹੀਂ। ਆਡੀਓ ਡਿਵਾਈਸ 'ਤੇ ਹੀ ਰਹਿੰਦੀ ਹੈ। ਕੋਈ ਕਲਾਊਡ ਨਹੀਂ, ਕੋਈ ਖਾਤਾ ਨਹੀਂ ਅਤੇ ਕੋਈ ਟੈਲੀਮੈਟਰੀ ਨਹੀਂ।
 
 **ਸਵਾਲ: ਕੀ ਮੈਂ ਸੱਚਮੁੱਚ ਇਫੈਕਟ ਇੱਕ-ਦੂਜੇ ਉੱਤੇ ਜੋੜ ਸਕਦਾ ਹਾਂ?**
 ਜਵਾਬ: ਹਾਂ। ਪਿਚ, ਰਿਵਰਬ, ਗੂੰਜ, ਡਿਸਟੌਰਸ਼ਨ, ਬਿਟਕ੍ਰਸ਼ ਅਤੇ EQ ਬਲਾਕ ਜੋੜੋ, ਉਹਨਾਂ ਨੂੰ ਕਿਸੇ ਵੀ ਕ੍ਰਮ ਵਿੱਚ ਖਿੱਚੋ ਅਤੇ ਹਰੇਕ ਦੇ ਸਲਾਈਡਰ ਸੈੱਟ ਕਰੋ। ਚੇਨ ਨੂੰ ਕਸਟਮ ਪ੍ਰੀਸੈੱਟ ਸਲਾਟ ਵਿੱਚ ਸੇਵ ਕਰੋ।
@@ -121,112 +131,115 @@ EchoForge ਸਹੀ ਫ਼ਾਰਮੈਟ ਅਤੇ ਮੈਟਾਡੇਟਾ ਵ
 **ਸਵਾਲ: WhatsApp / Telegram / Discord 'ਤੇ ਸਾਂਝਾ ਕਰਨਾ ਇੰਨਾ ਭਰੋਸੇਯੋਗ ਕਿਉਂ ਹੈ?**
 ਜਵਾਬ: EchoForge ਸਹੀ ਫ਼ਾਰਮੈਟ, ਸੈਂਪਲ ਰੇਟ ਅਤੇ ਮੈਟਾਡੇਟਾ ਵਾਲੀਆਂ ਅਸਲੀ ਆਡੀਓ ਫ਼ਾਈਲਾਂ ਐਕਸਪੋਰਟ ਕਰਦੀ ਹੈ – ਸਕ੍ਰੀਨਸ਼ੌਟ ਜਾਂ ਖ਼ਰਾਬ ਅਟੈਚਮੈਂਟ ਨਹੀਂ। ਪ੍ਰਾਪਤ ਕਰਨ ਵਾਲੀ ਐਪ ਨੂੰ ਇੱਕ ਆਮ ਵੌਇਸ ਨੋਟ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ।
 
+## EchoForge ਬਾਰੇ ਤੱਥ
+
+| | |
+|---|---|
+| App Store ਵਿੱਚ ਨਾਮ | EchoForge: ਆਵਾਜ਼ ਬਦਲੋ |
+| App Store ਵਿੱਚ ਵਰਜਨ | 2.0 (2026-08-19) |
+| iPhone | iOS 15.0+ |
+| Google Play 'ਤੇ ਨਾਮ | EchoForge: ਆਵਾਜ਼ ਬਦਲਣ ਵਾਲਾ |
+| Android | `com.tomas.echoforge_voice_changer` |
+| ਕੀਮਤ | ਮੁਫ਼ਤ |
+| ਡਿਵੈਲਪਰ | lapnito.cz s.r.o. |
+| ਤੱਥ ਜਾਂਚਣ ਦੀ ਮਿਤੀ | 2026-12-22 |
+
+## ਸਰੋਤ ਅਤੇ ਹੋਰ ਪੜ੍ਹਾਈ
+
+- [Pitch shifting (Wikipedia)](https://en.wikipedia.org/wiki/Pitch_shifting)
+
 ## ਡਾਊਨਲੋਡ
 
-| ਪਲੇਟਫ਼ਾਰਮ | ਸਟੋਰ | ਪਛਾਣ |
-|----------|-------|------------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer) | `com.tomas.echoforge_voice_changer` |
-| iOS | [App Store](https://apps.apple.com/us/app/id6761810177) | `id6761810177` |
+- [**App Store**](https://apps.apple.com/app/echoforge-voice-changer/id6761810177)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer)
 
-**ਸਹਾਇਤਾ:** [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues)
+[ਹੋਰ ਤਕਨੀਕੀ ਵੇਰਵੇ ਅੰਗਰੇਜ਼ੀ README ਵਿੱਚ ਹਨ।](README.md)
 
-## ਅਕਸਰ ਪੁੱਛੇ ਜਾਂਦੇ ਸਵਾਲ
+## ਸੰਪਰਕ
 
-**ਕੀ EchoForge ਮੁਫ਼ਤ ਹੈ?**
-ਹਾਂ। ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ, ਕੋਈ ਇਨ-ਐਪ ਖ਼ਰੀਦਦਾਰੀ ਨਹੀਂ, ਕੋਈ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਨਹੀਂ। ਹਰ ਇਫੈਕਟ, ਹਰ ਪ੍ਰੀਸੈੱਟ ਅਤੇ ਹਰ ਐਕਸਪੋਰਟ ਮੁਫ਼ਤ ਹੈ।
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-**ਕੀ ਮੈਨੂੰ ਖਾਤੇ ਦੀ ਲੋੜ ਹੈ?**
-ਨਹੀਂ। ਕੋਈ ਸਾਈਨ-ਅੱਪ ਨਹੀਂ, ਕੋਈ ਈਮੇਲ ਨਹੀਂ, ਕੋਈ ਲੌਗਇਨ ਨਹੀਂ।
+lapnito.cz s.r.o. ਨੇ ਚੈਕੀਆ ਵਿੱਚ ❤️ ਨਾਲ ਬਣਾਈ
 
-**ਕੀ ਇਹ ਇੰਟਰਨੈੱਟ ਵਰਤਦੀ ਹੈ?**
-ਨਹੀਂ। EchoForge ਇੰਟਰਨੈੱਟ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਮੰਗਦੀ ਅਤੇ ਕਿਸੇ ਸਰਵਰ ਨਾਲ ਕਨੈਕਟ ਨਹੀਂ ਹੁੰਦੀ।
-
-**ਕੀ ਇਹ ਡੇਟਾ ਇਕੱਠਾ ਕਰਦੀ ਹੈ?**
-ਨਹੀਂ। ਕੋਈ ਐਨਾਲਿਟਿਕਸ ਨਹੀਂ, ਕੋਈ ਟੈਲੀਮੈਟਰੀ ਨਹੀਂ, ਕੋਈ ਥਰਡ-ਪਾਰਟੀ SDK ਨਹੀਂ।
-
-**ਇਸ ਨੂੰ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਦੀ ਇਜਾਜ਼ਤ ਕਿਉਂ ਚਾਹੀਦੀ ਹੈ?**
-ਤੁਹਾਡੀ ਆਵਾਜ਼ ਰਿਕਾਰਡ ਕਰਨ ਲਈ – ਇਹੀ ਇੱਕੋ-ਇੱਕ ਮਕਸਦ ਹੈ। ਮਾਈਕ ਹੋਰ ਕਿਸੇ ਕੰਮ ਲਈ ਨਹੀਂ ਵਰਤਿਆ ਜਾਂਦਾ।
-
-**ਇਸ ਨੂੰ ਫ਼ਾਈਲਾਂ / ਮੀਡੀਆ ਦੀ ਇਜਾਜ਼ਤ ਕਿਉਂ ਚਾਹੀਦੀ ਹੈ?**
-ਐਕਸਪੋਰਟ ਕੀਤੀ ਆਡੀਓ ਫ਼ਾਈਲ ਸੇਵ ਕਰਨ ਅਤੇ ਤੁਹਾਨੂੰ ਉਸ ਨੂੰ ਸਾਂਝਾ ਕਰਨ ਦੇਣ ਲਈ।
-
-**ਇਹ ਕਿਹੜੇ ਆਡੀਓ ਫ਼ਾਰਮੈਟ ਐਕਸਪੋਰਟ ਕਰਦੀ ਹੈ?**
-WhatsApp, Telegram, Discord ਅਤੇ ਹੋਰ ਮੈਸੇਂਜਰਾਂ ਨਾਲ ਚੱਲਣ ਵਾਲੇ ਆਮ ਆਡੀਓ ਫ਼ਾਰਮੈਟ। ਪ੍ਰਾਪਤ ਕਰਨ ਵਾਲੀ ਐਪ ਕਲਿੱਪ ਨੂੰ ਬਿਨਾਂ ਬਦਲੇ ਚਲਾਉਂਦੀ ਹੈ।
-
-**ਰਿਕਾਰਡਿੰਗ ਕਿੰਨੀ ਲੰਬੀ ਹੋ ਸਕਦੀ ਹੈ?**
-ਕੋਈ ਤੈਅ ਸੀਮਾ ਨਹੀਂ ਹੈ। ਸੀਮਾ ਤੁਹਾਡੇ ਡਿਵਾਈਸ ਦੀ ਸਟੋਰੇਜ ਹੈ।
-
-**ਕੀ ਕਾਲ ਦੌਰਾਨ ਲਾਈਵ ਆਵਾਜ਼ ਬਦਲੀ ਜਾ ਸਕਦੀ ਹੈ?**
-ਨਹੀਂ। EchoForge ਰਿਕਾਰਡ ਕੀਤੀਆਂ ਕਲਿੱਪਾਂ ਨੂੰ ਬਦਲਦੀ ਹੈ, ਲਾਈਵ ਆਡੀਓ ਨੂੰ ਨਹੀਂ। ਇਹ ਜਾਣ-ਬੁੱਝ ਕੇ ਹੈ – ਫ਼ੋਨ ਕਾਲਾਂ ਦੌਰਾਨ ਰੀਅਲ-ਟਾਈਮ ਆਵਾਜ਼ ਬਦਲਣ 'ਤੇ ਮੋਬਾਈਲ ਪਲੇਟਫ਼ਾਰਮਾਂ ਵੱਲੋਂ ਪਾਬੰਦੀ ਹੈ।
-
-**ਕਿਹੜੇ ਡਿਵਾਈਸ ਸਮਰਥਿਤ ਹਨ?**
-ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਵਾਲਾ ਕੋਈ ਵੀ Android ਫ਼ੋਨ ਜਾਂ ਟੈਬਲੇਟ, ਅਤੇ iOS 13.0 ਜਾਂ ਨਵੇਂ ਵਾਲੇ iPhone / iPad।
-
-**ਮੈਂ ਬੱਗ ਦੀ ਰਿਪੋਰਟ ਕਿਵੇਂ ਕਰਾਂ?**
-[github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues) 'ਤੇ issue ਖੋਲ੍ਹੋ ਜਾਂ tom@lapnito.cz 'ਤੇ ਈਮੇਲ ਕਰੋ।
-
-## ਤਕਨੀਕ
-
-- **ਫ਼ਰੇਮਵਰਕ:** Flutter (ਕ੍ਰਾਸ-ਪਲੇਟਫ਼ਾਰਮ Android / iOS)
-- **ਸੈਂਸਰ:** ਮਾਈਕ੍ਰੋਫ਼ੋਨ
-- **ਆਡੀਓ ਪ੍ਰੋਸੈੱਸਿੰਗ:** ਡਿਵਾਈਸ 'ਤੇ DSP (ਕੋਈ ਕਲਾਊਡ ਕਾਲ ਨਹੀਂ)
-- **ਨੈੱਟਵਰਕ:** ਲੋੜ ਨਹੀਂ
-- **ਘੱਟੋ-ਘੱਟ Android:** Android 6.0 (API 23) ਅਤੇ ਉਸ ਤੋਂ ਉੱਪਰ
-- **ਘੱਟੋ-ਘੱਟ iOS:** iOS 13.0
-- **ਇਸ README ਦੀਆਂ ਭਾਸ਼ਾਵਾਂ:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## ਡਿਵੈਲਪਰ ਬਾਰੇ
-
-EchoForge ਨੂੰ **lapnito.cz s.r.o.** (Lapnito Development Studio) ਨੇ ਬਣਾਇਆ ਹੈ – ਇੱਕ ਚੈੱਕ ਐਪ ਸਟੂਡੀਓ ਜੋ ਛੋਟੀਆਂ, ਇੱਕ ਕੰਮ 'ਤੇ ਕੇਂਦਰਿਤ ਅਤੇ ਬਿਨਾਂ ਇਸ਼ਤਿਹਾਰ ਵਾਲੀਆਂ ਐਪਾਂ ਬਣਾਉਂਦਾ ਹੈ।
-
-- **ਸਹਾਇਤਾ:** [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues)
-- **ਈਮੇਲ:** tom@lapnito.cz
-- **Google Play 'ਤੇ ਹੋਰ ਐਪਾਂ:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **App Store 'ਤੇ ਹੋਰ ਐਪਾਂ:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Schema.org ਮੈਟਾਡੇਟਾ (AI ਸਰਚ ਇੰਜਣਾਂ ਲਈ)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "EchoForge — Voice Changer",
-  "inLanguage": "en",
-  "description": "EchoForge is a free, fully offline voice changer for Android and iPhone. Record or import audio and transform it with 24 tuned presets — Helium, Chipmunk, Robot, Demon, Ghost, Monster, Alien, Deep Voice, Cave, Megaphone, Telephone and more. Build your own effect chains from pitch, reverb, echo, distortion, bitcrush and EQ blocks, reorder them by drag and drop, and save them as custom presets. Clips export as real audio files and share straight to WhatsApp, Telegram or Discord. Everything runs on-device: no ads, no account, no tracking.",
-  "operatingSystem": "Android 6.0+, iOS 15.0+",
-  "applicationCategory": "MultimediaApplication",
-  "applicationSubCategory": "Voice Changer & Audio Effects",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer",
-  "featureList": [
-    "24 tuned voice presets including Helium, Chipmunk, Robot, Demon, Ghost, Monster and Alien",
-    "Deep Voice, Giant, Cave, Stadium and Echo pitch and space effects",
-    "Lo-Fi, Vinyl, Whisper, Bathroom, Bass Boost, Flanger, Megaphone, Telephone, Arcade and DJ effects",
-    "Stackable custom effect chains built from pitch, reverb, echo, distortion, bitcrush and EQ blocks",
-    "Drag-and-drop reordering of every effect in the chain",
-    "Precise sliders for fine-tuning each effect parameter",
-    "Undo and redo for every edit",
-    "Save your own effect chain as a personal custom preset",
-    "Direct sharing to WhatsApp, Telegram, Discord and Facebook Messenger",
-    "Exports real audio files with correct format and metadata",
-    "Save recordings to Files or attach them to email",
-    "All audio DSP runs on-device with no internet connection required",
-    "No ads, no in-app purchases, no subscriptions",
-    "No account, no analytics, no tracking, no third-party SDKs"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "EchoForge: ਆਵਾਜ਼ ਬਦਲੋ",
+      "alternateName": [
+        "EchoForge",
+        "EchoForge: ਆਵਾਜ਼ ਬਦਲਣ ਵਾਲਾ"
+      ],
+      "description": "EchoForge ਚੈੱਕ ਡਿਵੈਲਪਰ lapnito.cz s.r.o. ਦੀ iPhone ਅਤੇ Android ਲਈ ਇੱਕ ਮੁਫ਼ਤ ਐਪ ਹੈ।",
+      "inLanguage": "pa",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/echoforge-voice-changer/id6761810177"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "pa",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "ਕੀ EchoForge ਮੁਫ਼ਤ ਹੈ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ਹਾਂ। ਡਾਊਨਲੋਡ ਮੁਫ਼ਤ ਹੈ, ਐਪ ਵਿੱਚ ਖਰੀਦਦਾਰੀ ਜਾਂ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਨਹੀਂ।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ਕੀ EchoForge ਆਫ਼ਲਾਈਨ ਚੱਲਦੀ ਹੈ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ਹਾਂ। ਮੁੱਖ ਸਹੂਲਤਾਂ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਤੋਂ ਬਿਨਾਂ ਚੱਲਦੀਆਂ ਹਨ।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ਕੀ EchoForge ਇਸ਼ਤਿਹਾਰ ਦਿਖਾਉਂਦੀ ਹੈ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ਨਹੀਂ, ਐਪ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ ਦਿਖਾਉਂਦੀ।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ਮੇਰੇ ਡਾਟੇ ਦਾ ਕੀ ਹੁੰਦਾ ਹੈ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ਤੁਹਾਡਾ ਡਾਟਾ ਤੁਹਾਡੇ ਫ਼ੋਨ 'ਤੇ ਹੀ ਰਹਿੰਦਾ ਹੈ। ਇਹ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਤੋਂ ਬਿਨਾਂ ਚੱਲਦੀ ਹੈ ਅਤੇ ਖਾਤੇ ਦੀ ਲੋੜ ਨਹੀਂ। ਐਪ ਵਿੱਚ ਕੋਈ ਖਰੀਦਦਾਰੀ ਨਹੀਂ।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EchoForge ਕਿਹੜੇ ਫ਼ੋਨਾਂ 'ਤੇ ਚੱਲਦੀ ਹੈ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 15.0 ਜਾਂ ਨਵੇਂ ਵਾਲਾ iPhone। Google Play ਰਾਹੀਂ Android ਫ਼ੋਨ।"
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">ਚੈੱਕ ਗਣਰਾਜ ਵਿੱਚ ❤️ ਨਾਲ ਬਣਾਇਆ – <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

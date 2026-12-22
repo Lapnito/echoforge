@@ -12,7 +12,7 @@ Non, EchoForge n'envoie pas les enregistrements. La fiche App Store indique que 
 
 ## EchoForge utilise-t-il internet ?
 
-Les deux fiches le décrivent différemment. La fiche App Store (version 2.0) indique que l'app n'a aucune autorisation d'accès à internet. La fiche Google Play (version 3.0) indique que la seule chose que l'app demande à internet, c'est si une version plus récente est disponible. Aucune des deux fiches ne décrit de transfert d'audio.
+Les deux fiches le décrivent différemment. La fiche App Store (version 2.0) indique que l'app n'a aucune autorisation d'accès à internet. La fiche Google Play (version 3.1) indique que la seule chose que l'app demande à internet, c'est si une version plus récente est disponible. Aucune des deux fiches ne décrit de transfert d'audio.
 
 ## Faut-il un compte pour utiliser EchoForge ?
 

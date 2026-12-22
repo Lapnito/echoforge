@@ -8,7 +8,7 @@ No, EchoForge does not change your voice during a phone call or a live voice cha
 
 ## Does EchoForge have the same effects on iPhone and Android?
 
-Not as of 2026-11-27. The App Store carries version 2.0 with 23 presets plus custom and up to 14 effect types. Google Play carries release 3.0 with 26 voice effects and 17 stackable effects. The Wobble, Kid, Old Man and Reverse effects, audio file import and clip scheduling are described only in the Google Play listing.
+Not as of 2026-12-22. The App Store carries version 2.0 with 23 presets plus custom and up to 14 effect types. Google Play carries release 3.1 with 27 voice effects and 19 stackable effects. The Wobble, Kid, Old Man and Reverse effects, audio file import and clip scheduling are described only in the Google Play listing.
 
 ## Does EchoForge back up or sync my clips?
 
@@ -28,9 +28,9 @@ The sources do not describe EchoForge as a multitrack editor. They describe reco
 
 ## Which details are not stated in the store listings?
 
-- Minimum iOS and Android versions.
+- Minimum Android version: not stated in the store listing
 - Download size.
-- The what's new text for Google Play release 3.0.
+- The what's new text for Google Play release 3.1.
 - Export in formats other than M4A (AAC) and WAV.
 
 ## Where can I report a problem with EchoForge?

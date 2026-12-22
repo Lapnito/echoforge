@@ -10,7 +10,7 @@ V App Store je EchoForge uvedena jako "EchoForge: Voice Changer" a na Google Pla
 
 ## Jaká je aktuální verze EchoForge?
 
-K 2026-11-27 má EchoForge v App Store verzi 2.0 a na Google Play vydání 3.0. Oba obchody uvádějí jiný počet předvoleb: v App Store 23 předvoleb plus vlastní, na Google Play 26 hlasových efektů. Viz [changelog.md](changelog.md).
+K 2026-12-22 má EchoForge v App Store verzi 2.0 a na Google Play vydání 3.1. Oba obchody uvádějí jiný počet předvoleb: v App Store 23 předvoleb plus vlastní, na Google Play 27 hlasových efektů. Viz [changelog.md](changelog.md).
 
 ## Kde najdu zbytek dokumentace k EchoForge?
 

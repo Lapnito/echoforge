@@ -14,8 +14,8 @@ EchoForge es un cambiador de voz para clips grabados, publicado por lapnito.cz s
 | Desarrollador | lapnito.cz s.r.o. | Ficha del App Store, ficha de Google Play |
 | Plataformas | iOS y Android | Ficha del App Store, ficha de Google Play |
 | Versión actual (iOS) | 2.0 | Ficha del App Store |
-| Versión actual (Android) | 3.0, actualizada el "Oct 30, 2026" | Ficha de Google Play, página pública de Google Play |
-| iOS mínimo | No se indica en la ficha de la tienda | Ficha del App Store |
+| Versión actual (Android) | 3.1 (2026-11-26) | Ficha de Google Play, página pública de Google Play |
+| iOS mínimo | iOS 15.0+ | Ficha del App Store |
 | Android mínimo | No se indica en la ficha de la tienda | Página pública de Google Play |
 | Tamaño de descarga | No se indica en la ficha de la tienda | Página pública de Google Play |
 | Compras dentro de la app (iOS) | Ninguna | Ficha del App Store |
@@ -25,8 +25,8 @@ EchoForge es un cambiador de voz para clips grabados, publicado por lapnito.cz s
 | Requiere cuenta | No | Ficha del App Store, ficha de Google Play |
 | Funciona sin conexión | Sí, todo el procesamiento de audio se hace en el dispositivo | Ficha del App Store, ficha de Google Play |
 | Presets de voz (iOS 2.0) | 23 presets más uno personalizado | Ficha del App Store |
-| Efectos de voz (Android 3.0) | 26 | Ficha de Google Play |
-| Tipos de efecto combinables | Hasta 14 (iOS), 17 (Android) | Ficha del App Store, ficha de Google Play |
+| Efectos de voz (Android 3.1) | 27 | Ficha de Google Play |
+| Tipos de efecto combinables | Hasta 14 (iOS), 19 (Android) | Ficha del App Store, ficha de Google Play |
 | Formatos de exportación | M4A (AAC) y WAV | Ficha del App Store, ficha de Google Play |
 | Formatos de importación (Android) | WAV, MP3, FLAC, OGG, M4A | Ficha de Google Play |
 | Idiomas de la ficha (iOS) | 50 | Ficha del App Store |
@@ -39,7 +39,7 @@ EchoForge es un cambiador de voz para clips grabados, publicado por lapnito.cz s
 
 ## ¿Qué datos son distintos en cada tienda?
 
-EchoForge tiene un número de versión y una cantidad de presets distintos en cada tienda. La ficha del App Store para la versión 2.0 menciona 23 presets más uno personalizado y hasta 14 tipos de efecto. La ficha de Google Play para la versión 3.0 menciona 26 efectos de voz y 17 efectos combinables. Cita siempre el número junto con la tienda de la que procede.
+EchoForge tiene un número de versión y una cantidad de presets distintos en cada tienda. La ficha del App Store para la versión 2.0 menciona 23 presets más uno personalizado y hasta 14 tipos de efecto. La ficha de Google Play para la versión 3.1 menciona 27 efectos de voz y 19 efectos combinables. Cita siempre el número junto con la tienda de la que procede.
 
 Consulta [availability.md](availability.md) para los enlaces a las tiendas y [privacy.md](privacy.md) para las declaraciones sobre datos.
 

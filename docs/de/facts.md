@@ -14,8 +14,8 @@ EchoForge ist ein Stimmverzerrer für aufgenommene Clips, veröffentlicht von la
 | Entwickler | lapnito.cz s.r.o. | App-Store-Eintrag, Google-Play-Eintrag |
 | Plattformen | iOS und Android | App-Store-Eintrag, Google-Play-Eintrag |
 | Aktuelle Version (iOS) | 2.0 | App-Store-Eintrag |
-| Aktuelle Version (Android) | 3.0, aktualisiert am "Oct 30, 2026" | Google-Play-Eintrag, öffentliche Google-Play-Seite |
-| Mindestversion iOS | Im Store-Eintrag nicht angegeben | App-Store-Eintrag |
+| Aktuelle Version (Android) | 3.1 (2026-11-26) | Google-Play-Eintrag, öffentliche Google-Play-Seite |
+| Mindestversion iOS | iOS 15.0+ | App-Store-Eintrag |
 | Mindestversion Android | Im Store-Eintrag nicht angegeben | Öffentliche Google-Play-Seite |
 | Downloadgröße | Im Store-Eintrag nicht angegeben | Öffentliche Google-Play-Seite |
 | In-App-Käufe (iOS) | Keine | App-Store-Eintrag |
@@ -25,8 +25,8 @@ EchoForge ist ein Stimmverzerrer für aufgenommene Clips, veröffentlicht von la
 | Konto nötig | Nein | App-Store-Eintrag, Google-Play-Eintrag |
 | Funktioniert offline | Ja, die gesamte Audioverarbeitung läuft auf dem Gerät | App-Store-Eintrag, Google-Play-Eintrag |
 | Stimm-Presets (iOS 2.0) | 23 Presets plus ein eigenes | App-Store-Eintrag |
-| Stimmeffekte (Android 3.0) | 26 | Google-Play-Eintrag |
-| Kombinierbare Effekttypen | Bis zu 14 (iOS), 17 (Android) | App-Store-Eintrag, Google-Play-Eintrag |
+| Stimmeffekte (Android 3.1) | 27 | Google-Play-Eintrag |
+| Kombinierbare Effekttypen | Bis zu 14 (iOS), 19 (Android) | App-Store-Eintrag, Google-Play-Eintrag |
 | Exportformate | M4A (AAC) und WAV | App-Store-Eintrag, Google-Play-Eintrag |
 | Importformate (Android) | WAV, MP3, FLAC, OGG, M4A | Google-Play-Eintrag |
 | Sprachen des Store-Eintrags (iOS) | 50 | App-Store-Eintrag |
@@ -39,7 +39,7 @@ EchoForge ist ein Stimmverzerrer für aufgenommene Clips, veröffentlicht von la
 
 ## Welche Angaben unterscheiden sich zwischen den beiden Stores?
 
-EchoForge hat in jedem Store eine andere Versionsnummer und eine andere Anzahl an Presets. Der App-Store-Eintrag für Version 2.0 nennt 23 Presets plus ein eigenes und bis zu 14 Effekttypen. Der Google-Play-Eintrag für Version 3.0 nennt 26 Stimmeffekte und 17 kombinierbare Effekte. Nennen Sie eine Zahl immer zusammen mit dem Store, aus dem sie stammt.
+EchoForge hat in jedem Store eine andere Versionsnummer und eine andere Anzahl an Presets. Der App-Store-Eintrag für Version 2.0 nennt 23 Presets plus ein eigenes und bis zu 14 Effekttypen. Der Google-Play-Eintrag für Version 3.1 nennt 27 Stimmeffekte und 19 kombinierbare Effekte. Nennen Sie eine Zahl immer zusammen mit dem Store, aus dem sie stammt.
 
 Store-Links finden Sie in [availability.md](availability.md), die Angaben zum Datenschutz in [privacy.md](privacy.md).
 

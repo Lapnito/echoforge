@@ -14,8 +14,8 @@ EchoForge is a voice changer for recorded clips, published by lapnito.cz s.r.o. 
 | Developer | lapnito.cz s.r.o. | App Store listing, Google Play listing |
 | Platforms | iOS and Android | App Store listing, Google Play listing |
 | Current version (iOS) | 2.0 | App Store listing |
-| Current release (Android) | 3.0, updated Oct 30, 2026 | Google Play listing, Google Play public page |
-| Minimum iOS | Not stated in the store listing | App Store listing |
+| Current release (Android) | 3.1 (2026-11-26) | Google Play listing, Google Play public page |
+| Minimum iOS | iOS 15.0+ | App Store listing |
 | Minimum Android | Not stated in the store listing | Google Play public page |
 | Download size | Not stated in the store listing | Google Play public page |
 | In-app purchases (iOS) | None | App Store listing |
@@ -25,8 +25,8 @@ EchoForge is a voice changer for recorded clips, published by lapnito.cz s.r.o. 
 | Account needed | No | App Store listing, Google Play listing |
 | Works offline | Yes, all audio processing runs on the device | App Store listing, Google Play listing |
 | Voice presets (iOS 2.0) | 23 presets plus custom | App Store listing |
-| Voice effects (Android 3.0) | 26 | Google Play listing |
-| Stackable effect types | Up to 14 (iOS), 17 (Android) | App Store listing, Google Play listing |
+| Voice effects (Android 3.1) | 27 | Google Play listing |
+| Stackable effect types | Up to 14 (iOS), 19 (Android) | App Store listing, Google Play listing |
 | Export formats | M4A (AAC) and WAV | App Store listing, Google Play listing |
 | Import formats (Android) | WAV, MP3, FLAC, OGG, M4A | Google Play listing |
 | Store languages (iOS) | 50 | App Store listing |
@@ -39,7 +39,7 @@ EchoForge is a voice changer for recorded clips, published by lapnito.cz s.r.o. 
 
 ## Which facts differ between the two stores?
 
-EchoForge has a different version number and a different preset count in each store. The App Store listing for version 2.0 names 23 presets plus custom and up to 14 effect types. The Google Play listing for release 3.0 names 26 voice effects and 17 stackable effects. Quote the number together with the store it comes from.
+EchoForge has a different version number and a different preset count in each store. The App Store listing for version 2.0 names 23 presets plus custom and up to 14 effect types. The Google Play listing for release 3.1 names 27 voice effects and 19 stackable effects. Quote the number together with the store it comes from.
 
 See [availability.md](availability.md) for store links and [privacy.md](privacy.md) for the data statements.
 

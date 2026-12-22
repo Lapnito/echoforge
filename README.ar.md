@@ -1,211 +1,223 @@
-<p align="center">
-  <img src="assets/icon.png" alt="EchoForge: Voice Changer" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="EchoForge: مغير الصوت" width="120" height="120" /></p>
 
-<div dir="rtl">
+# EchoForge: مغير الصوت
 
-<h1 align="center">EchoForge — مغيّر الصوت</h1>
+<details>
+<summary>🌐 العربية · 45</summary>
 
-<p align="center">
-  <b>مغيّر صوت يعمل بالكامل دون إنترنت. 24 تأثيرًا، سلاسل تأثيرات قابلة للتخصيص، ومشاركة مباشرة إلى WhatsApp وTelegram وDiscord. بدون إعلانات، بدون إنترنت، بدون تتبع. iOS وAndroid.</b>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · **العربية** · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer">
-    <img src="https://img.shields.io/badge/Google%20Play-تنزيل-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="احصل عليه من Google Play" />
-  </a>
-  <a href="https://apps.apple.com/us/app/id6761810177">
-    <img src="https://img.shields.io/badge/App%20Store-تنزيل-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="نزّله من App Store" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/المنصة-Android%20%7C%20iOS-blue" />
-  <img src="https://img.shields.io/badge/السعر-مجاني-success" />
-  <img src="https://img.shields.io/badge/الترخيص-ملكية-lightgrey" />
-  <img src="https://img.shields.io/badge/الخصوصية-100%25%20دون%20اتصال-brightgreen" />
-  <img src="https://img.shields.io/badge/الحساسات-الميكروفون-orange" />
-  <img src="https://img.shields.io/badge/المطور-Lapnito-blueviolet" />
-</p>
-
-<p align="center">
-  <b>اللغات:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
+</details>
 
 ## ما هو EchoForge؟
 
-**EchoForge** مغيّر صوت يعمل بالكامل دون اتصال لـ Android وiPhone. سجّل صوتك، وطبّق أحد 24 تأثيرًا مضبوطًا بعناية (أو ابنِ سلسلة خاصة بك)، وشارك النتيجة مباشرة في تطبيقات المراسلة. كل شيء — التسجيل، المعالجة، تشفير الملف الصوتي — يحدث على الجهاز. لا إعلانات، لا حساب، لا إذن إنترنت، لا تتبع.
+EchoForge تطبيق مجاني على iPhone وAndroid من المطوّر التشيكي lapnito.cz s.r.o. يعمل دون اتصال بالإنترنت ولا يحتاج إلى حساب. لا توجد مشتريات داخل التطبيق. لا يعرض التطبيق إعلانات. تبقى بياناتك على هاتفك. صوت روبوت وسنجاب وشيطان. تسريع الصوت وإزالة الضوضاء. تغيير الصوت بدون إنترنت.
 
-ما يميّزه: **سلاسل تأثيرات قابلة للتكديس**. يمكنك تجميع pitch وreverb وecho وdistortion وbitcrush والمزيد عبر السحب والإفلات وحفظها كصوتك المخصص. معظم التطبيقات تخفي هذا المستوى خلف اشتراك. EchoForge يبقيه مجانيًا.
+[**App Store**](https://apps.apple.com/app/echoforge-voice-changer/id6761810177) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer)
 
-## أهم الميزات
+## ماذا يستطيع EchoForge أن يفعل؟
 
-### 24 إعدادًا مسبقًا
-- **هيليوم**، **سنجاب**، **روبوت**، **شيطان**، **شبح**، **وحش**، **فضائي**
-- **صوت عميق**، **عملاق**، **كهف**، **استاد**، **صدى**
-- **Lo-Fi**، **فينيل**، **همس**
-- **حمام**، **Bass Boost**، **Flanger**، **مكبّر**، **هاتف**، **آركيد**، **DJ**
-- خانات **Custom** لإبداعاتك
+EchoForge هو مغير الصوت المضحك مع مؤثرات صوتية ويعمل 100% بدون إنترنت. سجّل صوتك أو استورد ملفًا صوتيًا، اضغط على أحد 27 مؤثرًا صوتيًا وشارك النتيجة كرسالة صوتية أو في فيديو أو في أي مكان. جديد الإصدار 3.1: وضع المحاضرة – تسريع الصوت دون أن يصبح صوت سنجاب، وإزالة الضوضاء من الصوت، وموازنة مستوى الصوت. بلا إعلانات، بلا حساب، بلا اشتراك.
 
-### سلاسل تأثيرات مخصصة
-- **كدّس** pitch، reverb، echo، distortion، bitcrush، EQ
-- **رتّب** بالسحب والإفلات
-- **اضبط** كل معلمة بدقة
-- **تراجع / تكرار**
-- **احفظ** السلسلة كإعداد شخصي
+### لماذا ECHOFORGE
 
-### المشاركة
-- **WhatsApp**، **Telegram**، **Discord**، **Messenger**، **البريد**، **الملفات**
+كثير من برامج تغيير الصوت تحتاج إلى الإنترنت أو تعرض إعلانات أو تقفل أفضل المؤثرات. EchoForge يعالج كل شيء على هاتفك: تسجيلاتك لا تغادر جهازك ولا شيء مقفل. برنامج تغيير الصوت (voice changer) البسيط والخاص.
 
-EchoForge يصدّر ملفات صوت حقيقية بصيغة وبيانات وصفية صحيحة.
+### 27 مؤثرًا صوتيًا بلمسة واحدة
+
+- روبوت – صوت روبوت كلاسيكي للفيديوهات والمقالب
+- سنجاب وهيليوم – صوت حاد ومضحك
+- شيطان وشبح ووحش – أصوات مخيفة للرعب والهالوين
+- صوت عميق وعملاق – صوت غليظ وقوي
+- فضائي وأركيد وDJ وترنّح – غريبة وممتعة
+- طفل وعجوز – شخصيات للقصص والدبلجة
+- همس ومعكوس – همس حقيقي وصوتك بالمقلوب
+- كهف وملعب وحمّام وصدى – صدى وتردد
+- مكبّر صوت وهاتف وLo‑Fi وأسطوانة – صوت راديو وهاتف وقديم
+- جهير قوي وفلانجر – مؤثرات استوديو
+- محاضرة – محاضرة أوضح وأسرع بلمسة واحدة
+
+كل مؤثر مسموع بوضوح، والمعاينة تبدو تمامًا مثل الملف المحفوظ.
+
+### وضع المحاضرة: تسريع الصوت وإزالة الضوضاء
+
+- السرعة 1.25× أو 1.5× أو 1.75× أو 2× دون تغيير طبقة الصوت
+- إزالة الضوضاء – الطنين والمروحة وضوضاء القاعة حتى تحت الكلام
+- موازنة مستوى الصوت – المتحدث الهادئ والعالي بنفس المستوى، والصمت يبقى صمتًا
+- تسجيلات بأي طول – ساعة كاملة تُعالَج على أجزاء في الهاتف
+- الحفظ كفصول من 5 أو 10 أو 15 أو 20 دقيقة، كل قطع في فترة صمت
+- قائمة تشغيل للفصول: إيقاف، −10 ث، +30 ث، السابق، التالي، والمتابعة من حيث توقفت
+
+تسجيل المحاضرات وإزالة الضوضاء والاستماع بسرعة – بدون سحابة.
+
+### مؤثراتك الخاصة ومسجل الصوت
+
+اجمع 19 مؤثرًا: طبقة الصوت، الفورمانت، روبوت، صدى، تردد، كورس، فيبراتو، فلانجر، تشويه، جهير قوي، lo‑fi، همس، معكوس، تقليل الضوضاء، إزالة الضوضاء، موازنة مستوى الصوت، بوابة الضوضاء ومعادل من 5 نطاقات. غيّر الترتيب واضبط كل شريط، تراجع وأعد. مسجل صوت مع مؤثرات: سجّل في التطبيق أو استورد WAV وMP3 وM4A وOGG وFLAC وOPUS وAMR و3GP وMP4. مكتبة ووسوم وتسلسلات وقوائم تشغيل. شغّل مقطعًا بعد دقيقة حتى ساعتين أو في وقت محدد، حتى والشاشة مطفأة.
+
+### شارك في أي مكان
+
+صدّر بصيغة M4A (AAC) أو WAV وشارك عبر WhatsApp وTelegram وSnapchat وInstagram وTikTok. الملف يحتوي دائمًا على الصوت المعدّل.
 
 ### الخصوصية
-- **100% دون اتصال**
-- **بدون إعلانات**
-- **بدون تتبع**
-- **بدون حساب**
-- **الصوت يبقى على الجهاز**
 
-## حالات الاستخدام
+بلا حساب ولا إعلانات ولا تحليلات ولا متتبعات. الشيء الوحيد الذي يسأل عنه التطبيق الإنترنت هو وجود إصدار أحدث. أكثر من 50 لغة، وضع فاتح وداكن، أزرار كبيرة وقارئ شاشة.
 
-| الحالة | ماذا يفعل EchoForge |
-|--------|----------------------|
-| رسالة WhatsApp مرحة | سجّل → سنجاب → شارك |
-| رسالة هالوين | سجّل → شيطان + كهف → شارك |
-| ملاحظة Discord | سجّل → روبوت + Bitcrush → Discord |
-| مقطع ASMR | سجّل → همس → احفظ |
-| مزحة Telegram | سجّل → هيليوم → ملاحظة صوتية |
-| اختبار كتاب صوتي | سجّل → صوت عميق → احفظ |
-| تعليق صوتي TikTok | سجّل → سلسلة مخصصة → احفظ |
-| مقدمة بودكاست | سجّل → مكبّر / DJ → احفظ |
-| مشهد "عبر الهاتف" | سجّل → هاتف → شارك |
-| صوت شخصية | سجّل → وحش + Distortion → احفظ |
+حمّل EchoForge، مغير الصوت المضحك بدون إنترنت، وحوّل صوتك إلى روبوت أو سنجاب أو شيطان بلمسة.
 
-## كيف يعمل
+## متى تختار EchoForge ومتى تختار تطبيقًا آخر؟
 
-**أين تتم المعالجة؟**
-بالكامل على الجهاز.
+**اختر EchoForge إذا أردت أداة مجانية تعمل دون اتصال ودون تسجيل.**
 
-**هل تُرفع تسجيلاتي؟**
-أبدًا.
+اختر تطبيقًا آخر إذا:
 
-**هل التأثيرات قابلة للتكديس فعلًا؟**
-نعم.
+- أردت تغيير صوتك مباشرةً أثناء مكالمة
+- كنت تحتاج إلى مزامنة البيانات بين عدة أجهزة
 
-**لماذا تعمل المشاركة بشكل موثوق؟**
-لأن EchoForge يصدّر ملفات صوت حقيقية بصيغة وعينة ومعلومات وصفية صحيحة.
+## كيف يختلف EchoForge عن الخدمات عبر الإنترنت؟
 
-## التنزيل
+| | EchoForge | خدمة إنترنت معتادة |
+|---|---|---|
+| الاتصال بالإنترنت | غير مطلوب | مطلوب عادةً |
+| الحساب | غير مطلوب | مطلوب عادةً |
+| مكان حفظ البيانات | على هاتفك | على خوادم المزوّد |
+| السعر | مجاني | غالبًا اشتراك |
+| المزامنة بين الأجهزة | لا | عادةً نعم |
 
-| المنصة | المتجر | المعرف |
-|--------|--------|--------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer) | `com.tomas.echoforge_voice_changer` |
-| iOS | [App Store](https://apps.apple.com/us/app/id6761810177) | `id6761810177` |
-
-**الدعم:** [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues)
+يصف العمود الثاني طريقة العمل المعتادة لهذه الخدمات، وليس منتجًا بعينه.
 
 ## الأسئلة الشائعة
 
-**هل هو مجاني فعلًا؟**
-نعم.
+### هل EchoForge مجاني؟
 
-**هل أحتاج حسابًا؟**
-لا.
+نعم. التنزيل مجاني، دون مشتريات داخل التطبيق ودون اشتراك.
 
-**هل يستخدم الإنترنت؟**
-لا.
+### هل يعمل EchoForge دون اتصال؟
 
-**هل يجمع البيانات؟**
-لا.
+نعم. تعمل الوظائف الأساسية دون اتصال بالإنترنت.
 
-**لماذا يحتاج إلى الميكروفون؟**
-لتسجيل الصوت.
+### هل يعرض EchoForge إعلانات؟
 
-**لماذا يحتاج إلى الملفات/الوسائط؟**
-لحفظ الملف الصوتي ومشاركته.
+لا، لا يعرض التطبيق إعلانات.
 
-**ما الصيغ التي يصدّرها؟**
-صيغ قياسية متوافقة مع WhatsApp وTelegram وDiscord وغيرها.
+### ماذا يحدث لبياناتي؟
 
-**أقصى مدة تسجيل؟**
-لا يوجد حد ثابت.
+تبقى بياناتك على هاتفك. يعمل دون اتصال بالإنترنت ولا يحتاج إلى حساب. لا توجد مشتريات داخل التطبيق.
 
-**تغيير الصوت لحظيًا أثناء المكالمة؟**
-لا. EchoForge يعالج المقاطع المسجلة.
+### على أي هواتف يعمل EchoForge؟
 
-**ما الأجهزة المدعومة؟**
-Android بميكروفون، iPhone / iPad بنظام iOS 13.0 أو أحدث.
+iPhone بنظام iOS 15.0 أو أحدث. هواتف Android عبر Google Play.
 
-**كيف أبلغ عن خطأ؟**
-issue على [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues) أو tom@lapnito.cz.
+## حقائق عن EchoForge
 
-## التقنية
+| | |
+|---|---|
+| الاسم في App Store | EchoForge: مغير الصوت |
+| الإصدار في App Store | 2.0 (2026-08-19) |
+| iPhone | iOS 15.0+ |
+| الاسم في Google Play | EchoForge: مغير الصوت المضحك |
+| Android | `com.tomas.echoforge_voice_changer` |
+| السعر | مجاني |
+| المطوّر | lapnito.cz s.r.o. |
+| تاريخ التحقق من الحقائق | 2026-12-22 |
 
-- **الإطار:** Flutter (Android وiOS)
-- **الحساسات:** الميكروفون
-- **المعالجة:** DSP على الجهاز (دون السحابة)
-- **الشبكة:** غير مطلوبة
-- **الحد الأدنى لأندرويد:** Android 6.0 (API 23) أو أحدث
-- **الحد الأدنى لـ iOS:** iOS 13.0
-- **لغات هذا README:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
+[EchoForge: Voice Changer](docs/ar/index.md)
 
-## عن المطور
+## المصادر وقراءة إضافية
 
-EchoForge من تطوير **lapnito.cz s.r.o.** (Lapnito Development Studio) — استوديو تشيكي ينشر أدوات صغيرة مركّزة وخالية من الإعلانات.
+- [Pitch shifting (Wikipedia)](https://en.wikipedia.org/wiki/Pitch_shifting)
 
-- **الدعم:** [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues)
-- **البريد:** tom@lapnito.cz
-- **مزيد من التطبيقات في Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **مزيد من التطبيقات في App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+## التنزيل
 
-## بيانات Schema.org الوصفية (لمحركات البحث بالذكاء الاصطناعي)
+- [**App Store**](https://apps.apple.com/app/echoforge-voice-changer/id6761810177)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer)
+
+[توجد تفاصيل تقنية إضافية في ملف README بالإنجليزية.](README.md)
+
+## التواصل
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+صُنع بـ ❤️ في التشيك من lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "EchoForge — Voice Changer",
-  "inLanguage": "ar",
-  "description": "EchoForge هو مُغيّر صوت مجاني يعمل دون اتصال بالإنترنت على أندرويد وآيفون. سجّل الصوت أو استورده وحوّله بواسطة 24 مؤثرًا جاهزًا: الهيليوم، السنجاب، الروبوت، الشيطان، الشبح، الوحش، الفضائي، الصوت العميق، الكهف، مكبّر الصوت، الهاتف وغيرها. يمكنك بناء سلاسل مؤثرات خاصة بك من كتل طبقة الصوت والصدى والتشويه والمعادل، وإعادة ترتيبها بالسحب والإفلات وحفظها كإعداد مسبق شخصي. تُصدَّر المقاطع كملفات صوتية حقيقية وتُشارك مباشرة إلى واتساب أو تيليجرام أو ديسكورد. تتم كل المعالجة على الجهاز: بلا إعلانات ولا حساب ولا تتبّع.",
-  "operatingSystem": "Android 6.0+, iOS 15.0+",
-  "applicationCategory": "MultimediaApplication",
-  "applicationSubCategory": "Voice Changer & Audio Effects",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer",
-  "featureList": [
-    "24 tuned voice presets including Helium, Chipmunk, Robot, Demon, Ghost, Monster and Alien",
-    "Deep Voice, Giant, Cave, Stadium and Echo pitch and space effects",
-    "Lo-Fi, Vinyl, Whisper, Bathroom, Bass Boost, Flanger, Megaphone, Telephone, Arcade and DJ effects",
-    "Stackable custom effect chains built from pitch, reverb, echo, distortion, bitcrush and EQ blocks",
-    "Drag-and-drop reordering of every effect in the chain",
-    "Precise sliders for fine-tuning each effect parameter",
-    "Undo and redo for every edit",
-    "Save your own effect chain as a personal custom preset",
-    "Direct sharing to WhatsApp, Telegram, Discord and Facebook Messenger",
-    "Exports real audio files with correct format and metadata",
-    "Save recordings to Files or attach them to email",
-    "All audio DSP runs on-device with no internet connection required",
-    "No ads, no in-app purchases, no subscriptions",
-    "No account, no analytics, no tracking, no third-party SDKs"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "EchoForge: مغير الصوت",
+      "alternateName": [
+        "EchoForge",
+        "EchoForge: مغير الصوت المضحك"
+      ],
+      "description": "EchoForge تطبيق مجاني على iPhone وAndroid من المطوّر التشيكي lapnito.cz s.r.o.",
+      "inLanguage": "ar",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/echoforge-voice-changer/id6761810177"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ar",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "هل EchoForge مجاني؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. التنزيل مجاني، دون مشتريات داخل التطبيق ودون اشتراك."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يعمل EchoForge دون اتصال؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. تعمل الوظائف الأساسية دون اتصال بالإنترنت."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يعرض EchoForge إعلانات؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا، لا يعرض التطبيق إعلانات."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ماذا يحدث لبياناتي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تبقى بياناتك على هاتفك. يعمل دون اتصال بالإنترنت ولا يحتاج إلى حساب. لا توجد مشتريات داخل التطبيق."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "على أي هواتف يعمل EchoForge؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone بنظام iOS 15.0 أو أحدث. هواتف Android عبر Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">صُنع بـ ❤️ في جمهورية التشيك بواسطة <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
-
-</div>
+</details>

@@ -10,7 +10,7 @@ EchoForge: Voice Changer تطبيق يسجّل مقطعًا صوتيًا أو ي
 
 ## ما هو الإصدار الحالي من EchoForge؟
 
-حتى 2026-11-27، يحمل EchoForge الإصدار 2.0 على App Store والإصدار 3.0 على Google Play. يذكر المتجران عددين مختلفين من الإعدادات المسبقة: 23 إعدادًا مسبقًا إضافة إلى خانة مخصصة على App Store، و26 مؤثرًا صوتيًا على Google Play. راجع [changelog.md](changelog.md).
+حتى 2026-12-22، يحمل EchoForge الإصدار 2.0 على App Store والإصدار 3.1 على Google Play. يذكر المتجران عددين مختلفين من الإعدادات المسبقة: 23 إعدادًا مسبقًا إضافة إلى خانة مخصصة على App Store، و27 مؤثرًا صوتيًا على Google Play. راجع [changelog.md](changelog.md).
 
 ## أين أجد بقية وثائق EchoForge؟
 

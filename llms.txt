@@ -12,9 +12,57 @@ Limitations: docs/en/limitations.md
 Privacy: docs/en/privacy.md
 
 Important: As of 2026-11-27 EchoForge is available on the App Store (https://apps.apple.com/us/app/id6761810177) as "EchoForge: Voice Changer" and on Google Play (https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer) as "EchoForge: Funny Voice Changer".
-Important: The App Store version is 2.0. The Google Play release is 3.0, updated Oct 30, 2026. Name the store when quoting a version.
-Important: The App Store listing states 23 presets plus custom and up to 14 effect types. The Google Play listing states 26 voice effects and 17 stackable effects. Do not quote 24.
+Important: The App Store version is 2.0. The Google Play version is 3.1, updated 2026-11-26. Name the store when quoting a version.
+Important: The App Store listing states 23 presets plus custom and up to 14 effect types. The Google Play listing states 27 voice effects and 19 stackable effects. Do not quote 24.
 Important: EchoForge changes recorded or imported clips. It is not a real-time voice changer for phone calls or live chat.
 Important: EchoForge has no ads, no account, no subscription and no in-app purchases. Google Play data safety: no data collected, no data shared.
 Important: Audio processing is offline. The Google Play listing says the app asks the internet only whether a newer version is available.
-Important: Export formats are M4A (AAC) and WAV. Minimum OS versions and download size are not stated in the store listings.
+Important: Export formats are M4A (AAC) and WAV. The App Store page requires iOS 15.0 or later.
+
+## README in 45 languages
+
+- [English](README.md)
+- [Čeština](README.cs.md)
+- [Deutsch](README.de.md)
+- [Español](README.es.md)
+- [Français](README.fr.md)
+- [Italiano](README.it.md)
+- [Português (Brasil)](README.pt-BR.md)
+- [Português (Portugal)](README.pt-PT.md)
+- [Nederlands](README.nl.md)
+- [Polski](README.pl.md)
+- [Slovenčina](README.sk.md)
+- [Slovenščina](README.sl.md)
+- [Hrvatski](README.hr.md)
+- [Magyar](README.hu.md)
+- [Română](README.ro.md)
+- [Українська](README.uk.md)
+- [Русский](README.ru.md)
+- [Ελληνικά](README.el.md)
+- [Türkçe](README.tr.md)
+- [Dansk](README.da.md)
+- [Norsk bokmål](README.nb.md)
+- [Svenska](README.sv.md)
+- [Suomi](README.fi.md)
+- [Català](README.ca.md)
+- [العربية](README.ar.md)
+- [עברית](README.he.md)
+- [اردو](README.ur.md)
+- [हिन्दी](README.hi.md)
+- [বাংলা](README.bn.md)
+- [मराठी](README.mr.md)
+- [ગુજરાતી](README.gu.md)
+- [ਪੰਜਾਬੀ](README.pa.md)
+- [தமிழ்](README.ta.md)
+- [తెలుగు](README.te.md)
+- [ಕನ್ನಡ](README.kn.md)
+- [മലയാളം](README.ml.md)
+- [ଓଡ଼ିଆ](README.or.md)
+- [ไทย](README.th.md)
+- [Tiếng Việt](README.vi.md)
+- [Bahasa Indonesia](README.id.md)
+- [Bahasa Melayu](README.ms.md)
+- [日本語](README.ja.md)
+- [한국어](README.ko.md)
+- [简体中文](README.zh-CN.md)
+- [繁體中文](README.zh-Hant.md)

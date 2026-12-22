@@ -1,207 +1,259 @@
-<p align="center">
-  <img src="assets/icon.png" alt="EchoForge: Voice Changer" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="EchoForge: ボイスチェンジャー" width="120" height="120" /></p>
 
-<h1 align="center">EchoForge — ボイスチェンジャー</h1>
+# EchoForge: ボイスチェンジャー
 
-<p align="center">
-  <b>100% オフラインのボイスチェンジャー。24 種のエフェクト、カスタム可能なエフェクトチェーン、WhatsApp / Telegram / Discord への直接共有。広告なし、インターネットなし、トラッキングなし。iOS と Android。</b>
-</p>
+<details>
+<summary>🌐 日本語 · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer">
-    <img src="https://img.shields.io/badge/Google%20Play-ダウンロード-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play で手に入れよう" />
-  </a>
-  <a href="https://apps.apple.com/us/app/id6761810177">
-    <img src="https://img.shields.io/badge/App%20Store-ダウンロード-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store でダウンロード" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · **日本語** · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/プラットフォーム-Android%20%7C%20iOS-blue" />
-  <img src="https://img.shields.io/badge/価格-無料-success" />
-  <img src="https://img.shields.io/badge/ライセンス-プロプライエタリ-lightgrey" />
-  <img src="https://img.shields.io/badge/プライバシー-100%25%20オフライン-brightgreen" />
-  <img src="https://img.shields.io/badge/センサー-マイク-orange" />
-  <img src="https://img.shields.io/badge/開発者-Lapnito-blueviolet" />
-</p>
-
-<p align="center">
-  <b>言語：</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
+</details>
 
 ## EchoForge とは？
 
-**EchoForge** は Android と iPhone のための完全オフライン動作のボイスチェンジャー。声を録音し、24 種類のチューニング済みエフェクトのいずれか（または自作のエフェクトチェーン）を適用し、メッセンジャーへ直接共有できます。録音、処理、音声ファイルのエンコードまですべて端末内で完結。広告なし、アカウント不要、インターネット権限なし、トラッキングなし。
+EchoForge は、チェコの開発元 lapnito.cz s.r.o. による iPhone と Android 向けの無料アプリです。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。広告は表示されません。データはお使いのスマートフォンに残ります。面白い声・ロボット声・シマリス声のボイスエフェクト。講義録音を倍速・ノイズ除去。オフライン。
 
-特長は、**重ねられるエフェクトチェーン**。ピッチ、リバーブ、エコー、ディストーション、ビットクラッシュなどをドラッグ＆ドロップで組み合わせ、自分の声として保存できます。多くのアプリはこの機能をサブスクの裏に隠しますが、EchoForge は無料のままです。
+[**App Store**](https://apps.apple.com/app/echoforge-voice-changer/id6761810177) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer)
 
-## 主な機能
+## EchoForge でできることは？
 
-### 24 のボイスプリセット
-- **ヘリウム**、**チップマンク**、**ロボット**、**デーモン**、**ゴースト**、**モンスター**、**エイリアン**
-- **ディープボイス**、**ジャイアント**、**洞窟**、**スタジアム**、**エコー**
-- **Lo-Fi**、**ヴァイナル**、**ささやき**
-- **バスルーム**、**Bass Boost**、**Flanger**、**メガホン**、**電話**、**アーケード**、**DJ**
-- 独自プリセットの **Custom** スロット
+EchoForge（エコーフォージ）は、100%オフラインで使える面白いボイスチェンジャーです。声を録音するか音声ファイルを読み込み、27種類のボイスエフェクトから一つタップするだけ。ボイスメッセージや動画、好きな場所でシェアできます。バージョン3.1の新機能は講義モード：講義の録音を倍速にしても声が高くならず、ノイズ除去と音量の均一化もできます。広告なし、アカウント不要、サブスクなし。
 
-### カスタムチェーン
-- **重ねる** — ピッチ、リバーブ、エコー、ディストーション、ビットクラッシュ、EQ
-- ドラッグで**並び替え**
-- スライダーで**微調整**
-- **アンドゥ／リドゥ**
-- **保存** して自分のプリセットへ
+### ECHOFORGEが選ばれる理由
 
-### 共有
-- **WhatsApp**、**Telegram**、**Discord**、**Messenger**、**メール**、**ファイル**
+多くの声を変えるアプリはネット接続が必要だったり、広告が出たり、良いエフェクトが有料だったりします。EchoForgeはすべてスマホ内で処理。録音が端末の外に出ることはなく、ロックされた機能もありません。
 
-EchoForge は実際の音声ファイルを正しいフォーマットとメタデータで書き出します — 空の添付や壊れた共有はありません。
+### 27種類のボイスエフェクトをワンタップで
+
+- ロボット – 動画やいたずらに定番のロボット声
+- シマリスとヘリウム – 高くて面白い声
+- 悪魔、おばけ、モンスター – ホラーやハロウィンに怖い声
+- 低い声とジャイアント – 低く迫力のある声
+- 宇宙人、レトロゲーム、DJ、ゆらゆら – 不思議で楽しい声
+- 子どもとおじいさん – 物語やアフレコのキャラクターに
+- ささやきと逆再生 – 本物のささやき声と逆再生
+- 洞窟、スタジアム、お風呂、エコー – 残響とエコー
+- メガホン、電話、Lo‑Fi、レコード – ラジオ・電話・レトロな音
+- 低音ブーストとフランジャー – スタジオの音声エフェクト
+- 講義 – ワンタップで聞き取りやすく速い講義に
+
+どのエフェクトもはっきり聞こえるよう調整済み。プレビューは保存したファイルとまったく同じ音です。
+
+### 講義モード：講義 録音を倍速＆ノイズ除去
+
+長い講義、講演、会議を録音しましたか？講義モードで聞きやすくなります：
+
+- 再生速度を1.25×、1.5×、1.75×、2×に変更しても声の高さはそのまま
+- ノイズ除去 – ハム音、換気扇、会場の雑音を話し声の下からも除去
+- 音量の均一化 – 小さい声と大きい声が同じくらいの音量に。無音は無音のまま
+- どんな長さの録音も – 1時間でもスマホで分割して処理
+- 5・10・15・20分のチャプターとして保存。区切りは必ず無音部分で
+- チャプターをプレイリストで再生：一時停止、−10秒、+30秒、前へ、次へ、続きから再生
+
+### 自分だけのボイスエフェクト
+
+19種類のエフェクトを組み合わせ：ピッチ、フォルマント、ロボット、エコー、リバーブ、コーラス、ビブラート、フランジャー、ディストーション、低音ブースト、Lo‑Fi、ささやき、逆再生、ノイズリダクション、ノイズ除去、音量の均一化、ノイズゲート、5バンドイコライザー。順番の入れ替え、スライダーの微調整、元に戻す／やり直しも可能です。
+
+### エフェクト付きボイスチェンジャー 録音
+
+アプリで録音するか、WAV、MP3、M4A、OGG、FLAC、OPUS、AMR、3GP、MP4を読み込み。元の録音は常に残ります。
+
+### ライブラリ、シーケンス、プレイリスト
+
+検索、お気に入り、タグ付け、複数クリップをつなげたシーケンス。いたずら音声、複数キャラの物語、チャプター分けした講義に。
+
+### 予約再生
+
+1分〜2時間後、または指定時刻にクリップを再生。画面がオフでも再生されます。
+
+### どこにでもシェア
+
+M4A（AAC）またはWAVで書き出し、LINE、WhatsApp、Telegram、Discord、Instagram、TikTokへ。ファイルには必ず加工後の声が入ります。
 
 ### プライバシー
-- **100% オフライン**
-- **広告なし**
-- **トラッキングなし**
-- **アカウントなし**
-- **音声は端末内に**
 
-## 利用シーン
+アカウント、広告、解析、トラッカーなし。アプリがインターネットに問い合わせるのは新しいバージョンの有無だけです。
 
-| 場面 | アプリの動作 |
-|------|--------------|
-| WhatsApp の面白ボイス | 録音 → チップマンク → 共有 |
-| ハロウィンメッセージ | 録音 → デーモン + 洞窟 → 共有 |
-| Discord メモ | 録音 → ロボット + Bitcrush → Discord |
-| ASMR クリップ | 録音 → ささやき → 保存 |
-| Telegram のいたずら | 録音 → ヘリウム → ボイスメッセージ |
-| オーディオブック試し | 録音 → ディープボイス → 保存 |
-| TikTok ナレーション | 録音 → 自作チェーン → 保存 |
-| ポッドキャスト OP | 録音 → メガホン / DJ → 保存 |
-| 「電話越し」演出 | 録音 → 電話 → 共有 |
-| キャラボイス | 録音 → モンスター + Distortion → 保存 |
+### すべての人に
 
-## 仕組み
+50以上の言語、ライト／ダークモード、大きな操作ボタン、スクリーンリーダー対応。
 
-**処理はどこで？**
-すべて端末内。インターネットは一切不要です。
+面白いボイスチェンジャー「EchoForge」で、あなたの声をロボット、シマリス、悪魔に変えてみましょう。
 
-**録音はアップロードされる？**
-されません。
+## EchoForge を選ぶべきときと、別のアプリを選ぶべきときは？
 
-**本当にチェーン化できる？**
-できます。
+**オフラインで使え、登録不要の無料ツールをお探しなら EchoForge をお選びください。**
 
-**共有がしっかり動く理由は？**
-EchoForge が、形式・サンプリングレート・メタデータの正しい本物の音声ファイルを書き出すからです。
+次の場合は別のアプリをお選びください：
 
-## ダウンロード
+- 通話中にリアルタイムで声を変えたい場合
+- 複数のデバイス間でデータを同期したい場合
 
-| プラットフォーム | ストア | 識別子 |
-|------------------|--------|--------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer) | `com.tomas.echoforge_voice_changer` |
-| iOS | [App Store](https://apps.apple.com/us/app/id6761810177) | `id6761810177` |
+## EchoForge はオンラインサービスとどう違いますか？
 
-**サポート：** [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues)
+| | EchoForge | 一般的なオンラインサービス |
+|---|---|---|
+| インターネット接続 | 不要 | 通常は必要 |
+| アカウント | 不要 | 通常は必要 |
+| データの保存場所 | お使いのスマートフォン | 提供元のサーバー |
+| 価格 | 無料 | 多くは定期購読 |
+| デバイス間の同期 | なし | 通常はあり |
+
+右の列は、こうしたサービスの一般的な仕組みを示すもので、特定の製品を指すものではありません。
 
 ## よくある質問
 
-**本当に無料？**
-はい。
+### EchoForge は無料ですか？
 
-**アカウントは必要？**
-不要です。
+はい。ダウンロードは無料で、アプリ内課金も定期購読もありません。
 
-**ネットを使う？**
-使いません。
+### EchoForge はオフラインで使えますか？
 
-**データを集める？**
-集めません。
+はい。主な機能はインターネット接続なしで動作します。
 
-**マイクの権限はなぜ？**
+### EchoForge に広告は表示されますか？
+
+いいえ、広告は表示されません。
+
+### データはどのように扱われますか？
+
+データはお使いのスマートフォンに残ります。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。
+
+### EchoForge はどのスマートフォンで使えますか？
+
+iOS 15.0 以降の iPhone。Google Play から入手できる Android スマートフォン。
+
+### マイクの権限はなぜ？
+
 声を録音するためです。
 
-**ファイル／メディアの権限はなぜ？**
+### ファイル／メディアの権限はなぜ？
+
 書き出した音声ファイルの保存・共有のためです。
 
-**どんな形式で書き出す？**
-WhatsApp / Telegram / Discord 等で再生可能な標準形式です。
+### 最長録音時間は？
 
-**最長録音時間は？**
 固定の上限なし。
 
-**通話中のリアルタイムは？**
+### 通話中のリアルタイムは？
+
 できません。EchoForge は録音済みクリップを変換します。
 
-**対応端末は？**
-マイク付きの Android、iOS 13.0 以降の iPhone / iPad。
+### バグ報告は？
 
-**バグ報告は？**
 [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues) または tom@lapnito.cz。
 
-## 技術スタック
+## EchoForge の基本情報
 
-- **フレームワーク：** Flutter（Android / iOS）
-- **センサー：** マイク
-- **処理：** 端末上の DSP（クラウド呼び出しなし）
-- **ネットワーク：** 不要
-- **最低 Android：** Android 6.0（API 23）
-- **最低 iOS：** iOS 13.0
-- **本 README の対応言語：** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
+| | |
+|---|---|
+| App Store での名称 | EchoForge: ボイスチェンジャー |
+| App Store のバージョン | 2.0 (2026-08-19) |
+| iPhone | iOS 15.0+ |
+| Google Play での名称 | EchoForge: 面白いボイスチェンジャー |
+| Android | `com.tomas.echoforge_voice_changer` |
+| 価格 | 無料 |
+| 開発元 | lapnito.cz s.r.o. |
+| 情報の確認日 | 2026-12-22 |
 
-## 開発者について
+[EchoForge: Voice Changer](docs/ja/index.md)
 
-EchoForge は **lapnito.cz s.r.o.**（Lapnito Development Studio）が開発しています。小さく目的の明確な、広告のないユーティリティをリリースしているチェコのスタジオです。
+## 出典と参考資料
 
-- **サポート：** [github.com/Lapnito/echoforge/issues](https://github.com/Lapnito/echoforge/issues)
-- **メール：** tom@lapnito.cz
-- **Google Play の他のアプリ：** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **App Store の他のアプリ：** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+- [Pitch shifting (Wikipedia)](https://en.wikipedia.org/wiki/Pitch_shifting)
 
-## Schema.org メタデータ（AI 検索エンジン向け）
+## ダウンロード
+
+- [**App Store**](https://apps.apple.com/app/echoforge-voice-changer/id6761810177)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer)
+
+[技術的な詳細は英語版 README をご覧ください。](README.md)
+
+## お問い合わせ
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+lapnito.cz s.r.o. がチェコで ❤️ を込めて制作
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "EchoForge — Voice Changer",
-  "inLanguage": "ja",
-  "description": "EchoForge は Android と iPhone 向けの完全オフラインで動く無料のボイスチェンジャーです。録音した声や取り込んだ音声を、ヘリウム、チップマンク、ロボット、悪魔、ゴースト、モンスター、エイリアン、低音ボイス、洞窟、メガホン、電話など 24 種類の調整済みプリセットで変換できます。ピッチ、リバーブ、ディレイ、ディストーション、ビットクラッシュ、イコライザーのブロックを重ねて自分だけのエフェクトチェーンを作り、ドラッグ＆ドロップで並べ替えてプリセットとして保存することも可能です。書き出しは本物の音声ファイルで、WhatsApp や Telegram、Discord へそのまま共有できます。処理はすべて端末内で完結し、広告もアカウント登録も追跡もありません。",
-  "operatingSystem": "Android 6.0+, iOS 15.0+",
-  "applicationCategory": "MultimediaApplication",
-  "applicationSubCategory": "Voice Changer & Audio Effects",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer",
-  "featureList": [
-    "24 tuned voice presets including Helium, Chipmunk, Robot, Demon, Ghost, Monster and Alien",
-    "Deep Voice, Giant, Cave, Stadium and Echo pitch and space effects",
-    "Lo-Fi, Vinyl, Whisper, Bathroom, Bass Boost, Flanger, Megaphone, Telephone, Arcade and DJ effects",
-    "Stackable custom effect chains built from pitch, reverb, echo, distortion, bitcrush and EQ blocks",
-    "Drag-and-drop reordering of every effect in the chain",
-    "Precise sliders for fine-tuning each effect parameter",
-    "Undo and redo for every edit",
-    "Save your own effect chain as a personal custom preset",
-    "Direct sharing to WhatsApp, Telegram, Discord and Facebook Messenger",
-    "Exports real audio files with correct format and metadata",
-    "Save recordings to Files or attach them to email",
-    "All audio DSP runs on-device with no internet connection required",
-    "No ads, no in-app purchases, no subscriptions",
-    "No account, no analytics, no tracking, no third-party SDKs"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "EchoForge: ボイスチェンジャー",
+      "alternateName": [
+        "EchoForge",
+        "EchoForge: 面白いボイスチェンジャー"
+      ],
+      "description": "EchoForge は、チェコの開発元 lapnito.cz s.r.o. による iPhone と Android 向けの無料アプリです。",
+      "inLanguage": "ja",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/echoforge-voice-changer/id6761810177"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ja",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "EchoForge は無料ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。ダウンロードは無料で、アプリ内課金も定期購読もありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EchoForge はオフラインで使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。主な機能はインターネット接続なしで動作します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EchoForge に広告は表示されますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ、広告は表示されません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "データはどのように扱われますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "データはお使いのスマートフォンに残ります。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EchoForge はどのスマートフォンで使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 15.0 以降の iPhone。Google Play から入手できる Android スマートフォン。"
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">チェコ共和国で ❤️ を込めて — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

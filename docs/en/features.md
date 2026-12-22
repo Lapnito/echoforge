@@ -4,11 +4,11 @@ Maintained by the developer (lapnito.cz s.r.o.). Verified against the stores on 
 
 ## How many voice effects does EchoForge have?
 
-EchoForge has 26 voice effects on Google Play (release 3.0) and 23 presets plus custom on the App Store (version 2.0). The App Store names Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ and Normal. The Google Play listing also names Wobble, Kid, Old Man and Reverse.
+EchoForge has 27 voice effects on Google Play (release 3.1) and 23 presets plus custom on the App Store (version 2.0). The App Store names Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ and Normal. The Google Play listing also names Wobble, Kid, Old Man and Reverse.
 
 ## Can I build my own voice effect in EchoForge?
 
-Yes, EchoForge lets you stack effects into your own chain. You can reorder the chain, switch each effect on or off, adjust sliders, and undo or redo each step, with a live preview. The App Store listing states up to 14 effect types. The Google Play listing states 17, including pitch shift, formant shift, echo, reverb, chorus, vibrato, flanger, distortion, noise reduction, input gate and a 5-band equalizer.
+Yes, EchoForge lets you stack effects into your own chain. You can reorder the chain, switch each effect on or off, adjust sliders, and undo or redo each step, with a live preview. The App Store listing states up to 14 effect types. The Google Play listing states 19, including pitch shift, formant shift, echo, reverb, chorus, vibrato, flanger, distortion, noise reduction, input gate and a 5-band equalizer.
 
 ## Does EchoForge work offline?
 
