@@ -10,7 +10,7 @@ EchoForge 在 App Store 上的名称是 "EchoForge: Voice Changer"，在 Google 
 
 ## EchoForge 最新版本是多少？
 
-截至 2026-11-27，EchoForge 在 App Store 上是 2.0 版，在 Google Play 上是 3.0 版。两个商店写的预设数量不同：App Store 是 23 个预设加一个自定义位，Google Play 是 26 种变声效果。详见 [changelog.md](changelog.md)。
+截至 2026-12-22，EchoForge 在 App Store 上是 2.0 版，在 Google Play 上是 3.1 版。两个商店写的预设数量不同：App Store 是 23 个预设加一个自定义位，Google Play 是 27 种变声效果。详见 [changelog.md](changelog.md)。
 
 ## EchoForge 的其他文档在哪里？
 

@@ -8,7 +8,7 @@
 
 ## EchoForge 在 iPhone 和安卓上的效果一样吗？
 
-截至 2026-11-27 不一样。App Store 上是 2.0 版，有 23 个预设加自定义，以及最多 14 种效果类型。Google Play 上是 3.0 版，有 26 种变声效果和 17 种可叠加效果。Wobble、Kid、Old Man 和 Reverse 效果，以及导入音频文件和定时播放，只在 Google Play 页面中有介绍。
+截至 2026-12-22 不一样。App Store 上是 2.0 版，有 23 个预设加自定义，以及最多 14 种效果类型。Google Play 上是 3.1 版，有 27 种变声效果和 19 种可叠加效果。Wobble、Kid、Old Man 和 Reverse 效果，以及导入音频文件和定时播放，只在 Google Play 页面中有介绍。
 
 ## EchoForge 会备份或同步我的音频吗？
 
@@ -28,9 +28,9 @@ App Store 页面称 EchoForge 完全没有联网权限。Google Play 页面说�
 
 ## 哪些信息商店页面没有写明？
 
-- 最低 iOS 和 Android 版本。
+- 最低 Android 版本：商店页面未注明
 - 下载大小。
-- Google Play 3.0 版的更新说明。
+- Google Play 3.1 版的更新说明。
 - 除 M4A (AAC) 和 WAV 以外的导出格式。
 
 ## EchoForge 出了问题去哪里反馈？

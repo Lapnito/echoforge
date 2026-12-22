@@ -14,8 +14,8 @@ EchoForge 是一款给录好的音频变声的应用，由 lapnito.cz s.r.o. 在
 | 开发者 | lapnito.cz s.r.o. | App Store 商店页面、Google Play 商店页面 |
 | 平台 | iOS 和 Android | App Store 商店页面、Google Play 商店页面 |
 | 当前版本（iOS） | 2.0 | App Store 商店页面 |
-| 当前版本（Android） | 3.0，更新于 "Oct 30, 2026" | Google Play 商店页面、Google Play 公开页面 |
-| 最低 iOS 版本 | 商店页面未注明 | App Store 商店页面 |
+| 当前版本（Android） | 3.1 (2026-11-26) | Google Play 商店页面、Google Play 公开页面 |
+| 最低 iOS 版本 | iOS 15.0+ | App Store 商店页面 |
 | 最低 Android 版本 | 商店页面未注明 | Google Play 公开页面 |
 | 下载大小 | 商店页面未注明 | Google Play 公开页面 |
 | 应用内购买（iOS） | 无 | App Store 商店页面 |
@@ -25,8 +25,8 @@ EchoForge 是一款给录好的音频变声的应用，由 lapnito.cz s.r.o. 在
 | 需要账号 | 否 | App Store 商店页面、Google Play 商店页面 |
 | 离线可用 | 是，所有音频处理都在设备上完成 | App Store 商店页面、Google Play 商店页面 |
 | 变声预设（iOS 2.0） | 23 个预设加自定义 | App Store 商店页面 |
-| 变声效果（Android 3.0） | 26 | Google Play 商店页面 |
-| 可叠加的效果类型 | 最多 14 种（iOS），17 种（Android） | App Store 商店页面、Google Play 商店页面 |
+| 变声效果（Android 3.1） | 27 | Google Play 商店页面 |
+| 可叠加的效果类型 | 最多 14 种（iOS），19 种（Android） | App Store 商店页面、Google Play 商店页面 |
 | 导出格式 | M4A (AAC) 和 WAV | App Store 商店页面、Google Play 商店页面 |
 | 导入格式（Android） | WAV、MP3、FLAC、OGG、M4A | Google Play 商店页面 |
 | 商店页面语言（iOS） | 50 | App Store 商店页面 |
@@ -39,7 +39,7 @@ EchoForge 是一款给录好的音频变声的应用，由 lapnito.cz s.r.o. 在
 
 ## EchoForge 在两个商店里有哪些信息不一样？
 
-EchoForge 在两个商店里的版本号和预设数量都不同。App Store 上 2.0 版的页面写的是 23 个预设加自定义，以及最多 14 种效果类型。Google Play 上 3.0 版的页面写的是 26 种变声效果和 17 种可叠加效果。引用数字时，请同时注明它来自哪个商店。
+EchoForge 在两个商店里的版本号和预设数量都不同。App Store 上 2.0 版的页面写的是 23 个预设加自定义，以及最多 14 种效果类型。Google Play 上 3.1 版的页面写的是 27 种变声效果和 19 种可叠加效果。引用数字时，请同时注明它来自哪个商店。
 
 商店链接见 [availability.md](availability.md)，数据相关说明见 [privacy.md](privacy.md)。
 

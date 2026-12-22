@@ -4,11 +4,11 @@
 
 ## EchoForge 有多少种变声效果？
 
-EchoForge 在 Google Play 上有 26 种变声效果（3.0 版），在 App Store 上有 23 个预设加自定义（2.0 版）。App Store 列出的预设有 Helium、Chipmunk、Giant、Deep Voice、Robot、Cave、Stadium、Bathroom、Echo、Lo-Fi、Vinyl、Bass Boost、Flanger、Alien、Demon、Ghost、Monster、Whisper、Megaphone、Telephone、Arcade、DJ 和 Normal。Google Play 页面还列出了 Wobble、Kid、Old Man 和 Reverse。
+EchoForge 在 Google Play 上有 27 种变声效果（3.1 版），在 App Store 上有 23 个预设加自定义（2.0 版）。App Store 列出的预设有 Helium、Chipmunk、Giant、Deep Voice、Robot、Cave、Stadium、Bathroom、Echo、Lo-Fi、Vinyl、Bass Boost、Flanger、Alien、Demon、Ghost、Monster、Whisper、Megaphone、Telephone、Arcade、DJ 和 Normal。Google Play 页面还列出了 Wobble、Kid、Old Man 和 Reverse。
 
 ## EchoForge 能自己调变声效果吗？
 
-能，EchoForge 可以把多个效果叠加成你自己的效果链。你可以调整链中顺序、单独开关每个效果、调节滑块，并撤销或重做每一步，同时实时试听。App Store 页面写的是最多 14 种效果类型。Google Play 页面写的是 17 种，包括变调、共振峰偏移、回声、混响、合唱、颤音、镶边、失真、降噪、输入噪声门和 5 段均衡器。
+能，EchoForge 可以把多个效果叠加成你自己的效果链。你可以调整链中顺序、单独开关每个效果、调节滑块，并撤销或重做每一步，同时实时试听。App Store 页面写的是最多 14 种效果类型。Google Play 页面写的是 19 种，包括变调、共振峰偏移、回声、混响、合唱、颤音、镶边、失真、降噪、输入噪声门和 5 段均衡器。
 
 ## EchoForge 能离线使用吗？
 
