@@ -12,7 +12,7 @@ Tidak, EchoForge tidak mengunggah rekaman. Listing App Store menyebutkan bahwa t
 
 ## Apakah EchoForge memakai internet?
 
-Kedua listing toko menjelaskannya secara berbeda. Listing App Store (versi 2.0) menyebutkan bahwa aplikasi sama sekali tidak memiliki izin internet. Listing Google Play (rilis 3.0) menyebutkan bahwa satu-satunya hal yang pernah ditanyakan aplikasi ke internet adalah apakah ada versi yang lebih baru. Tidak ada listing yang menjelaskan pengiriman audio dalam bentuk apa pun.
+Kedua listing toko menjelaskannya secara berbeda. Listing App Store (versi 2.0) menyebutkan bahwa aplikasi sama sekali tidak memiliki izin internet. Listing Google Play (rilis 3.1) menyebutkan bahwa satu-satunya hal yang pernah ditanyakan aplikasi ke internet adalah apakah ada versi yang lebih baru. Tidak ada listing yang menjelaskan pengiriman audio dalam bentuk apa pun.
 
 ## Apakah saya perlu akun untuk EchoForge?
 

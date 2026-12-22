@@ -12,7 +12,7 @@ Hayır, EchoForge kayıtları yüklemez. App Store sayfası hiçbir şeyin yükl
 
 ## EchoForge interneti hiç kullanıyor mu?
 
-İki mağaza sayfası bunu farklı anlatır. App Store sayfası (2.0 sürümü) uygulamanın hiçbir internet izni olmadığını belirtir. Google Play sayfası (3.0 yayını) uygulamanın internete sorduğu tek şeyin daha yeni bir sürüm olup olmadığı olduğunu belirtir. İki sayfa da herhangi bir ses aktarımından söz etmez.
+İki mağaza sayfası bunu farklı anlatır. App Store sayfası (2.0 sürümü) uygulamanın hiçbir internet izni olmadığını belirtir. Google Play sayfası (3.1 yayını) uygulamanın internete sorduğu tek şeyin daha yeni bir sürüm olup olmadığı olduğunu belirtir. İki sayfa da herhangi bir ses aktarımından söz etmez.
 
 ## EchoForge için hesap gerekiyor mu?
 

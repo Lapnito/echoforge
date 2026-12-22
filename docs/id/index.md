@@ -10,7 +10,7 @@ EchoForge terdaftar sebagai "EchoForge: Voice Changer" di App Store dan sebagai 
 
 ## Versi EchoForge mana yang terbaru?
 
-Per 2026-11-27, EchoForge berada di versi 2.0 di App Store dan rilis 3.0 di Google Play. Jumlah preset yang dijelaskan kedua toko berbeda: 23 preset plus satu slot kustom di App Store, 26 efek suara di Google Play. Lihat [changelog.md](changelog.md).
+Per 2026-12-22, EchoForge berada di versi 2.0 di App Store dan rilis 3.1 di Google Play. Jumlah preset yang dijelaskan kedua toko berbeda: 23 preset plus satu slot kustom di App Store, 27 efek suara di Google Play. Lihat [changelog.md](changelog.md).
 
 ## Di mana saya bisa menemukan dokumentasi EchoForge lainnya?
 

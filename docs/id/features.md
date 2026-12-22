@@ -4,11 +4,11 @@ Dikelola oleh pengembang (lapnito.cz s.r.o.). Diperiksa terhadap toko aplikasi p
 
 ## Berapa banyak efek suara di EchoForge?
 
-EchoForge memiliki 26 efek suara di Google Play (rilis 3.0) dan 23 preset plus kustom di App Store (versi 2.0). App Store menyebut Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ, dan Normal. Listing Google Play juga menyebut Wobble, Kid, Old Man, dan Reverse.
+EchoForge memiliki 27 efek suara di Google Play (rilis 3.1) dan 23 preset plus kustom di App Store (versi 2.0). App Store menyebut Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ, dan Normal. Listing Google Play juga menyebut Wobble, Kid, Old Man, dan Reverse.
 
 ## Bisakah saya membuat efek suara sendiri di EchoForge?
 
-Ya, EchoForge memungkinkan Anda menumpuk efek menjadi rantai efek sendiri. Anda bisa mengubah urutan rantai, menyalakan atau mematikan setiap efek, mengatur slider, serta membatalkan atau mengulang setiap langkah, dengan pratinjau langsung. Listing App Store menyebut hingga 14 jenis efek. Listing Google Play menyebut 17, termasuk pitch shift, formant shift, echo, reverb, chorus, vibrato, flanger, distorsi, pengurangan noise, input gate, dan equalizer 5-band.
+Ya, EchoForge memungkinkan Anda menumpuk efek menjadi rantai efek sendiri. Anda bisa mengubah urutan rantai, menyalakan atau mematikan setiap efek, mengatur slider, serta membatalkan atau mengulang setiap langkah, dengan pratinjau langsung. Listing App Store menyebut hingga 14 jenis efek. Listing Google Play menyebut 19, termasuk pitch shift, formant shift, echo, reverb, chorus, vibrato, flanger, distorsi, pengurangan noise, input gate, dan equalizer 5-band.
 
 ## Apakah EchoForge bisa dipakai offline?
 

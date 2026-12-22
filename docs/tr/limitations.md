@@ -8,7 +8,7 @@ Hayır, EchoForge bir telefon görüşmesi veya canlı sesli sohbet sırasında 
 
 ## EchoForge'da iPhone ve Android'de aynı efektler var mı?
 
-2026-11-27 itibarıyla hayır. App Store'da 23 hazır ayar ve özel ayar ile en fazla 14 efekt türü içeren 2.0 sürümü bulunur. Google Play'de 26 ses efekti ve üst üste eklenebilen 17 efekt içeren 3.0 yayını bulunur. Wobble, Kid, Old Man ve Reverse efektleri, ses dosyası içe aktarma ve klip zamanlama yalnızca Google Play sayfasında anlatılır.
+2026-12-22 itibarıyla hayır. App Store'da 23 hazır ayar ve özel ayar ile en fazla 14 efekt türü içeren 2.0 sürümü bulunur. Google Play'de 27 ses efekti ve üst üste eklenebilen 19 efekt içeren 3.1 yayını bulunur. Wobble, Kid, Old Man ve Reverse efektleri, ses dosyası içe aktarma ve klip zamanlama yalnızca Google Play sayfasında anlatılır.
 
 ## EchoForge kliplerimi yedekler veya senkronize eder mi?
 
@@ -28,9 +28,9 @@ Kaynaklar EchoForge'u çok kanallı bir düzenleyici olarak tanımlamaz. Kayıt,
 
 ## Mağaza sayfalarında hangi ayrıntılar belirtilmemiş?
 
-- En düşük iOS ve Android sürümleri.
+- En düşük Android sürümü: mağaza sayfasında belirtilmemiş
 - İndirme boyutu.
-- Google Play 3.0 yayınının yenilikler metni.
+- Google Play 3.1 yayınının yenilikler metni.
 - M4A (AAC) ve WAV dışındaki biçimlerde dışa aktarma.
 
 ## EchoForge ile ilgili bir sorunu nereye bildirebilirim?

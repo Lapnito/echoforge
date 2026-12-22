@@ -8,7 +8,7 @@ Nee, EchoForge verandert je stem niet tijdens een telefoongesprek of een live sp
 
 ## Heeft EchoForge dezelfde effecten op iPhone en Android?
 
-Nee, niet op 2026-11-27. De App Store heeft versie 2.0 met 23 presets plus een eigen preset en tot 14 effecttypen. Google Play heeft release 3.0 met 26 stemeffecten en 17 stapelbare effecten. De effecten Wobble, Kid, Old Man en Reverse, het importeren van audiobestanden en het inplannen van clips worden alleen in de vermelding in Google Play beschreven.
+Nee, niet op 2026-12-22. De App Store heeft versie 2.0 met 23 presets plus een eigen preset en tot 14 effecttypen. Google Play heeft release 3.1 met 27 stemeffecten en 19 stapelbare effecten. De effecten Wobble, Kid, Old Man en Reverse, het importeren van audiobestanden en het inplannen van clips worden alleen in de vermelding in Google Play beschreven.
 
 ## Maakt EchoForge een back-up van mijn clips of synchroniseert het ze?
 
@@ -28,9 +28,9 @@ De bronnen beschrijven EchoForge niet als een multitrack-editor. Ze beschrijven 
 
 ## Welke details staan niet in de storevermeldingen?
 
-- De minimale versies van iOS en Android.
+- Minimale Android-versie: niet vermeld in de storevermelding
 - De downloadgrootte.
-- De tekst over wat er nieuw is in Google Play-release 3.0.
+- De tekst over wat er nieuw is in Google Play-release 3.1.
 - Exporteren naar andere formaten dan M4A (AAC) en WAV.
 
 ## Waar kan ik een probleem met EchoForge melden?

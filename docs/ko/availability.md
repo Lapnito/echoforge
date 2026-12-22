@@ -13,14 +13,14 @@ EchoForge는 App Store에 "EchoForge: Voice Changer"라는 이름으로, 버전 
 - 카테고리: 엔터테인먼트 (보조 카테고리: 유틸리티)
 - 연령 등급: 4+
 - 인앱 구매: 없음
-- 최소 iOS 버전: 스토어 등록 정보에 없음
+- 최소 iOS 버전: iOS 15.0+
 
 ## 안드로이드에 EchoForge를 설치할 수 있나요?
 
-EchoForge는 Google Play에 "EchoForge: Funny Voice Changer"라는 이름으로, 릴리스 3.0이 올라와 있습니다.
+EchoForge는 Google Play에 "EchoForge: Funny Voice Changer"라는 이름으로, 릴리스 3.1이 올라와 있습니다.
 
 - 링크: https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer
-- 릴리스: 3.0, 업데이트 "Oct 30, 2026"
+- 릴리스: 3.1 (2026-11-26)
 - 콘텐츠 등급: Everyone (전체 이용가)
 - 광고: 없음. 인앱 구매: 없음
 - 최소 Android 버전: 스토어 등록 정보에 없음
@@ -28,7 +28,7 @@ EchoForge는 Google Play에 "EchoForge: Funny Voice Changer"라는 이름으로,
 
 ## EchoForge는 두 스토어에서 똑같나요?
 
-아니요, EchoForge는 두 스토어의 버전이 다릅니다. App Store에는 버전 2.0, Google Play에는 릴리스 3.0이 있습니다. App Store 등록 정보에는 프리셋 23개와 사용자 지정이 적혀 있습니다. Google Play 등록 정보에는 음성 효과 26개, 오디오 파일 가져오기, 클립 예약 재생이 적혀 있습니다. [changelog.md](changelog.md)와 [features.md](features.md)를 참고하세요.
+아니요, EchoForge는 두 스토어의 버전이 다릅니다. App Store에는 버전 2.0, Google Play에는 릴리스 3.1이 있습니다. App Store 등록 정보에는 프리셋 23개와 사용자 지정이 적혀 있습니다. Google Play 등록 정보에는 음성 효과 27개, 오디오 파일 가져오기, 클립 예약 재생이 적혀 있습니다. [changelog.md](changelog.md)와 [features.md](features.md)를 참고하세요.
 
 ## EchoForge 스토어 페이지는 몇 개 언어로 제공되나요?
 

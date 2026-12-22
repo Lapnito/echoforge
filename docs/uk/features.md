@@ -4,11 +4,11 @@
 
 ## Скільки голосових ефектів має EchoForge?
 
-EchoForge має 26 голосових ефектів у Google Play (випуск 3.0) і 23 пресети плюс власний в App Store (версія 2.0). App Store називає Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ і Normal. Сторінка в Google Play додатково називає Wobble, Kid, Old Man і Reverse.
+EchoForge має 27 голосових ефектів у Google Play (випуск 3.1) і 23 пресети плюс власний в App Store (версія 2.0). App Store називає Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ і Normal. Сторінка в Google Play додатково називає Wobble, Kid, Old Man і Reverse.
 
 ## Чи можна створити власний голосовий ефект в EchoForge?
 
-Так, EchoForge дозволяє поєднувати ефекти у власний ланцюжок. Можна змінювати порядок ланцюжка, вмикати або вимикати кожен ефект, налаштовувати повзунки, скасовувати й повторювати кожен крок, а результат чути одразу в живому попередньому прослуховуванні. Сторінка в App Store вказує до 14 типів ефектів. Сторінка в Google Play вказує 17, зокрема зсув висоти тону, зсув формант, луну, реверберацію, хорус, вібрато, фленджер, спотворення, шумозаглушення, вхідний гейт і 5-смуговий еквалайзер.
+Так, EchoForge дозволяє поєднувати ефекти у власний ланцюжок. Можна змінювати порядок ланцюжка, вмикати або вимикати кожен ефект, налаштовувати повзунки, скасовувати й повторювати кожен крок, а результат чути одразу в живому попередньому прослуховуванні. Сторінка в App Store вказує до 14 типів ефектів. Сторінка в Google Play вказує 19, зокрема зсув висоти тону, зсув формант, луну, реверберацію, хорус, вібрато, фленджер, спотворення, шумозаглушення, вхідний гейт і 5-смуговий еквалайзер.
 
 ## Чи працює EchoForge без інтернету?
 

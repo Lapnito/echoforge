@@ -4,11 +4,11 @@ Onderhouden door de ontwikkelaar (lapnito.cz s.r.o.). Gecontroleerd in de stores
 
 ## Hoeveel stemeffecten heeft EchoForge?
 
-EchoForge heeft 26 stemeffecten in Google Play (release 3.0) en 23 presets plus een eigen preset in de App Store (versie 2.0). De App Store noemt Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ en Normal. De vermelding in Google Play noemt daarnaast Wobble, Kid, Old Man en Reverse.
+EchoForge heeft 27 stemeffecten in Google Play (release 3.1) en 23 presets plus een eigen preset in de App Store (versie 2.0). De App Store noemt Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ en Normal. De vermelding in Google Play noemt daarnaast Wobble, Kid, Old Man en Reverse.
 
 ## Kan ik in EchoForge mijn eigen stemeffect maken?
 
-Ja, met EchoForge stapel je effecten tot je eigen keten. Je kunt de keten herschikken, elk effect aan- of uitzetten, schuifregelaars aanpassen en elke stap ongedaan maken of opnieuw uitvoeren, met een live voorbeeld. De vermelding in de App Store noemt tot 14 effecttypen. De vermelding in Google Play noemt er 17, waaronder toonhoogteverschuiving, formantverschuiving, echo, galm, chorus, vibrato, flanger, vervorming, ruisonderdrukking, ingangsgate en een 5-bands equalizer.
+Ja, met EchoForge stapel je effecten tot je eigen keten. Je kunt de keten herschikken, elk effect aan- of uitzetten, schuifregelaars aanpassen en elke stap ongedaan maken of opnieuw uitvoeren, met een live voorbeeld. De vermelding in de App Store noemt tot 14 effecttypen. De vermelding in Google Play noemt er 19, waaronder toonhoogteverschuiving, formantverschuiving, echo, galm, chorus, vibrato, flanger, vervorming, ruisonderdrukking, ingangsgate en een 5-bands equalizer.
 
 ## Werkt EchoForge zonder internet?
 

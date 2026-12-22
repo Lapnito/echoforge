@@ -10,7 +10,7 @@ EchoForge는 App Store에는 "EchoForge: Voice Changer", Google Play에는 "Echo
 
 ## EchoForge 최신 버전은 몇인가요?
 
-2026-11-27 기준으로 EchoForge는 App Store에서 버전 2.0, Google Play에서 릴리스 3.0입니다. 두 스토어에 적힌 프리셋 수가 다릅니다. App Store는 프리셋 23개와 사용자 지정 슬롯 1개, Google Play는 음성 효과 26개입니다. [changelog.md](changelog.md)를 참고하세요.
+2026-12-22 기준으로 EchoForge는 App Store에서 버전 2.0, Google Play에서 릴리스 3.1입니다. 두 스토어에 적힌 프리셋 수가 다릅니다. App Store는 프리셋 23개와 사용자 지정 슬롯 1개, Google Play는 음성 효과 27개입니다. [changelog.md](changelog.md)를 참고하세요.
 
 ## EchoForge의 다른 문서는 어디서 볼 수 있나요?
 

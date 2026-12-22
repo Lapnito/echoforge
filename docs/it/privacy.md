@@ -12,7 +12,7 @@ No, EchoForge non carica le registrazioni. La scheda dell'App Store afferma che 
 
 ## EchoForge usa internet?
 
-Le due schede degli store lo descrivono in modo diverso. La scheda dell'App Store (versione 2.0) afferma che l'app non ha alcuna autorizzazione a internet. La scheda di Google Play (release 3.0) afferma che l'unica cosa che l'app chiede a internet è se è disponibile una versione più recente. Nessuna delle due schede descrive un trasferimento di audio.
+Le due schede degli store lo descrivono in modo diverso. La scheda dell'App Store (versione 2.0) afferma che l'app non ha alcuna autorizzazione a internet. La scheda di Google Play (release 3.1) afferma che l'unica cosa che l'app chiede a internet è se è disponibile una versione più recente. Nessuna delle due schede descrive un trasferimento di audio.
 
 ## Serve un account per EchoForge?
 

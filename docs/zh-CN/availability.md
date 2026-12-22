@@ -13,14 +13,14 @@
 - 类别：娱乐（次要类别：工具）
 - 年龄分级：4+
 - 应用内购买：无
-- 最低 iOS 版本：商店页面未注明
+- 最低 iOS 版本：iOS 15.0+
 
 ## 安卓手机能装 EchoForge 吗？
 
-可以，EchoForge 在 Google Play 上架，名称为 "EchoForge: Funny Voice Changer"，版本 3.0。
+可以，EchoForge 在 Google Play 上架，名称为 "EchoForge: Funny Voice Changer"，版本 3.1。
 
 - 链接：https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer
-- 版本：3.0，更新于 "Oct 30, 2026"
+- 版本：3.1 (2026-11-26)
 - 内容分级：Everyone（适合所有人）
 - 广告：无。应用内购买：无
 - 最低 Android 版本：商店页面未注明
@@ -28,7 +28,7 @@
 
 ## EchoForge 在两个商店里是一样的吗？
 
-不一样，EchoForge 在两个商店里的版本不同。App Store 上是 2.0 版，Google Play 上是 3.0 版。App Store 页面写的是 23 个预设加自定义。Google Play 页面写的是 26 种变声效果、导入音频文件和定时播放。详见 [changelog.md](changelog.md) 和 [features.md](features.md)。
+不一样，EchoForge 在两个商店里的版本不同。App Store 上是 2.0 版，Google Play 上是 3.1 版。App Store 页面写的是 23 个预设加自定义。Google Play 页面写的是 27 种变声效果、导入音频文件和定时播放。详见 [changelog.md](changelog.md) 和 [features.md](features.md)。
 
 ## EchoForge 的商店页面支持多少种语言？
 

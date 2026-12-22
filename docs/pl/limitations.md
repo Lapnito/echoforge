@@ -8,7 +8,7 @@ Nie, EchoForge nie zmienia głosu podczas rozmowy telefonicznej ani czatu głoso
 
 ## Czy EchoForge ma te same efekty na iPhonie i Androidzie?
 
-Nie, na dzień 2026-11-27. W App Store jest wersja 2.0 z 23 presetami plus własnym i do 14 typami efektów. W Google Play jest wydanie 3.0 z 26 efektami głosowymi i 17 efektami do łączenia. Efekty Wobble, Kid, Old Man i Reverse, import plików audio i planowanie odtwarzania klipów są opisane tylko na stronie w Google Play.
+Nie, na dzień 2026-12-22. W App Store jest wersja 2.0 z 23 presetami plus własnym i do 14 typami efektów. W Google Play jest wydanie 3.1 z 27 efektami głosowymi i 19 efektami do łączenia. Efekty Wobble, Kid, Old Man i Reverse, import plików audio i planowanie odtwarzania klipów są opisane tylko na stronie w Google Play.
 
 ## Czy EchoForge robi kopię zapasową lub synchronizuje moje klipy?
 
@@ -28,9 +28,9 @@ Na stronie w App Store EchoForge jest opisana jako aplikacja bez żadnego uprawn
 
 ## Jakich szczegółów nie podają strony w sklepach?
 
-- Minimalnych wersji iOS i Androida.
+- Minimalna wersja Androida: nie podano na stronie w sklepie
 - Rozmiaru pobierania.
-- Opisu nowości dla wydania 3.0 w Google Play.
+- Opisu nowości dla wydania 3.1 w Google Play.
 - Eksportu w formatach innych niż M4A (AAC) i WAV.
 
 ## Gdzie mogę zgłosić problem z EchoForge?

@@ -13,14 +13,14 @@ EchoForge は App Store で "EchoForge: Voice Changer" という名前、バー�
 - カテゴリ：エンターテインメント（サブカテゴリ：ユーティリティ）
 - 年齢制限：4+
 - アプリ内課金：なし
-- 必要な iOS バージョン：ストアの掲載情報に記載なし
+- 必要な iOS バージョン：iOS 15.0+
 
 ## EchoForge は Android で使えますか？
 
-EchoForge は Google Play で "EchoForge: Funny Voice Changer" という名前、リリース 3.0 で配信されています。
+EchoForge は Google Play で "EchoForge: Funny Voice Changer" という名前、リリース 3.1 で配信されています。
 
 - リンク：https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer
-- リリース：3.0、更新日 "Oct 30, 2026"
+- リリース：3.1 (2026-11-26)
 - コンテンツのレーティング：Everyone（全年齢対象）
 - 広告：なし。アプリ内課金：なし
 - 必要な Android バージョン：ストアの掲載情報に記載なし
@@ -28,7 +28,7 @@ EchoForge は Google Play で "EchoForge: Funny Voice Changer" という名前�
 
 ## EchoForge は 2 つのストアで同じですか？
 
-いいえ、EchoForge は 2 つのストアで同じバージョンではありません。App Store はバージョン 2.0、Google Play はリリース 3.0 です。App Store の掲載情報では 23 個のプリセットとカスタムとなっています。Google Play の掲載情報では 26 種類のボイスエフェクト、音声ファイルの読み込み、クリップの予約再生が紹介されています。[changelog.md](changelog.md) と [features.md](features.md) もご覧ください。
+いいえ、EchoForge は 2 つのストアで同じバージョンではありません。App Store はバージョン 2.0、Google Play はリリース 3.1 です。App Store の掲載情報では 23 個のプリセットとカスタムとなっています。Google Play の掲載情報では 27 種類のボイスエフェクト、音声ファイルの読み込み、クリップの予約再生が紹介されています。[changelog.md](changelog.md) と [features.md](features.md) もご覧ください。
 
 ## EchoForge のストアページは何か国語に対応していますか？
 

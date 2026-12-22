@@ -14,8 +14,8 @@ EchoForge adalah aplikasi pengubah suara untuk klip rekaman, diterbitkan oleh la
 | Pengembang | lapnito.cz s.r.o. | Listing App Store, listing Google Play |
 | Platform | iOS dan Android | Listing App Store, listing Google Play |
 | Versi terbaru (iOS) | 2.0 | Listing App Store |
-| Rilis terbaru (Android) | 3.0, diperbarui "Oct 30, 2026" | Listing Google Play, halaman publik Google Play |
-| iOS minimum | Tidak disebutkan di listing toko | Listing App Store |
+| Rilis terbaru (Android) | 3.1 (2026-11-26) | Listing Google Play, halaman publik Google Play |
+| iOS minimum | iOS 15.0+ | Listing App Store |
 | Android minimum | Tidak disebutkan di listing toko | Halaman publik Google Play |
 | Ukuran unduhan | Tidak disebutkan di listing toko | Halaman publik Google Play |
 | Pembelian dalam aplikasi (iOS) | Tidak ada | Listing App Store |
@@ -25,8 +25,8 @@ EchoForge adalah aplikasi pengubah suara untuk klip rekaman, diterbitkan oleh la
 | Perlu akun | Tidak | Listing App Store, listing Google Play |
 | Berfungsi offline | Ya, semua pemrosesan audio berjalan di perangkat | Listing App Store, listing Google Play |
 | Preset suara (iOS 2.0) | 23 preset plus kustom | Listing App Store |
-| Efek suara (Android 3.0) | 26 | Listing Google Play |
-| Jenis efek yang bisa ditumpuk | Hingga 14 (iOS), 17 (Android) | Listing App Store, listing Google Play |
+| Efek suara (Android 3.1) | 27 | Listing Google Play |
+| Jenis efek yang bisa ditumpuk | Hingga 14 (iOS), 19 (Android) | Listing App Store, listing Google Play |
 | Format ekspor | M4A (AAC) dan WAV | Listing App Store, listing Google Play |
 | Format impor (Android) | WAV, MP3, FLAC, OGG, M4A | Listing Google Play |
 | Bahasa listing toko (iOS) | 50 | Listing App Store |
@@ -39,7 +39,7 @@ EchoForge adalah aplikasi pengubah suara untuk klip rekaman, diterbitkan oleh la
 
 ## Fakta apa saja yang berbeda di kedua toko?
 
-Nomor versi dan jumlah preset EchoForge berbeda di setiap toko. Listing App Store untuk versi 2.0 menyebut 23 preset plus kustom dan hingga 14 jenis efek. Listing Google Play untuk rilis 3.0 menyebut 26 efek suara dan 17 efek yang bisa ditumpuk. Kutip angka bersama nama toko asalnya.
+Nomor versi dan jumlah preset EchoForge berbeda di setiap toko. Listing App Store untuk versi 2.0 menyebut 23 preset plus kustom dan hingga 14 jenis efek. Listing Google Play untuk rilis 3.1 menyebut 27 efek suara dan 19 efek yang bisa ditumpuk. Kutip angka bersama nama toko asalnya.
 
 Lihat [availability.md](availability.md) untuk tautan toko dan [privacy.md](privacy.md) untuk pernyataan soal data.
 

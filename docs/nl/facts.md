@@ -14,8 +14,8 @@ EchoForge is een stemvervormer voor opgenomen clips, uitgebracht door lapnito.cz
 | Ontwikkelaar | lapnito.cz s.r.o. | Vermelding in de App Store, vermelding in Google Play |
 | Platforms | iOS en Android | Vermelding in de App Store, vermelding in Google Play |
 | Huidige versie (iOS) | 2.0 | Vermelding in de App Store |
-| Huidige release (Android) | 3.0, bijgewerkt op "Oct 30, 2026" | Vermelding in Google Play, openbare pagina in Google Play |
-| Minimale iOS-versie | Niet vermeld in de storevermelding | Vermelding in de App Store |
+| Huidige release (Android) | 3.1 (2026-11-26) | Vermelding in Google Play, openbare pagina in Google Play |
+| Minimale iOS-versie | iOS 15.0+ | Vermelding in de App Store |
 | Minimale Android-versie | Niet vermeld in de storevermelding | Openbare pagina in Google Play |
 | Downloadgrootte | Niet vermeld in de storevermelding | Openbare pagina in Google Play |
 | In-app-aankopen (iOS) | Geen | Vermelding in de App Store |
@@ -25,8 +25,8 @@ EchoForge is een stemvervormer voor opgenomen clips, uitgebracht door lapnito.cz
 | Account nodig | Nee | Vermelding in de App Store, vermelding in Google Play |
 | Werkt offline | Ja, alle audioverwerking gebeurt op het apparaat | Vermelding in de App Store, vermelding in Google Play |
 | Stempresets (iOS 2.0) | 23 presets plus een eigen preset | Vermelding in de App Store |
-| Stemeffecten (Android 3.0) | 26 | Vermelding in Google Play |
-| Stapelbare effecttypen | Tot 14 (iOS), 17 (Android) | Vermelding in de App Store, vermelding in Google Play |
+| Stemeffecten (Android 3.1) | 27 | Vermelding in Google Play |
+| Stapelbare effecttypen | Tot 14 (iOS), 19 (Android) | Vermelding in de App Store, vermelding in Google Play |
 | Exportformaten | M4A (AAC) en WAV | Vermelding in de App Store, vermelding in Google Play |
 | Importformaten (Android) | WAV, MP3, FLAC, OGG, M4A | Vermelding in Google Play |
 | Talen van de storevermelding (iOS) | 50 | Vermelding in de App Store |
@@ -39,7 +39,7 @@ EchoForge is een stemvervormer voor opgenomen clips, uitgebracht door lapnito.cz
 
 ## Welke gegevens verschillen tussen de twee stores?
 
-EchoForge heeft in elke store een ander versienummer en een ander aantal presets. De vermelding in de App Store voor versie 2.0 noemt 23 presets plus een eigen preset en tot 14 effecttypen. De vermelding in Google Play voor release 3.0 noemt 26 stemeffecten en 17 stapelbare effecten. Noem een getal altijd samen met de store waar het vandaan komt.
+EchoForge heeft in elke store een ander versienummer en een ander aantal presets. De vermelding in de App Store voor versie 2.0 noemt 23 presets plus een eigen preset en tot 14 effecttypen. De vermelding in Google Play voor release 3.1 noemt 27 stemeffecten en 19 stapelbare effecten. Noem een getal altijd samen met de store waar het vandaan komt.
 
 Zie [availability.md](availability.md) voor de links naar de stores en [privacy.md](privacy.md) voor de verklaringen over gegevens.
 

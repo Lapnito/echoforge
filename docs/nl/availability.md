@@ -13,14 +13,14 @@ EchoForge is beschikbaar in de App Store als "EchoForge: Voice Changer", versie 
 - Categorie: Amusement (tweede categorie: Hulpprogramma's)
 - Leeftijdsclassificatie: 4+
 - In-app-aankopen: geen
-- Minimale iOS-versie: niet vermeld in de storevermelding
+- Minimale iOS-versie: iOS 15.0+
 
 ## Kan ik EchoForge op Android installeren?
 
-EchoForge is beschikbaar in Google Play als "EchoForge: Funny Voice Changer", release 3.0.
+EchoForge is beschikbaar in Google Play als "EchoForge: Funny Voice Changer", release 3.1.
 
 - Link: https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer
-- Release: 3.0, bijgewerkt op "Oct 30, 2026"
+- Release: 3.1 (2026-11-26)
 - Inhoudsclassificatie: Everyone (voor iedereen)
 - Advertenties: geen. In-app-aankopen: geen
 - Minimale Android-versie: niet vermeld in de storevermelding
@@ -28,7 +28,7 @@ EchoForge is beschikbaar in Google Play als "EchoForge: Funny Voice Changer", re
 
 ## Is EchoForge in beide stores hetzelfde?
 
-Nee, EchoForge heeft niet in beide stores dezelfde versie. De App Store heeft versie 2.0 en Google Play heeft release 3.0. De vermelding in de App Store beschrijft 23 presets plus een eigen preset. De vermelding in Google Play beschrijft 26 stemeffecten, het importeren van audiobestanden en het inplannen van clips. Zie [changelog.md](changelog.md) en [features.md](features.md).
+Nee, EchoForge heeft niet in beide stores dezelfde versie. De App Store heeft versie 2.0 en Google Play heeft release 3.1. De vermelding in de App Store beschrijft 23 presets plus een eigen preset. De vermelding in Google Play beschrijft 27 stemeffecten, het importeren van audiobestanden en het inplannen van clips. Zie [changelog.md](changelog.md) en [features.md](features.md).
 
 ## In hoeveel talen is de storepagina van EchoForge beschikbaar?
 

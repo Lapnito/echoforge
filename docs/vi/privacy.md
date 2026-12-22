@@ -12,7 +12,7 @@ Không, EchoForge không tải bản ghi âm lên. Trang App Store nêu rằng k
 
 ## EchoForge có dùng internet không?
 
-Hai trang cửa hàng mô tả điều này khác nhau. Trang App Store (phiên bản 2.0) nêu rằng ứng dụng hoàn toàn không có quyền truy cập internet. Trang Google Play (bản phát hành 3.0) nêu rằng điều duy nhất ứng dụng từng hỏi qua internet là có phiên bản mới hơn hay không. Không trang nào mô tả việc truyền âm thanh dưới bất kỳ hình thức nào.
+Hai trang cửa hàng mô tả điều này khác nhau. Trang App Store (phiên bản 2.0) nêu rằng ứng dụng hoàn toàn không có quyền truy cập internet. Trang Google Play (bản phát hành 3.1) nêu rằng điều duy nhất ứng dụng từng hỏi qua internet là có phiên bản mới hơn hay không. Không trang nào mô tả việc truyền âm thanh dưới bất kỳ hình thức nào.
 
 ## Có cần tài khoản để dùng EchoForge không?
 

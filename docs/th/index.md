@@ -10,7 +10,7 @@ EchoForge ใช้ชื่อ "EchoForge: Voice Changer" บน App Store แ�
 
 ## EchoForge เวอร์ชันล่าสุดคือเวอร์ชันไหน?
 
-ณ 2026-11-27 EchoForge อยู่ที่เวอร์ชัน 2.0 บน App Store และรุ่น 3.0 บน Google Play สองสโตร์ระบุจำนวนพรีเซ็ตต่างกัน คือ 23 พรีเซ็ตพร้อมช่องกำหนดเองบน App Store และ 26 เอฟเฟกต์เสียงบน Google Play ดู [changelog.md](changelog.md)
+ณ 2026-12-22 EchoForge อยู่ที่เวอร์ชัน 2.0 บน App Store และรุ่น 3.1 บน Google Play สองสโตร์ระบุจำนวนพรีเซ็ตต่างกัน คือ 23 พรีเซ็ตพร้อมช่องกำหนดเองบน App Store และ 27 เอฟเฟกต์เสียงบน Google Play ดู [changelog.md](changelog.md)
 
 ## เอกสารอื่นของ EchoForge อยู่ที่ไหน?
 

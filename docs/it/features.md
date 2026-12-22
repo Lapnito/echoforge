@@ -4,11 +4,11 @@ Curato dallo sviluppatore (lapnito.cz s.r.o.). Verificato sugli store il 2026-11
 
 ## Quanti effetti vocali ha EchoForge?
 
-EchoForge ha 26 effetti vocali su Google Play (release 3.0) e 23 preset più uno personalizzato sull'App Store (versione 2.0). L'App Store elenca Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ e Normal. La scheda di Google Play aggiunge Wobble, Kid, Old Man e Reverse.
+EchoForge ha 27 effetti vocali su Google Play (release 3.1) e 23 preset più uno personalizzato sull'App Store (versione 2.0). L'App Store elenca Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ e Normal. La scheda di Google Play aggiunge Wobble, Kid, Old Man e Reverse.
 
 ## Posso creare un effetto vocale tutto mio con EchoForge?
 
-Sì, EchoForge ti permette di combinare più effetti in una catena personale. Puoi riordinare la catena, attivare o disattivare ogni effetto, regolare i cursori e annullare o ripetere ogni passaggio, con anteprima in tempo reale. La scheda dell'App Store indica fino a 14 tipi di effetto. La scheda di Google Play ne indica 17, tra cui pitch shift, formant shift, eco, riverbero, chorus, vibrato, flanger, distorsione, riduzione del rumore, noise gate in ingresso e un equalizzatore a 5 bande.
+Sì, EchoForge ti permette di combinare più effetti in una catena personale. Puoi riordinare la catena, attivare o disattivare ogni effetto, regolare i cursori e annullare o ripetere ogni passaggio, con anteprima in tempo reale. La scheda dell'App Store indica fino a 14 tipi di effetto. La scheda di Google Play ne indica 19, tra cui pitch shift, formant shift, eco, riverbero, chorus, vibrato, flanger, distorsione, riduzione del rumore, noise gate in ingresso e un equalizzatore a 5 bande.
 
 ## EchoForge funziona senza internet?
 

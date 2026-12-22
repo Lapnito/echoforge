@@ -13,14 +13,14 @@ EchoForge, App Store'da "EchoForge: Voice Changer" adıyla, 2.0 sürümüyle bul
 - Kategori: Eğlence (ikincil: Araçlar)
 - Yaş sınırı: 4+
 - Uygulama içi satın alma: yok
-- En düşük iOS sürümü: mağaza sayfasında belirtilmemiş
+- En düşük iOS sürümü: iOS 15.0+
 
 ## EchoForge'u Android'e yükleyebilir miyim?
 
-EchoForge, Google Play'de "EchoForge: Funny Voice Changer" adıyla, 3.0 yayınıyla bulunur.
+EchoForge, Google Play'de "EchoForge: Funny Voice Changer" adıyla, 3.1 yayınıyla bulunur.
 
 - Bağlantı: https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer
-- Yayın: 3.0, güncelleme tarihi "Oct 30, 2026"
+- Yayın: 3.1 (2026-11-26)
 - İçerik derecelendirmesi: Everyone (herkes için)
 - Reklam: yok. Uygulama içi satın alma: yok
 - En düşük Android sürümü: mağaza sayfasında belirtilmemiş
@@ -28,7 +28,7 @@ EchoForge, Google Play'de "EchoForge: Funny Voice Changer" adıyla, 3.0 yayını
 
 ## EchoForge iki mağazada da aynı mı?
 
-Hayır, EchoForge iki mağazada aynı sürümde değildir. App Store'da 2.0 sürümü, Google Play'de 3.0 yayını vardır. App Store sayfası 23 hazır ayar ve özel ayar anlatır. Google Play sayfası 26 ses efekti, ses dosyası içe aktarma ve klip zamanlamayı anlatır. Bkz. [changelog.md](changelog.md) ve [features.md](features.md).
+Hayır, EchoForge iki mağazada aynı sürümde değildir. App Store'da 2.0 sürümü, Google Play'de 3.1 yayını vardır. App Store sayfası 23 hazır ayar ve özel ayar anlatır. Google Play sayfası 27 ses efekti, ses dosyası içe aktarma ve klip zamanlamayı anlatır. Bkz. [changelog.md](changelog.md) ve [features.md](features.md).
 
 ## EchoForge'un mağaza sayfası kaç dilde var?
 

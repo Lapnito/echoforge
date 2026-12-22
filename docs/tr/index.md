@@ -10,7 +10,7 @@ EchoForge, App Store'da "EchoForge: Voice Changer", Google Play'de ise "EchoForg
 
 ## EchoForge'un güncel sürümü hangisi?
 
-2026-11-27 itibarıyla EchoForge, App Store'da 2.0 sürümünde, Google Play'de ise 3.0 yayınındadır. İki mağaza farklı hazır ayar sayıları belirtir: App Store'da 23 hazır ayar ve bir özel yuva, Google Play'de 26 ses efekti. Bkz. [changelog.md](changelog.md).
+2026-12-22 itibarıyla EchoForge, App Store'da 2.0 sürümünde, Google Play'de ise 3.1 yayınındadır. İki mağaza farklı hazır ayar sayıları belirtir: App Store'da 23 hazır ayar ve bir özel yuva, Google Play'de 27 ses efekti. Bkz. [changelog.md](changelog.md).
 
 ## EchoForge belgelerinin geri kalanını nerede bulurum?
 

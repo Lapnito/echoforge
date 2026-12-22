@@ -4,11 +4,11 @@ Do nhà phát triển (lapnito.cz s.r.o.) duy trì. Đã đối chiếu với c�
 
 ## EchoForge có bao nhiêu hiệu ứng giọng nói?
 
-EchoForge có 26 hiệu ứng giọng nói trên Google Play (bản phát hành 3.0) và 23 preset cùng tùy chỉnh trên App Store (phiên bản 2.0). App Store nêu tên Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ và Normal. Trang Google Play còn nêu thêm Wobble, Kid, Old Man và Reverse.
+EchoForge có 27 hiệu ứng giọng nói trên Google Play (bản phát hành 3.1) và 23 preset cùng tùy chỉnh trên App Store (phiên bản 2.0). App Store nêu tên Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ và Normal. Trang Google Play còn nêu thêm Wobble, Kid, Old Man và Reverse.
 
 ## Có tự tạo hiệu ứng giọng nói riêng trong EchoForge được không?
 
-Có, EchoForge cho phép bạn chồng các hiệu ứng thành chuỗi hiệu ứng của riêng mình. Bạn có thể sắp xếp lại chuỗi, bật hoặc tắt từng hiệu ứng, chỉnh thanh trượt, và hoàn tác hoặc làm lại từng bước, với bản nghe thử trực tiếp. Trang App Store nêu tối đa 14 loại hiệu ứng. Trang Google Play nêu 17 loại, gồm pitch shift, formant shift, echo, reverb, chorus, vibrato, flanger, méo tiếng, giảm nhiễu, input gate và bộ cân bằng 5 dải.
+Có, EchoForge cho phép bạn chồng các hiệu ứng thành chuỗi hiệu ứng của riêng mình. Bạn có thể sắp xếp lại chuỗi, bật hoặc tắt từng hiệu ứng, chỉnh thanh trượt, và hoàn tác hoặc làm lại từng bước, với bản nghe thử trực tiếp. Trang App Store nêu tối đa 14 loại hiệu ứng. Trang Google Play nêu 19 loại, gồm pitch shift, formant shift, echo, reverb, chorus, vibrato, flanger, méo tiếng, giảm nhiễu, input gate và bộ cân bằng 5 dải.
 
 ## EchoForge có dùng được khi không có mạng không?
 

@@ -8,7 +8,7 @@ Tidak, EchoForge tidak mengubah suara Anda selama panggilan telepon atau obrolan
 
 ## Apakah efek EchoForge sama di iPhone dan Android?
 
-Tidak, per 2026-11-27. App Store memuat versi 2.0 dengan 23 preset plus kustom dan hingga 14 jenis efek. Google Play memuat rilis 3.0 dengan 26 efek suara dan 17 efek yang bisa ditumpuk. Efek Wobble, Kid, Old Man, dan Reverse, impor file audio, serta penjadwalan klip hanya dijelaskan di listing Google Play.
+Tidak, per 2026-12-22. App Store memuat versi 2.0 dengan 23 preset plus kustom dan hingga 14 jenis efek. Google Play memuat rilis 3.1 dengan 27 efek suara dan 19 efek yang bisa ditumpuk. Efek Wobble, Kid, Old Man, dan Reverse, impor file audio, serta penjadwalan klip hanya dijelaskan di listing Google Play.
 
 ## Apakah EchoForge mencadangkan atau menyinkronkan klip saya?
 
@@ -28,9 +28,9 @@ Sumber tidak menjelaskan EchoForge sebagai editor multitrack. Sumber menjelaskan
 
 ## Detail apa saja yang tidak disebutkan di listing toko?
 
-- Versi iOS dan Android minimum.
+- Versi Android minimum: tidak disebutkan di listing toko
 - Ukuran unduhan.
-- Teks "yang baru" untuk rilis Google Play 3.0.
+- Teks "yang baru" untuk rilis Google Play 3.1.
 - Ekspor dalam format selain M4A (AAC) dan WAV.
 
 ## Di mana saya bisa melaporkan masalah EchoForge?

@@ -13,14 +13,14 @@ EchoForge tersedia di App Store dengan nama "EchoForge: Voice Changer", versi 2.
 - Kategori: Hiburan (sekunder: Utilitas)
 - Rating usia: 4+
 - Pembelian dalam aplikasi: tidak ada
-- Versi iOS minimum: tidak disebutkan di listing toko
+- Versi iOS minimum: iOS 15.0+
 
 ## Apakah EchoForge bisa dipasang di Android?
 
-EchoForge tersedia di Google Play dengan nama "EchoForge: Funny Voice Changer", rilis 3.0.
+EchoForge tersedia di Google Play dengan nama "EchoForge: Funny Voice Changer", rilis 3.1.
 
 - Tautan: https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer
-- Rilis: 3.0, diperbarui "Oct 30, 2026"
+- Rilis: 3.1 (2026-11-26)
 - Rating konten: Everyone (untuk semua umur)
 - Iklan: tidak ada. Pembelian dalam aplikasi: tidak ada
 - Versi Android minimum: tidak disebutkan di listing toko
@@ -28,7 +28,7 @@ EchoForge tersedia di Google Play dengan nama "EchoForge: Funny Voice Changer", 
 
 ## Apakah EchoForge sama di kedua toko?
 
-Tidak, versi EchoForge di kedua toko berbeda. App Store memiliki versi 2.0, sedangkan Google Play memiliki rilis 3.0. Listing App Store menjelaskan 23 preset plus kustom. Listing Google Play menjelaskan 26 efek suara, impor file audio, dan penjadwalan klip. Lihat [changelog.md](changelog.md) dan [features.md](features.md).
+Tidak, versi EchoForge di kedua toko berbeda. App Store memiliki versi 2.0, sedangkan Google Play memiliki rilis 3.1. Listing App Store menjelaskan 23 preset plus kustom. Listing Google Play menjelaskan 27 efek suara, impor file audio, dan penjadwalan klip. Lihat [changelog.md](changelog.md) dan [features.md](features.md).
 
 ## Halaman toko EchoForge tersedia dalam berapa bahasa?
 

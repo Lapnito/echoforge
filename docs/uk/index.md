@@ -10,7 +10,7 @@ EchoForge: Voice Changer — це застосунок, який записує 
 
 ## Яка версія EchoForge актуальна?
 
-Станом на 2026-11-27 EchoForge має версію 2.0 в App Store і випуск 3.0 у Google Play. Магазини вказують різну кількість пресетів: 23 пресети плюс власний слот в App Store, 26 голосових ефектів у Google Play. Див. [changelog.md](changelog.md).
+Станом на 2026-12-22 EchoForge має версію 2.0 в App Store і випуск 3.1 у Google Play. Магазини вказують різну кількість пресетів: 23 пресети плюс власний слот в App Store, 27 голосових ефектів у Google Play. Див. [changelog.md](changelog.md).
 
 ## Де знайти решту документації EchoForge?
 

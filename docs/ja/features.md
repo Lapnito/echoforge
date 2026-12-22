@@ -4,11 +4,11 @@
 
 ## EchoForge のボイスエフェクトはいくつありますか？
 
-EchoForge のボイスエフェクトは、Google Play（リリース 3.0）では 26 種類、App Store（バージョン 2.0）では 23 個のプリセットとカスタムです。App Store に載っているのは Helium、Chipmunk、Giant、Deep Voice、Robot、Cave、Stadium、Bathroom、Echo、Lo-Fi、Vinyl、Bass Boost、Flanger、Alien、Demon、Ghost、Monster、Whisper、Megaphone、Telephone、Arcade、DJ、Normal です。Google Play の掲載情報には、さらに Wobble、Kid、Old Man、Reverse が載っています。
+EchoForge のボイスエフェクトは、Google Play（リリース 3.1）では 27 種類、App Store（バージョン 2.0）では 23 個のプリセットとカスタムです。App Store に載っているのは Helium、Chipmunk、Giant、Deep Voice、Robot、Cave、Stadium、Bathroom、Echo、Lo-Fi、Vinyl、Bass Boost、Flanger、Alien、Demon、Ghost、Monster、Whisper、Megaphone、Telephone、Arcade、DJ、Normal です。Google Play の掲載情報には、さらに Wobble、Kid、Old Man、Reverse が載っています。
 
 ## EchoForge で自分だけのボイスエフェクトを作れますか？
 
-はい、EchoForge ではエフェクトを重ねて自分だけのチェーンを作れます。チェーンの順番を入れ替えたり、エフェクトを 1 つずつオン・オフしたり、スライダーを調整したり、各操作を元に戻す・やり直すこともでき、リアルタイムでプレビューできます。App Store の掲載情報では最大 14 種類のエフェクトとなっています。Google Play の掲載情報では 17 種類で、ピッチシフト、フォルマントシフト、エコー、リバーブ、コーラス、ビブラート、フランジャー、ディストーション、ノイズリダクション、入力ゲート、5 バンドイコライザーが含まれます。
+はい、EchoForge ではエフェクトを重ねて自分だけのチェーンを作れます。チェーンの順番を入れ替えたり、エフェクトを 1 つずつオン・オフしたり、スライダーを調整したり、各操作を元に戻す・やり直すこともでき、リアルタイムでプレビューできます。App Store の掲載情報では最大 14 種類のエフェクトとなっています。Google Play の掲載情報では 19 種類で、ピッチシフト、フォルマントシフト、エコー、リバーブ、コーラス、ビブラート、フランジャー、ディストーション、ノイズリダクション、入力ゲート、5 バンドイコライザーが含まれます。
 
 ## EchoForge はオフラインで使えますか？
 

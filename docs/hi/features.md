@@ -4,11 +4,11 @@
 
 ## EchoForge में कितने वॉइस इफ़ेक्ट हैं?
 
-EchoForge में Google Play पर 26 वॉइस इफ़ेक्ट हैं (रिलीज़ 3.0) और App Store पर 23 प्रीसेट और कस्टम (वर्शन 2.0)। App Store इनके नाम बताता है: Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ और Normal। Google Play लिस्टिंग इनके अलावा Wobble, Kid, Old Man और Reverse भी बताती है।
+EchoForge में Google Play पर 27 वॉइस इफ़ेक्ट हैं (रिलीज़ 3.1) और App Store पर 23 प्रीसेट और कस्टम (वर्शन 2.0)। App Store इनके नाम बताता है: Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ और Normal। Google Play लिस्टिंग इनके अलावा Wobble, Kid, Old Man और Reverse भी बताती है।
 
 ## क्या EchoForge में अपना वॉइस इफ़ेक्ट बना सकते हैं?
 
-हाँ, EchoForge में आप इफ़ेक्ट को जोड़कर अपनी चेन बना सकते हैं। आप चेन का क्रम बदल सकते हैं, हर इफ़ेक्ट को चालू या बंद कर सकते हैं, स्लाइडर एडजस्ट कर सकते हैं और हर स्टेप को अनडू या रीडू कर सकते हैं, साथ में लाइव प्रीव्यू मिलता है। App Store लिस्टिंग में 14 तक इफ़ेक्ट टाइप बताए गए हैं। Google Play लिस्टिंग में 17 बताए गए हैं, जिनमें पिच शिफ़्ट, फ़ॉर्मेंट शिफ़्ट, इको, रीवर्ब, कोरस, वाइब्रेटो, फ़्लैंजर, डिस्टॉर्शन, नॉइज़ रिडक्शन, इनपुट गेट और 5-बैंड इक्वलाइज़र शामिल हैं।
+हाँ, EchoForge में आप इफ़ेक्ट को जोड़कर अपनी चेन बना सकते हैं। आप चेन का क्रम बदल सकते हैं, हर इफ़ेक्ट को चालू या बंद कर सकते हैं, स्लाइडर एडजस्ट कर सकते हैं और हर स्टेप को अनडू या रीडू कर सकते हैं, साथ में लाइव प्रीव्यू मिलता है। App Store लिस्टिंग में 14 तक इफ़ेक्ट टाइप बताए गए हैं। Google Play लिस्टिंग में 19 बताए गए हैं, जिनमें पिच शिफ़्ट, फ़ॉर्मेंट शिफ़्ट, इको, रीवर्ब, कोरस, वाइब्रेटो, फ़्लैंजर, डिस्टॉर्शन, नॉइज़ रिडक्शन, इनपुट गेट और 5-बैंड इक्वलाइज़र शामिल हैं।
 
 ## क्या EchoForge बिना इंटरनेट के चलता है?
 

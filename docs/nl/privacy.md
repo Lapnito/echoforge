@@ -12,7 +12,7 @@ Nee, EchoForge uploadt geen opnames. De vermelding in de App Store zegt dat er n
 
 ## Gebruikt EchoForge eigenlijk internet?
 
-De twee storevermeldingen beschrijven dit verschillend. De vermelding in de App Store (versie 2.0) zegt dat de app helemaal geen internetmachtiging heeft. De vermelding in Google Play (release 3.0) zegt dat het enige wat de app ooit via internet vraagt, is of er een nieuwere versie beschikbaar is. Geen van beide vermeldingen beschrijft het versturen van audio.
+De twee storevermeldingen beschrijven dit verschillend. De vermelding in de App Store (versie 2.0) zegt dat de app helemaal geen internetmachtiging heeft. De vermelding in Google Play (release 3.1) zegt dat het enige wat de app ooit via internet vraagt, is of er een nieuwere versie beschikbaar is. Geen van beide vermeldingen beschrijft het versturen van audio.
 
 ## Heb ik een account nodig voor EchoForge?
 

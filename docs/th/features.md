@@ -4,11 +4,11 @@
 
 ## EchoForge มีเอฟเฟกต์เสียงกี่แบบ?
 
-EchoForge มี 26 เอฟเฟกต์เสียงบน Google Play (รุ่น 3.0) และ 23 พรีเซ็ตพร้อมแบบกำหนดเองบน App Store (เวอร์ชัน 2.0) App Store ระบุ Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ และ Normal รายการบน Google Play ยังระบุ Wobble, Kid, Old Man และ Reverse
+EchoForge มี 27 เอฟเฟกต์เสียงบน Google Play (รุ่น 3.1) และ 23 พรีเซ็ตพร้อมแบบกำหนดเองบน App Store (เวอร์ชัน 2.0) App Store ระบุ Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ และ Normal รายการบน Google Play ยังระบุ Wobble, Kid, Old Man และ Reverse
 
 ## สร้างเอฟเฟกต์เสียงเองใน EchoForge ได้ไหม?
 
-ได้ EchoForge ให้คุณซ้อนเอฟเฟกต์เป็นชุดของคุณเอง คุณจัดลำดับชุดใหม่ เปิดหรือปิดแต่ละเอฟเฟกต์ ปรับแถบเลื่อน และเลิกทำหรือทำซ้ำได้ทุกขั้นตอน พร้อมฟังตัวอย่างแบบสด รายการบน App Store ระบุเอฟเฟกต์สูงสุด 14 ประเภท รายการบน Google Play ระบุ 17 ประเภท รวมถึง pitch shift, formant shift, echo, reverb, chorus, vibrato, flanger, distortion, การลดเสียงรบกวน, input gate และอีควอไลเซอร์ 5 แบนด์
+ได้ EchoForge ให้คุณซ้อนเอฟเฟกต์เป็นชุดของคุณเอง คุณจัดลำดับชุดใหม่ เปิดหรือปิดแต่ละเอฟเฟกต์ ปรับแถบเลื่อน และเลิกทำหรือทำซ้ำได้ทุกขั้นตอน พร้อมฟังตัวอย่างแบบสด รายการบน App Store ระบุเอฟเฟกต์สูงสุด 14 ประเภท รายการบน Google Play ระบุ 19 ประเภท รวมถึง pitch shift, formant shift, echo, reverb, chorus, vibrato, flanger, distortion, การลดเสียงรบกวน, input gate และอีควอไลเซอร์ 5 แบนด์
 
 ## EchoForge ใช้แบบออฟไลน์ได้ไหม?
 

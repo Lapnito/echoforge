@@ -8,7 +8,7 @@ Không, EchoForge không đổi giọng của bạn trong cuộc gọi điện t
 
 ## EchoForge trên iPhone và Android có cùng hiệu ứng không?
 
-Không, tính đến 2026-11-27. App Store có phiên bản 2.0 với 23 preset cùng tùy chỉnh và tối đa 14 loại hiệu ứng. Google Play có bản phát hành 3.0 với 26 hiệu ứng giọng nói và 17 hiệu ứng có thể chồng lên nhau. Các hiệu ứng Wobble, Kid, Old Man và Reverse, tính năng nhập tệp âm thanh và hẹn giờ phát chỉ được mô tả trên trang Google Play.
+Không, tính đến 2026-12-22. App Store có phiên bản 2.0 với 23 preset cùng tùy chỉnh và tối đa 14 loại hiệu ứng. Google Play có bản phát hành 3.1 với 27 hiệu ứng giọng nói và 19 hiệu ứng có thể chồng lên nhau. Các hiệu ứng Wobble, Kid, Old Man và Reverse, tính năng nhập tệp âm thanh và hẹn giờ phát chỉ được mô tả trên trang Google Play.
 
 ## EchoForge có sao lưu hay đồng bộ đoạn ghi âm của tôi không?
 
@@ -28,9 +28,9 @@ Các nguồn không mô tả EchoForge là trình chỉnh sửa nhiều track. C
 
 ## Những chi tiết nào không được nêu trên trang cửa hàng?
 
-- Phiên bản iOS và Android tối thiểu.
+- Phiên bản Android tối thiểu: không được nêu trên trang cửa hàng
 - Dung lượng tải xuống.
-- Nội dung "Có gì mới" của bản phát hành Google Play 3.0.
+- Nội dung "Có gì mới" của bản phát hành Google Play 3.1.
 - Xuất sang các định dạng khác ngoài M4A (AAC) và WAV.
 
 ## Báo lỗi EchoForge ở đâu?

@@ -4,11 +4,11 @@
 
 ## EchoForge에는 음성 효과가 몇 개 있나요?
 
-EchoForge에는 Google Play(릴리스 3.0)에서 음성 효과 26개, App Store(버전 2.0)에서 프리셋 23개와 사용자 지정이 있습니다. App Store에 나온 이름은 Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ, Normal입니다. Google Play 등록 정보에는 Wobble, Kid, Old Man, Reverse도 나와 있습니다.
+EchoForge에는 Google Play(릴리스 3.1)에서 음성 효과 27개, App Store(버전 2.0)에서 프리셋 23개와 사용자 지정이 있습니다. App Store에 나온 이름은 Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ, Normal입니다. Google Play 등록 정보에는 Wobble, Kid, Old Man, Reverse도 나와 있습니다.
 
 ## EchoForge에서 나만의 음성 효과를 만들 수 있나요?
 
-네, EchoForge에서는 효과를 겹쳐 나만의 체인을 만들 수 있습니다. 체인 순서를 바꾸고, 효과를 하나씩 켜거나 끄고, 슬라이더를 조절하고, 각 단계를 실행 취소하거나 다시 실행할 수 있으며, 실시간 미리 듣기도 됩니다. App Store 등록 정보에는 최대 14가지 효과 종류가 적혀 있습니다. Google Play 등록 정보에는 17가지가 적혀 있으며, 피치 시프트, 포먼트 시프트, 에코, 리버브, 코러스, 비브라토, 플랜저, 디스토션, 노이즈 감소, 입력 게이트, 5밴드 이퀄라이저가 포함됩니다.
+네, EchoForge에서는 효과를 겹쳐 나만의 체인을 만들 수 있습니다. 체인 순서를 바꾸고, 효과를 하나씩 켜거나 끄고, 슬라이더를 조절하고, 각 단계를 실행 취소하거나 다시 실행할 수 있으며, 실시간 미리 듣기도 됩니다. App Store 등록 정보에는 최대 14가지 효과 종류가 적혀 있습니다. Google Play 등록 정보에는 19가지가 적혀 있으며, 피치 시프트, 포먼트 시프트, 에코, 리버브, 코러스, 비브라토, 플랜저, 디스토션, 노이즈 감소, 입력 게이트, 5밴드 이퀄라이저가 포함됩니다.
 
 ## EchoForge는 인터넷 없이도 쓸 수 있나요?
 

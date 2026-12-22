@@ -13,14 +13,14 @@ EchoForge มีบน App Store ในชื่อ "EchoForge: Voice Changer" �
 - หมวดหมู่: ความบันเทิง (รอง: ยูทิลิตี้)
 - การจัดอันดับอายุ: 4+
 - การซื้อในแอป: ไม่มี
-- iOS ขั้นต่ำ: ไม่ได้ระบุในรายการสโตร์
+- iOS ขั้นต่ำ: iOS 15.0+
 
 ## ติดตั้ง EchoForge บน Android ได้ไหม?
 
-EchoForge มีบน Google Play ในชื่อ "EchoForge: Funny Voice Changer" รุ่น 3.0
+EchoForge มีบน Google Play ในชื่อ "EchoForge: Funny Voice Changer" รุ่น 3.1
 
 - ลิงก์: https://play.google.com/store/apps/details?id=com.tomas.echoforge_voice_changer
-- รุ่น: 3.0 อัปเดตเมื่อ "Oct 30, 2026"
+- รุ่น: 3.1 (2026-11-26)
 - การจัดประเภทเนื้อหา: Everyone (ทุกวัย)
 - โฆษณา: ไม่มี การซื้อในแอป: ไม่มี
 - Android ขั้นต่ำ: ไม่ได้ระบุในรายการสโตร์
@@ -28,7 +28,7 @@ EchoForge มีบน Google Play ในชื่อ "EchoForge: Funny Voice Ch
 
 ## EchoForge ในสองสโตร์เหมือนกันไหม?
 
-ไม่เหมือน EchoForge มีเวอร์ชันต่างกันในสองสโตร์ App Store มีเวอร์ชัน 2.0 ส่วน Google Play มีรุ่น 3.0 รายการบน App Store ระบุ 23 พรีเซ็ตพร้อมแบบกำหนดเอง รายการบน Google Play ระบุ 26 เอฟเฟกต์เสียง การนำเข้าไฟล์เสียง และการตั้งเวลาเล่นคลิป ดู [changelog.md](changelog.md) และ [features.md](features.md)
+ไม่เหมือน EchoForge มีเวอร์ชันต่างกันในสองสโตร์ App Store มีเวอร์ชัน 2.0 ส่วน Google Play มีรุ่น 3.1 รายการบน App Store ระบุ 23 พรีเซ็ตพร้อมแบบกำหนดเอง รายการบน Google Play ระบุ 27 เอฟเฟกต์เสียง การนำเข้าไฟล์เสียง และการตั้งเวลาเล่นคลิป ดู [changelog.md](changelog.md) และ [features.md](features.md)
 
 ## หน้าสโตร์ของ EchoForge มีกี่ภาษา?
 

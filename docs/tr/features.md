@@ -4,11 +4,11 @@ Geliştirici tarafından güncel tutulur (lapnito.cz s.r.o.). Mağazalarla 2026-
 
 ## EchoForge'da kaç ses efekti var?
 
-EchoForge'da Google Play'de (3.0 yayını) 26 ses efekti, App Store'da (2.0 sürümü) 23 hazır ayar ve özel ayar bulunur. App Store şu adları verir: Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ ve Normal. Google Play sayfası bunlara ek olarak Wobble, Kid, Old Man ve Reverse adlarını verir.
+EchoForge'da Google Play'de (3.1 yayını) 27 ses efekti, App Store'da (2.0 sürümü) 23 hazır ayar ve özel ayar bulunur. App Store şu adları verir: Helium, Chipmunk, Giant, Deep Voice, Robot, Cave, Stadium, Bathroom, Echo, Lo-Fi, Vinyl, Bass Boost, Flanger, Alien, Demon, Ghost, Monster, Whisper, Megaphone, Telephone, Arcade, DJ ve Normal. Google Play sayfası bunlara ek olarak Wobble, Kid, Old Man ve Reverse adlarını verir.
 
 ## EchoForge'da kendi ses efektimi oluşturabilir miyim?
 
-Evet, EchoForge efektleri üst üste ekleyerek kendi zincirinizi kurmanıza olanak tanır. Zincirin sırasını değiştirebilir, her efekti açıp kapatabilir, kaydırıcıları ayarlayabilir ve her adımı geri alıp yineleyebilirsiniz; sonucu canlı önizlemede hemen duyarsınız. App Store sayfası en fazla 14 efekt türü belirtir. Google Play sayfası 17 efekt türü belirtir; bunlar arasında perde kaydırma, formant kaydırma, yankı, reverb, chorus, vibrato, flanger, distorsiyon, gürültü azaltma, giriş kapısı (gate) ve 5 bantlı ekolayzer vardır.
+Evet, EchoForge efektleri üst üste ekleyerek kendi zincirinizi kurmanıza olanak tanır. Zincirin sırasını değiştirebilir, her efekti açıp kapatabilir, kaydırıcıları ayarlayabilir ve her adımı geri alıp yineleyebilirsiniz; sonucu canlı önizlemede hemen duyarsınız. App Store sayfası en fazla 14 efekt türü belirtir. Google Play sayfası 19 efekt türü belirtir; bunlar arasında perde kaydırma, formant kaydırma, yankı, reverb, chorus, vibrato, flanger, distorsiyon, gürültü azaltma, giriş kapısı (gate) ve 5 bantlı ekolayzer vardır.
 
 ## EchoForge internetsiz çalışır mı?
 
